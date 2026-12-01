@@ -1090,7 +1090,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         }
       ]
@@ -1114,7 +1114,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         }
       ]
@@ -1797,8 +1797,9 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
-      "prova": true
+      "esito": "persa",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-11-27-oud-heverlee-leuven-kortrijk-under-over-1-5-under-1-5",
@@ -2425,7 +2426,7 @@
           "quotaBet365": null,
           "probMercato": 0.6665,
           "probModello": 0.5874546506027155,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6583,
           "bookmaker": [
             [
@@ -3795,7 +3796,7 @@
           "quotaBet365": null,
           "probMercato": 0.6665,
           "probModello": 0.5874546506027155,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6583,
           "bookmaker": [
             [
@@ -5787,7 +5788,7 @@
           "quotaBet365": null,
           "probMercato": 0.6665,
           "probModello": 0.5874546506027155,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6583,
           "bookmaker": [
             [
@@ -7314,7 +7315,7 @@
           "quotaBet365": null,
           "probMercato": 0.6665,
           "probModello": 0.5874546506027155,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6583,
           "bookmaker": [
             [
@@ -8375,7 +8376,7 @@
           "quotaBet365": null,
           "probMercato": 0.6665,
           "probModello": 0.5874546506027155,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6583,
           "bookmaker": [
             [
@@ -9472,7 +9473,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -9807,8 +9808,8 @@
         "prob": 0.4471725239616613,
         "probModello": 0.48562791,
         "valueAtteso": -0.07918233865814717,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2.06
       },
       {
         "id": "Q2M2-2026-11-27",
@@ -11238,7 +11239,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -13131,7 +13132,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -13312,8 +13313,8 @@
         "prob": 0.4138965,
         "probModello": 0.42750002,
         "valueAtteso": -0.13578410799999996,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2.09
       }
     ],
     "confermate": [
@@ -13334,7 +13335,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -13692,7 +13693,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -14259,7 +14260,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -15679,7 +15680,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -16014,8 +16015,8 @@
         "prob": 0.4471725239616613,
         "probModello": 0.48562791,
         "valueAtteso": -0.07918233865814717,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2.06
       },
       {
         "id": "Q2T2-2026-11-27",
@@ -17445,7 +17446,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -19338,7 +19339,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -19519,8 +19520,8 @@
         "prob": 0.4138965,
         "probModello": 0.42750002,
         "valueAtteso": -0.13578410799999996,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2.09
       }
     ],
     "confermateTutte": [
@@ -19541,7 +19542,7 @@
             "quotaBet365": null,
             "probMercato": 0.6665,
             "probModello": 0.5874546506027155,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6583,
             "bookmaker": [
               [
@@ -20088,7 +20089,7 @@
           "prob": 0.8207,
           "limite": 0.8105,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "idPartita": "calcio-2026-11-27-real-salt-lake-vancouver-whitecaps",
@@ -20112,8 +20113,8 @@
       "quotaDaVerificare": true,
       "prova": true,
       "etichetta": "PROVA – non giocare",
-      "esito": null,
-      "quotaFinale": null
+      "esito": "vinta",
+      "quotaFinale": 1.5
     },
     {
       "id": "sp-2026-11-27-159i7fq",
