@@ -1,0 +1,2358 @@
+{
+  "data": "2026-12-02",
+  "generataAlle": "2026-12-02T01:21:45+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 1,
+      "rimaste": 249
+    }
+  },
+  "competizioniNonCoperte": [
+    "Champions League femminile: senza storico gratuito della stagione in corso"
+  ],
+  "erroriGiro": [
+    "Squadre SuperLega non riconosciute: Power Volley Milano",
+    "Quote pallavolo: 14 partite di odss-api nei campionati ammessi non abbinate (squadre o orario)",
+    "Esiti pallavolo alle 01:21: Giocata pallavolo-2026-11-18-trefl-gdansk-warta-zawiercie-totale-set-3-5-under-3-5 senza esito da 13 giorni"
+  ],
+  "partite": [
+    {
+      "idOdss": [
+        "070f8cc6dbb1e84c"
+      ],
+      "idPartita": "pallavolo-2026-12-02-zaksa-kedzierzyn-kozle-chks-chelm",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "ZAKSA Kedzierzyn-Kozle - Chks Chelm",
+      "casa": "ZAKSA Kedzierzyn-Kozle",
+      "trasferta": "Chks Chelm",
+      "inizio": "2026-12-02T17:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "ZAKSA Kedzierzyn-Kozle": 1478,
+        "Chks Chelm": 1321
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: ZAKSA Kedzierzyn-Kozle 1478 – Chks Chelm 1321, vantaggio campo compreso: vittoria della casa 78% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "ZAKSA Kedzierzyn-Kozle",
+          "probModello": null,
+          "probModelloStudio": 0.7769916382405729,
+          "probPinnacle": 0.754,
+          "quota": 1.23,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se ZAKSA Kedzierzyn-Kozle vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              1.23
+            ],
+            [
+              "goldbet",
+              1.23
+            ],
+            [
+              "lottomatica",
+              1.23
+            ],
+            [
+              "planetwin365",
+              1.23
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Chks Chelm",
+          "probModello": null,
+          "probModelloStudio": 0.22300836175942707,
+          "probPinnacle": 0.24600000000000005,
+          "quota": 3.77,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Chks Chelm vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              3.77
+            ],
+            [
+              "goldbet",
+              3.77
+            ],
+            [
+              "lottomatica",
+              3.77
+            ],
+            [
+              "planetwin365",
+              3.77
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "4f153c6a1954dfd3",
+        "c8a25025fac13561"
+      ],
+      "idPartita": "pallavolo-2026-12-02-berlin-rv-wwk-volleys-munich",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "Berlin RV - Wwk Volleys Munich",
+      "casa": "Berlin RV",
+      "trasferta": "Wwk Volleys Munich",
+      "inizio": "2026-12-02T19:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Berlin RV",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.8770965865702983,
+          "quota": 1.06,
+          "fonteQuota": "mediana di 25 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Berlin RV vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.07
+            ],
+            [
+              "netwin",
+              1.07
+            ],
+            [
+              "starcasino",
+              1.07
+            ],
+            [
+              "admiralbet",
+              1.06
+            ],
+            [
+              "betflag",
+              1.06
+            ],
+            [
+              "bgame",
+              1.06
+            ],
+            [
+              "codere",
+              1.06
+            ],
+            [
+              "daznbet",
+              1.06
+            ],
+            [
+              "domusbet",
+              1.06
+            ],
+            [
+              "eurobet",
+              1.06
+            ],
+            [
+              "goldbet",
+              1.06
+            ],
+            [
+              "lottomatica",
+              1.06
+            ],
+            [
+              "marathonbet",
+              1.06
+            ],
+            [
+              "perlaplay",
+              1.06
+            ],
+            [
+              "planetwin365",
+              1.06
+            ],
+            [
+              "sportbet",
+              1.06
+            ],
+            [
+              "starvegas",
+              1.06
+            ],
+            [
+              "sunbet",
+              1.06
+            ],
+            [
+              "totosi",
+              1.06
+            ],
+            [
+              "vincitu",
+              1.06
+            ],
+            [
+              "williamhill",
+              1.06
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Wwk Volleys Munich",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.12290341342970176,
+          "quota": 7.4,
+          "fonteQuota": "mediana di 25 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Wwk Volleys Munich vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              8.65
+            ],
+            [
+              "netwin",
+              8.65
+            ],
+            [
+              "starcasino",
+              8.65
+            ],
+            [
+              "bgame",
+              7.8
+            ],
+            [
+              "codere",
+              7.8
+            ],
+            [
+              "marathonbet",
+              7.8
+            ],
+            [
+              "perlaplay",
+              7.8
+            ],
+            [
+              "sportbet",
+              7.8
+            ],
+            [
+              "sunbet",
+              7.8
+            ],
+            [
+              "totosi",
+              7.8
+            ],
+            [
+              "williamhill",
+              7.8
+            ],
+            [
+              "admiralbet",
+              7.4
+            ],
+            [
+              "betflag",
+              7.4
+            ],
+            [
+              "eurobet",
+              7.4
+            ],
+            [
+              "goldbet",
+              7.4
+            ],
+            [
+              "lottomatica",
+              7.4
+            ],
+            [
+              "planetwin365",
+              7.4
+            ],
+            [
+              "starvegas",
+              7.4
+            ],
+            [
+              "vincitu",
+              7.4
+            ],
+            [
+              "daznbet",
+              7
+            ],
+            [
+              "domusbet",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "54ac2b9178a33328",
+        "7fac07b81ed49f8f",
+        "ab1da6bbc23fd484",
+        "b5c9e781168064bb",
+        "ea820d010d5f074a",
+        "ed1fa9025de66879"
+      ],
+      "idPartita": "pallavolo-2026-12-02-tsv-giesen-grizzlys-barock-volleys-mtv-ludwigsburg",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "TSV Giesen Grizzlys - Barock Volleys MTV Ludwigsburg",
+      "casa": "TSV Giesen Grizzlys",
+      "trasferta": "Barock Volleys MTV Ludwigsburg",
+      "inizio": "2026-12-02T19:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "TSV Giesen Grizzlys",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.6160074852194873,
+          "quota": 1.5,
+          "fonteQuota": "mediana di 112 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se TSV Giesen Grizzlys vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.55
+            ],
+            [
+              "netwin",
+              1.55
+            ],
+            [
+              "starcasino",
+              1.55
+            ],
+            [
+              "bgame",
+              1.53
+            ],
+            [
+              "codere",
+              1.53
+            ],
+            [
+              "marathonbet",
+              1.53
+            ],
+            [
+              "perlaplay",
+              1.53
+            ],
+            [
+              "sportbet",
+              1.53
+            ],
+            [
+              "sunbet",
+              1.53
+            ],
+            [
+              "totosi",
+              1.53
+            ],
+            [
+              "williamhill",
+              1.53
+            ],
+            [
+              "admiralbet",
+              1.52
+            ],
+            [
+              "betflag",
+              1.52
+            ],
+            [
+              "eurobet",
+              1.52
+            ],
+            [
+              "goldbet",
+              1.52
+            ],
+            [
+              "lottomatica",
+              1.52
+            ],
+            [
+              "planetwin365",
+              1.52
+            ],
+            [
+              "starvegas",
+              1.52
+            ],
+            [
+              "vincitu",
+              1.52
+            ],
+            [
+              "winamax",
+              1.52
+            ],
+            [
+              "daznbet",
+              1.5
+            ],
+            [
+              "domusbet",
+              1.5
+            ],
+            [
+              "fastbet",
+              1.5
+            ],
+            [
+              "zonagioco",
+              1.5
+            ],
+            [
+              "quigioco",
+              1.49
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Barock Volleys MTV Ludwigsburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.3839925147805118,
+          "quota": 2.42,
+          "fonteQuota": "mediana di 112 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Barock Volleys MTV Ludwigsburg vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              2.47
+            ],
+            [
+              "netwin",
+              2.47
+            ],
+            [
+              "starcasino",
+              2.47
+            ],
+            [
+              "fastbet",
+              2.429
+            ],
+            [
+              "zonagioco",
+              2.429
+            ],
+            [
+              "bgame",
+              2.41
+            ],
+            [
+              "codere",
+              2.41
+            ],
+            [
+              "marathonbet",
+              2.41
+            ],
+            [
+              "perlaplay",
+              2.41
+            ],
+            [
+              "sportbet",
+              2.41
+            ],
+            [
+              "sunbet",
+              2.41
+            ],
+            [
+              "totosi",
+              2.41
+            ],
+            [
+              "williamhill",
+              2.41
+            ],
+            [
+              "admiralbet",
+              2.4
+            ],
+            [
+              "starvegas",
+              2.4
+            ],
+            [
+              "winamax",
+              2.4
+            ],
+            [
+              "betflag",
+              2.38
+            ],
+            [
+              "eurobet",
+              2.38
+            ],
+            [
+              "goldbet",
+              2.38
+            ],
+            [
+              "lottomatica",
+              2.38
+            ],
+            [
+              "planetwin365",
+              2.38
+            ],
+            [
+              "vincitu",
+              2.38
+            ],
+            [
+              "daznbet",
+              2.35
+            ],
+            [
+              "domusbet",
+              2.35
+            ],
+            [
+              "quigioco",
+              2.33
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "04b1c82fe48d9296",
+        "2a8b0a4fc47a71ce",
+        "5dba458bc15ad6f7",
+        "60853c0b39eb8d34",
+        "817c453782b1a1d5"
+      ],
+      "idPartita": "pallavolo-2026-12-02-modena-volley-cuneo-volley",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Modena Volley - Cuneo Volley",
+      "casa": "Modena Volley",
+      "trasferta": "Cuneo Volley",
+      "inizio": "2026-12-02T20:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Modena Volley",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.8281538960209012,
+          "quota": 1.12,
+          "fonteQuota": "mediana di 117 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Modena Volley vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.14
+            ],
+            [
+              "netwin",
+              1.14
+            ],
+            [
+              "starcasino",
+              1.14
+            ],
+            [
+              "admiralbet",
+              1.13
+            ],
+            [
+              "betflag",
+              1.13
+            ],
+            [
+              "betwin360",
+              1.13
+            ],
+            [
+              "bgame",
+              1.13
+            ],
+            [
+              "casinosanremo",
+              1.13
+            ],
+            [
+              "codere",
+              1.13
+            ],
+            [
+              "eplay24",
+              1.13
+            ],
+            [
+              "eurobet",
+              1.13
+            ],
+            [
+              "gioca7",
+              1.13
+            ],
+            [
+              "goldbet",
+              1.13
+            ],
+            [
+              "lottomatica",
+              1.13
+            ],
+            [
+              "marathonbet",
+              1.13
+            ],
+            [
+              "netbet",
+              1.13
+            ],
+            [
+              "perlaplay",
+              1.13
+            ],
+            [
+              "planetwin365",
+              1.13
+            ],
+            [
+              "sportbet",
+              1.13
+            ],
+            [
+              "sportium",
+              1.13
+            ],
+            [
+              "starvegas",
+              1.13
+            ],
+            [
+              "staryes",
+              1.13
+            ],
+            [
+              "sunbet",
+              1.13
+            ],
+            [
+              "totosi",
+              1.13
+            ],
+            [
+              "vincitu",
+              1.13
+            ],
+            [
+              "williamhill",
+              1.13
+            ],
+            [
+              "winamax",
+              1.13
+            ],
+            [
+              "fastbet",
+              1.125
+            ],
+            [
+              "zonagioco",
+              1.125
+            ],
+            [
+              "daznbet",
+              1.12
+            ],
+            [
+              "domusbet",
+              1.12
+            ],
+            [
+              "stanleybet",
+              1.12
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Cuneo Volley",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.1718461039790981,
+          "quota": 5.5,
+          "fonteQuota": "mediana di 117 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Cuneo Volley vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              5.7
+            ],
+            [
+              "netwin",
+              5.7
+            ],
+            [
+              "starcasino",
+              5.7
+            ],
+            [
+              "fastbet",
+              5.5
+            ],
+            [
+              "winamax",
+              5.5
+            ],
+            [
+              "zonagioco",
+              5.5
+            ],
+            [
+              "betflag",
+              5.4
+            ],
+            [
+              "bgame",
+              5.4
+            ],
+            [
+              "codere",
+              5.4
+            ],
+            [
+              "eurobet",
+              5.4
+            ],
+            [
+              "goldbet",
+              5.4
+            ],
+            [
+              "lottomatica",
+              5.4
+            ],
+            [
+              "marathonbet",
+              5.4
+            ],
+            [
+              "perlaplay",
+              5.4
+            ],
+            [
+              "planetwin365",
+              5.4
+            ],
+            [
+              "sportbet",
+              5.4
+            ],
+            [
+              "sunbet",
+              5.4
+            ],
+            [
+              "totosi",
+              5.4
+            ],
+            [
+              "williamhill",
+              5.4
+            ],
+            [
+              "admiralbet",
+              5.2
+            ],
+            [
+              "betwin360",
+              5.2
+            ],
+            [
+              "casinosanremo",
+              5.2
+            ],
+            [
+              "eplay24",
+              5.2
+            ],
+            [
+              "gioca7",
+              5.2
+            ],
+            [
+              "netbet",
+              5.2
+            ],
+            [
+              "sportium",
+              5.2
+            ],
+            [
+              "starvegas",
+              5.2
+            ],
+            [
+              "staryes",
+              5.2
+            ],
+            [
+              "vincitu",
+              5.2
+            ],
+            [
+              "daznbet",
+              5.05
+            ],
+            [
+              "domusbet",
+              5
+            ],
+            [
+              "stanleybet",
+              5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "06db25cb5152642f",
+        "41c87e5ba4cff77f",
+        "be156b6c73d462eb",
+        "eb478b2d17180acd"
+      ],
+      "idPartita": "pallavolo-2026-12-02-ft-1844-freiburg-tv-rottenburg",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "FT 1844 Freiburg - TV Rottenburg",
+      "casa": "FT 1844 Freiburg",
+      "trasferta": "TV Rottenburg",
+      "inizio": "2026-12-02T20:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "FT 1844 Freiburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.7371241766053883,
+          "quota": 1.25,
+          "fonteQuota": "mediana di 120 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se FT 1844 Freiburg vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.3
+            ],
+            [
+              "netwin",
+              1.3
+            ],
+            [
+              "starcasino",
+              1.3
+            ],
+            [
+              "bgame",
+              1.28
+            ],
+            [
+              "codere",
+              1.28
+            ],
+            [
+              "marathonbet",
+              1.28
+            ],
+            [
+              "perlaplay",
+              1.28
+            ],
+            [
+              "sportbet",
+              1.28
+            ],
+            [
+              "sunbet",
+              1.28
+            ],
+            [
+              "totosi",
+              1.28
+            ],
+            [
+              "williamhill",
+              1.28
+            ],
+            [
+              "winamax",
+              1.28
+            ],
+            [
+              "admiralbet",
+              1.27
+            ],
+            [
+              "betflag",
+              1.27
+            ],
+            [
+              "betwin360",
+              1.27
+            ],
+            [
+              "casinosanremo",
+              1.27
+            ],
+            [
+              "daznbet",
+              1.27
+            ],
+            [
+              "domusbet",
+              1.27
+            ],
+            [
+              "eplay24",
+              1.27
+            ],
+            [
+              "eurobet",
+              1.27
+            ],
+            [
+              "gioca7",
+              1.27
+            ],
+            [
+              "goldbet",
+              1.27
+            ],
+            [
+              "lottomatica",
+              1.27
+            ],
+            [
+              "netbet",
+              1.27
+            ],
+            [
+              "planetwin365",
+              1.27
+            ],
+            [
+              "sportium",
+              1.27
+            ],
+            [
+              "starvegas",
+              1.27
+            ],
+            [
+              "staryes",
+              1.27
+            ],
+            [
+              "vincitu",
+              1.27
+            ],
+            [
+              "fastbet",
+              1.25
+            ],
+            [
+              "quigioco",
+              1.25
+            ],
+            [
+              "zonagioco",
+              1.25
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "TV Rottenburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.26287582339461013,
+          "quota": 3.6,
+          "fonteQuota": "mediana di 120 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se TV Rottenburg vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              3.6
+            ],
+            [
+              "fastbet",
+              3.6
+            ],
+            [
+              "netwin",
+              3.6
+            ],
+            [
+              "starcasino",
+              3.6
+            ],
+            [
+              "zonagioco",
+              3.6
+            ],
+            [
+              "winamax",
+              3.5
+            ],
+            [
+              "bgame",
+              3.45
+            ],
+            [
+              "codere",
+              3.45
+            ],
+            [
+              "marathonbet",
+              3.45
+            ],
+            [
+              "perlaplay",
+              3.45
+            ],
+            [
+              "sportbet",
+              3.45
+            ],
+            [
+              "sunbet",
+              3.45
+            ],
+            [
+              "totosi",
+              3.45
+            ],
+            [
+              "williamhill",
+              3.45
+            ],
+            [
+              "admiralbet",
+              3.4
+            ],
+            [
+              "betwin360",
+              3.4
+            ],
+            [
+              "casinosanremo",
+              3.4
+            ],
+            [
+              "eplay24",
+              3.4
+            ],
+            [
+              "eurobet",
+              3.4
+            ],
+            [
+              "gioca7",
+              3.4
+            ],
+            [
+              "netbet",
+              3.4
+            ],
+            [
+              "sportium",
+              3.4
+            ],
+            [
+              "starvegas",
+              3.4
+            ],
+            [
+              "staryes",
+              3.4
+            ],
+            [
+              "vincitu",
+              3.4
+            ],
+            [
+              "betflag",
+              3.38
+            ],
+            [
+              "goldbet",
+              3.38
+            ],
+            [
+              "lottomatica",
+              3.38
+            ],
+            [
+              "planetwin365",
+              3.38
+            ],
+            [
+              "quigioco",
+              3.35
+            ],
+            [
+              "daznbet",
+              3.3
+            ],
+            [
+              "domusbet",
+              3.3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "21272c25802229d5",
+        "5b110bc9f9b437e2",
+        "dd731106aad973f5"
+      ],
+      "idPartita": "pallavolo-2026-12-02-volley-verona-tinet-prata-di-pordenone",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Volley Verona - Tinet Prata Di Pordenone",
+      "casa": "Volley Verona",
+      "trasferta": "Tinet Prata Di Pordenone",
+      "inizio": "2026-12-02T20:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Volley Verona",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.6401274420079721,
+          "quota": 1.45,
+          "fonteQuota": "mediana di 119 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Volley Verona vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.5
+            ],
+            [
+              "netwin",
+              1.5
+            ],
+            [
+              "starcasino",
+              1.5
+            ],
+            [
+              "winamax",
+              1.48
+            ],
+            [
+              "admiralbet",
+              1.47
+            ],
+            [
+              "betflag",
+              1.47
+            ],
+            [
+              "bgame",
+              1.47
+            ],
+            [
+              "codere",
+              1.47
+            ],
+            [
+              "eurobet",
+              1.47
+            ],
+            [
+              "goldbet",
+              1.47
+            ],
+            [
+              "lottomatica",
+              1.47
+            ],
+            [
+              "marathonbet",
+              1.47
+            ],
+            [
+              "perlaplay",
+              1.47
+            ],
+            [
+              "planetwin365",
+              1.47
+            ],
+            [
+              "sportbet",
+              1.47
+            ],
+            [
+              "starvegas",
+              1.47
+            ],
+            [
+              "sunbet",
+              1.47
+            ],
+            [
+              "totosi",
+              1.47
+            ],
+            [
+              "williamhill",
+              1.47
+            ],
+            [
+              "betwin360",
+              1.46
+            ],
+            [
+              "casinosanremo",
+              1.46
+            ],
+            [
+              "eplay24",
+              1.46
+            ],
+            [
+              "gioca7",
+              1.46
+            ],
+            [
+              "netbet",
+              1.46
+            ],
+            [
+              "sportium",
+              1.46
+            ],
+            [
+              "staryes",
+              1.46
+            ],
+            [
+              "vincitu",
+              1.46
+            ],
+            [
+              "fastbet",
+              1.455
+            ],
+            [
+              "zonagioco",
+              1.455
+            ],
+            [
+              "daznbet",
+              1.45
+            ],
+            [
+              "domusbet",
+              1.45
+            ],
+            [
+              "stanleybet",
+              1.45
+            ],
+            [
+              "quigioco",
+              1.44
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Tinet Prata Di Pordenone",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.359872557992027,
+          "quota": 2.62,
+          "fonteQuota": "mediana di 119 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Tinet Prata Di Pordenone vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              2.625
+            ],
+            [
+              "zonagioco",
+              2.625
+            ],
+            [
+              "betsson",
+              2.6
+            ],
+            [
+              "netwin",
+              2.6
+            ],
+            [
+              "starcasino",
+              2.6
+            ],
+            [
+              "betflag",
+              2.55
+            ],
+            [
+              "bgame",
+              2.55
+            ],
+            [
+              "codere",
+              2.55
+            ],
+            [
+              "eurobet",
+              2.55
+            ],
+            [
+              "goldbet",
+              2.55
+            ],
+            [
+              "lottomatica",
+              2.55
+            ],
+            [
+              "marathonbet",
+              2.55
+            ],
+            [
+              "perlaplay",
+              2.55
+            ],
+            [
+              "planetwin365",
+              2.55
+            ],
+            [
+              "sportbet",
+              2.55
+            ],
+            [
+              "sunbet",
+              2.55
+            ],
+            [
+              "totosi",
+              2.55
+            ],
+            [
+              "williamhill",
+              2.55
+            ],
+            [
+              "winamax",
+              2.55
+            ],
+            [
+              "betwin360",
+              2.52
+            ],
+            [
+              "casinosanremo",
+              2.52
+            ],
+            [
+              "eplay24",
+              2.52
+            ],
+            [
+              "gioca7",
+              2.52
+            ],
+            [
+              "netbet",
+              2.52
+            ],
+            [
+              "sportium",
+              2.52
+            ],
+            [
+              "staryes",
+              2.52
+            ],
+            [
+              "admiralbet",
+              2.5
+            ],
+            [
+              "starvegas",
+              2.5
+            ],
+            [
+              "vincitu",
+              2.5
+            ],
+            [
+              "daznbet",
+              2.49
+            ],
+            [
+              "domusbet",
+              2.49
+            ],
+            [
+              "stanleybet",
+              2.49
+            ],
+            [
+              "quigioco",
+              2.48
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "019dfe8c11bbe170",
+        "2bb596a1305fcb6c",
+        "cae3f02eba06e5b6",
+        "d74a6dfe30b30d38",
+        "f500ca8cf6440e0d"
+      ],
+      "idPartita": "pallavolo-2026-12-02-trentino-volley-pallavolo-padova",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Trentino Volley - Pallavolo Padova",
+      "casa": "Trentino Volley",
+      "trasferta": "Pallavolo Padova",
+      "inizio": "2026-12-02T20:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Trentino Volley": 1721,
+        "Pallavolo Padova": 1291
+      },
+      "pesoModello": 0.25,
+      "ragionamentoBase": [
+        "Elo: Trentino Volley 1721 – Pallavolo Padova 1291, vantaggio campo compreso: vittoria della casa 94% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Trentino Volley",
+          "probModello": null,
+          "probModelloStudio": 0.9439300171082524,
+          "probPinnacle": 0.9064019306513309,
+          "quota": 1.03,
+          "fonteQuota": "mediana di 38 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Trentino Volley vince la partita.",
+          "bookmaker": [
+            [
+              "admiralbet",
+              1.03
+            ],
+            [
+              "betsson",
+              1.03
+            ],
+            [
+              "betwin360",
+              1.03
+            ],
+            [
+              "bgame",
+              1.03
+            ],
+            [
+              "casinosanremo",
+              1.03
+            ],
+            [
+              "codere",
+              1.03
+            ],
+            [
+              "eplay24",
+              1.03
+            ],
+            [
+              "eurobet",
+              1.03
+            ],
+            [
+              "gioca7",
+              1.03
+            ],
+            [
+              "marathonbet",
+              1.03
+            ],
+            [
+              "netbet",
+              1.03
+            ],
+            [
+              "netwin",
+              1.03
+            ],
+            [
+              "perlaplay",
+              1.03
+            ],
+            [
+              "sportbet",
+              1.03
+            ],
+            [
+              "sportium",
+              1.03
+            ],
+            [
+              "starcasino",
+              1.03
+            ],
+            [
+              "starvegas",
+              1.03
+            ],
+            [
+              "staryes",
+              1.03
+            ],
+            [
+              "sunbet",
+              1.03
+            ],
+            [
+              "totosi",
+              1.03
+            ],
+            [
+              "vincitu",
+              1.03
+            ],
+            [
+              "williamhill",
+              1.03
+            ],
+            [
+              "winamax",
+              1.03
+            ],
+            [
+              "daznbet",
+              1.02
+            ],
+            [
+              "domusbet",
+              1.02
+            ],
+            [
+              "stanleybet",
+              1.02
+            ],
+            [
+              "quigioco",
+              1.01
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Pallavolo Padova",
+          "probModello": null,
+          "probModelloStudio": 0.05606998289174758,
+          "probPinnacle": 0.09359806934866959,
+          "quota": 10,
+          "fonteQuota": "mediana di 38 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Pallavolo Padova vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              12
+            ],
+            [
+              "netwin",
+              12
+            ],
+            [
+              "starcasino",
+              12
+            ],
+            [
+              "winamax",
+              11
+            ],
+            [
+              "bgame",
+              10
+            ],
+            [
+              "codere",
+              10
+            ],
+            [
+              "eurobet",
+              10
+            ],
+            [
+              "marathonbet",
+              10
+            ],
+            [
+              "perlaplay",
+              10
+            ],
+            [
+              "sportbet",
+              10
+            ],
+            [
+              "sunbet",
+              10
+            ],
+            [
+              "totosi",
+              10
+            ],
+            [
+              "williamhill",
+              10
+            ],
+            [
+              "admiralbet",
+              9.5
+            ],
+            [
+              "betwin360",
+              9.5
+            ],
+            [
+              "casinosanremo",
+              9.5
+            ],
+            [
+              "eplay24",
+              9.5
+            ],
+            [
+              "gioca7",
+              9.5
+            ],
+            [
+              "netbet",
+              9.5
+            ],
+            [
+              "sportium",
+              9.5
+            ],
+            [
+              "starvegas",
+              9.5
+            ],
+            [
+              "staryes",
+              9.5
+            ],
+            [
+              "vincitu",
+              9.4
+            ],
+            [
+              "quigioco",
+              9.2
+            ],
+            [
+              "domusbet",
+              8.8
+            ],
+            [
+              "stanleybet",
+              8.8
+            ],
+            [
+              "daznbet",
+              8.75
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "0318fb94a78d8d0f",
+        "475d2257af0c0fc7",
+        "66bb0783d9a4937b",
+        "7c2ac46329a1223b",
+        "d02a6c27cf97a81a",
+        "d1be3ee65c4f274b",
+        "e4c0f99d6ce32f78",
+        "ecf82ef21ce468f5"
+      ],
+      "idPartita": "pallavolo-2026-12-02-cisterna-volley-volley-lube",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Cisterna Volley - Volley Lube",
+      "casa": "Cisterna Volley",
+      "trasferta": "Volley Lube",
+      "inizio": "2026-12-02T20:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Cisterna Volley": 1349,
+        "Volley Lube": 1724
+      },
+      "pesoModello": 0.25,
+      "ragionamentoBase": [
+        "Elo: Cisterna Volley 1349 – Volley Lube 1724, vantaggio campo compreso: vittoria della casa 14% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Cisterna Volley",
+          "probModello": null,
+          "probModelloStudio": 0.14008879480627756,
+          "probPinnacle": 0.13864299795403778,
+          "quota": 7,
+          "fonteQuota": "mediana di 109 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Cisterna Volley vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              7.5
+            ],
+            [
+              "zonagioco",
+              7
+            ],
+            [
+              "betsson",
+              6.9
+            ],
+            [
+              "netwin",
+              6.9
+            ],
+            [
+              "starcasino",
+              6.9
+            ],
+            [
+              "winamax",
+              6.5
+            ],
+            [
+              "betflag",
+              6.4
+            ],
+            [
+              "bgame",
+              6.4
+            ],
+            [
+              "codere",
+              6.4
+            ],
+            [
+              "eurobet",
+              6.4
+            ],
+            [
+              "goldbet",
+              6.4
+            ],
+            [
+              "lottomatica",
+              6.4
+            ],
+            [
+              "marathonbet",
+              6.4
+            ],
+            [
+              "perlaplay",
+              6.4
+            ],
+            [
+              "planetwin365",
+              6.4
+            ],
+            [
+              "sportbet",
+              6.4
+            ],
+            [
+              "sunbet",
+              6.4
+            ],
+            [
+              "totosi",
+              6.4
+            ],
+            [
+              "williamhill",
+              6.4
+            ],
+            [
+              "vincitu",
+              6.2
+            ],
+            [
+              "betwin360",
+              6.15
+            ],
+            [
+              "casinosanremo",
+              6.15
+            ],
+            [
+              "eplay24",
+              6.15
+            ],
+            [
+              "gioca7",
+              6.15
+            ],
+            [
+              "netbet",
+              6.15
+            ],
+            [
+              "sportium",
+              6.15
+            ],
+            [
+              "staryes",
+              6.15
+            ],
+            [
+              "admiralbet",
+              6.1
+            ],
+            [
+              "starvegas",
+              6.1
+            ],
+            [
+              "quigioco",
+              6
+            ],
+            [
+              "daznbet",
+              5.9
+            ],
+            [
+              "domusbet",
+              5.8
+            ],
+            [
+              "stanleybet",
+              5.8
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Volley Lube",
+          "probModello": null,
+          "probModelloStudio": 0.8599112051937224,
+          "probPinnacle": 0.8613570020459627,
+          "quota": 1.07,
+          "fonteQuota": "mediana di 109 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Volley Lube vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.11
+            ],
+            [
+              "netwin",
+              1.11
+            ],
+            [
+              "starcasino",
+              1.11
+            ],
+            [
+              "betflag",
+              1.1
+            ],
+            [
+              "bgame",
+              1.1
+            ],
+            [
+              "codere",
+              1.1
+            ],
+            [
+              "eurobet",
+              1.1
+            ],
+            [
+              "goldbet",
+              1.1
+            ],
+            [
+              "lottomatica",
+              1.1
+            ],
+            [
+              "marathonbet",
+              1.1
+            ],
+            [
+              "perlaplay",
+              1.1
+            ],
+            [
+              "planetwin365",
+              1.1
+            ],
+            [
+              "sportbet",
+              1.1
+            ],
+            [
+              "sunbet",
+              1.1
+            ],
+            [
+              "totosi",
+              1.1
+            ],
+            [
+              "williamhill",
+              1.1
+            ],
+            [
+              "winamax",
+              1.1
+            ],
+            [
+              "admiralbet",
+              1.09
+            ],
+            [
+              "betwin360",
+              1.09
+            ],
+            [
+              "casinosanremo",
+              1.09
+            ],
+            [
+              "daznbet",
+              1.09
+            ],
+            [
+              "domusbet",
+              1.09
+            ],
+            [
+              "eplay24",
+              1.09
+            ],
+            [
+              "gioca7",
+              1.09
+            ],
+            [
+              "netbet",
+              1.09
+            ],
+            [
+              "sportium",
+              1.09
+            ],
+            [
+              "stanleybet",
+              1.09
+            ],
+            [
+              "starvegas",
+              1.09
+            ],
+            [
+              "staryes",
+              1.09
+            ],
+            [
+              "vincitu",
+              1.09
+            ],
+            [
+              "zonagioco",
+              1.077
+            ],
+            [
+              "fastbet",
+              1.071
+            ],
+            [
+              "quigioco",
+              1.07
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "206fe2643d23e117",
+        "c9cc7af99eca52ed"
+      ],
+      "idPartita": "pallavolo-2026-12-02-skra-belchatow-cuprum-stilon-gorzow",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "Skra Belchatow - Cuprum Stilon Gorzow",
+      "casa": "Skra Belchatow",
+      "trasferta": "Cuprum Stilon Gorzow",
+      "inizio": "2026-12-02T20:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Skra Belchatow": 1496,
+        "Cuprum Stilon Gorzow": 1297
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Skra Belchatow 1496 – Cuprum Stilon Gorzow 1297, vantaggio campo compreso: vittoria della casa 82% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Skra Belchatow",
+          "probModello": null,
+          "probModelloStudio": 0.8164844668065334,
+          "probPinnacle": 0.6670464720127678,
+          "quota": 1.39,
+          "fonteQuota": "mediana di 23 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Skra Belchatow vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.4
+            ],
+            [
+              "bgame",
+              1.4
+            ],
+            [
+              "codere",
+              1.4
+            ],
+            [
+              "marathonbet",
+              1.4
+            ],
+            [
+              "netwin",
+              1.4
+            ],
+            [
+              "perlaplay",
+              1.4
+            ],
+            [
+              "sportbet",
+              1.4
+            ],
+            [
+              "starcasino",
+              1.4
+            ],
+            [
+              "sunbet",
+              1.4
+            ],
+            [
+              "totosi",
+              1.4
+            ],
+            [
+              "betflag",
+              1.39
+            ],
+            [
+              "eurobet",
+              1.39
+            ],
+            [
+              "goldbet",
+              1.39
+            ],
+            [
+              "lottomatica",
+              1.39
+            ],
+            [
+              "planetwin365",
+              1.39
+            ],
+            [
+              "vincitu",
+              1.39
+            ],
+            [
+              "williamhill",
+              1.39
+            ],
+            [
+              "admiralbet",
+              1.38
+            ],
+            [
+              "daznbet",
+              1.38
+            ],
+            [
+              "domusbet",
+              1.38
+            ],
+            [
+              "stanleybet",
+              1.38
+            ],
+            [
+              "starvegas",
+              1.38
+            ],
+            [
+              "quigioco",
+              1.36
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Cuprum Stilon Gorzow",
+          "probModello": null,
+          "probModelloStudio": 0.18351553319346658,
+          "probPinnacle": 0.332953527987232,
+          "quota": 2.8,
+          "fonteQuota": "mediana di 23 bookmaker (odss-api)",
+          "oraQuota": "2026-12-02T01:21:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Cuprum Stilon Gorzow vince la partita.",
+          "bookmaker": [
+            [
+              "admiralbet",
+              2.8
+            ],
+            [
+              "betsson",
+              2.8
+            ],
+            [
+              "bgame",
+              2.8
+            ],
+            [
+              "codere",
+              2.8
+            ],
+            [
+              "eurobet",
+              2.8
+            ],
+            [
+              "marathonbet",
+              2.8
+            ],
+            [
+              "netwin",
+              2.8
+            ],
+            [
+              "perlaplay",
+              2.8
+            ],
+            [
+              "sportbet",
+              2.8
+            ],
+            [
+              "starcasino",
+              2.8
+            ],
+            [
+              "starvegas",
+              2.8
+            ],
+            [
+              "sunbet",
+              2.8
+            ],
+            [
+              "totosi",
+              2.8
+            ],
+            [
+              "vincitu",
+              2.8
+            ],
+            [
+              "williamhill",
+              2.8
+            ],
+            [
+              "betflag",
+              2.78
+            ],
+            [
+              "goldbet",
+              2.78
+            ],
+            [
+              "lottomatica",
+              2.78
+            ],
+            [
+              "planetwin365",
+              2.78
+            ],
+            [
+              "domusbet",
+              2.75
+            ],
+            [
+              "stanleybet",
+              2.75
+            ],
+            [
+              "daznbet",
+              2.74
+            ],
+            [
+              "quigioco",
+              2.73
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
