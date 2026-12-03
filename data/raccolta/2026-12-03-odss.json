@@ -1,0 +1,269 @@
+{
+  "data": "2026-12-03",
+  "generataAlle": "2026-12-03T06:31:38+01:00",
+  "fonte": "odss-api.com",
+  "esito": "ok",
+  "richieste": 2,
+  "rimaste": 440,
+  "diagnostica": {
+    "righe": 1577,
+    "righeUsate": 815,
+    "senzaIntero": 2,
+    "doppie": 0,
+    "periodiVisti": {
+      "match|full_time": 815,
+      "match|1st_half": 533,
+      "match|2nd_half": 229
+    }
+  },
+  "erroriGiro": [
+    "odss-api alle 06:31: 2 partite senza righe a tempo intero (full_time), senza quote: Masar - Delta United, Envigado - Cartagena"
+  ],
+  "eventi": [
+    {
+      "id": "4a9a71a6404c57e4",
+      "campionato": "Premier League",
+      "casa": "Tottenham Hotspur",
+      "trasferta": "Fulham",
+      "inizio": "2026-12-03T20:00:00Z",
+      "mercati": {
+        "1x2": {
+          "miei": {},
+          "prob": {
+            "HOME": 0.5434,
+            "DRAW": 0.2554,
+            "AWAY": 0.2012
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "HOME": {
+              "quota": 1.75,
+              "n": 15
+            },
+            "DRAW": {
+              "quota": 3.75,
+              "n": 15
+            },
+            "AWAY": {
+              "quota": 4.5,
+              "n": 15
+            }
+          },
+          "italiani": {
+            "HOME": [
+              [
+                "bwin",
+                1.73
+              ],
+              [
+                "giocodigitale",
+                1.73
+              ]
+            ],
+            "DRAW": [
+              [
+                "bwin",
+                3.7
+              ],
+              [
+                "giocodigitale",
+                3.7
+              ]
+            ],
+            "AWAY": [
+              [
+                "bwin",
+                4.4
+              ],
+              [
+                "giocodigitale",
+                4.4
+              ]
+            ]
+          }
+        },
+        "ou|2.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.5,
+            "OVER": 0.5
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 1.89,
+              "n": 18
+            },
+            "OVER": {
+              "quota": 1.85,
+              "n": 18
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "giocodigitale",
+                1.85
+              ],
+              [
+                "bwin",
+                1.83
+              ]
+            ],
+            "OVER": [
+              [
+                "giocodigitale",
+                1.85
+              ],
+              [
+                "bwin",
+                1.83
+              ]
+            ]
+          }
+        },
+        "ou|1.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.2546,
+            "OVER": 0.7454
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 3.6,
+              "n": 14
+            },
+            "OVER": {
+              "quota": 1.26,
+              "n": 14
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "giocodigitale",
+                3.6
+              ],
+              [
+                "bwin",
+                3.5
+              ]
+            ],
+            "OVER": [
+              [
+                "giocodigitale",
+                1.26
+              ],
+              [
+                "bwin",
+                1.25
+              ]
+            ]
+          }
+        },
+        "ou|3.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.7055,
+            "OVER": 0.2945
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 1.32,
+              "n": 14
+            },
+            "OVER": {
+              "quota": 3.1,
+              "n": 14
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "giocodigitale",
+                1.32
+              ],
+              [
+                "bwin",
+                1.31
+              ]
+            ],
+            "OVER": [
+              [
+                "bwin",
+                3.1
+              ],
+              [
+                "giocodigitale",
+                3.1
+              ]
+            ]
+          }
+        },
+        "dc": {
+          "miei": {},
+          "prob": {
+            "12": 0.7513,
+            "1X": 0.7937,
+            "X2": 0.4572
+          },
+          "fonteProb": "mediana di 7 bookmaker",
+          "mediana": {
+            "12": {
+              "quota": 1.28,
+              "n": 7
+            },
+            "1X": {
+              "quota": 1.22,
+              "n": 7
+            },
+            "X2": {
+              "quota": 2.1,
+              "n": 7
+            }
+          },
+          "italiani": {
+            "12": [
+              [
+                "bwin",
+                1.26
+              ],
+              [
+                "giocodigitale",
+                1.26
+              ]
+            ],
+            "1X": [
+              [
+                "bwin",
+                1.19
+              ],
+              [
+                "giocodigitale",
+                1.19
+              ]
+            ],
+            "X2": [
+              [
+                "bwin",
+                2
+              ],
+              [
+                "giocodigitale",
+                2
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "completamento": {
+    "alle": "2026-12-03T06:31:39+01:00",
+    "partite": 1,
+    "completate": 1,
+    "richieste": 1
+  }
+}
