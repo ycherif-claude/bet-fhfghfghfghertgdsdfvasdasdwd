@@ -108,6 +108,26 @@
       ],
       "alle": "2026-12-05T00:16:24+01:00",
       "regola": true
+    },
+    "nba-2026-12-04-dallas-mavericks-san-antonio-spurs-totale-punti-222-5-over-222-5": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-05T05:24:47+01:00"
+    },
+    "calcio-2026-12-04-tokyo-verdy-1969-kyoto-sanga-1x2-2": {
+      "esito": "annullata",
+      "motivo": "regola automatica (troppo tardi per Claude): quota 2,33 sotto la minima 2,47",
+      "problemi": [
+        {
+          "tipo": "quota",
+          "testo": "quota 2,33 sotto la minima 2,47"
+        }
+      ],
+      "dettagli": [
+        "formazioni ufficiali uscite (giocatori chiave non indicati dal giro del mattino)"
+      ],
+      "alle": "2026-12-05T05:24:47+01:00",
+      "regola": true
     }
   },
   "claude": {
@@ -156,6 +176,12 @@
       "motivo": "formazione non controllata (controllo non eseguito prima dell'inizio)",
       "pronostico": "Under/Over casa 0.5|Over 0.5",
       "alle": "2026-12-05T00:16:24+01:00"
+    },
+    "calcio-2026-12-04-jef-united-ichihara-chiba-kashima-antlers|Under/Over trasferta 0.5|Over 0.5": {
+      "esito": "non-controllata",
+      "motivo": "formazione non controllata (controllo non eseguito prima dell'inizio)",
+      "pronostico": "Under/Over trasferta 0.5|Over 0.5",
+      "alle": "2026-12-05T05:24:47+01:00"
     }
   }
 }

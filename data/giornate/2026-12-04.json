@@ -1864,9 +1864,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 2,33 sotto la minima 2,47",
+      "oraUltimoControllo": "2026-12-05T05:24:47+01:00",
       "esito": null,
       "prova": true
     },
@@ -5387,7 +5387,13 @@
               "leovegas",
               1.33
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.38,
+            "prob": 0.6798096532970768,
+            "alle": "2026-12-05T05:24:47+01:00",
+            "minutiPrima": 35
+          }
         },
         {
           "sport": "calcio",
@@ -5480,7 +5486,13 @@
               "leovegas",
               1.26
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6809064263722617,
+            "alle": "2026-12-05T05:24:47+01:00",
+            "minutiPrima": 35
+          }
         },
         {
           "sport": "calcio",
@@ -8071,7 +8083,13 @@
               "leovegas",
               1.33
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.38,
+            "prob": 0.6798096532970768,
+            "alle": "2026-12-05T05:24:47+01:00",
+            "minutiPrima": 35
+          }
         },
         {
           "sport": "calcio",
@@ -8164,7 +8182,13 @@
               "leovegas",
               1.26
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6809064263722617,
+            "alle": "2026-12-05T05:24:47+01:00",
+            "minutiPrima": 35
+          }
         },
         {
           "sport": "calcio",
@@ -10053,7 +10077,13 @@
               "leovegas",
               1.33
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.38,
+            "prob": 0.6798096532970768,
+            "alle": "2026-12-05T05:24:47+01:00",
+            "minutiPrima": 35
+          }
         },
         {
           "sport": "calcio",
@@ -10146,7 +10176,13 @@
               "leovegas",
               1.26
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6809064263722617,
+            "alle": "2026-12-05T05:24:47+01:00",
+            "minutiPrima": 35
+          }
         },
         {
           "sport": "calcio",
@@ -12892,7 +12928,13 @@
               "leovegas",
               1.26
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6809064263722617,
+            "alle": "2026-12-05T05:24:47+01:00",
+            "minutiPrima": 35
+          }
         },
         {
           "sport": "calcio",
@@ -14280,7 +14322,21 @@
                 "leovegas",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            },
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 1.38,
@@ -14925,7 +14981,13 @@
                 "leovegas",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 2.01,
@@ -16027,7 +16089,13 @@
                 "leovegas",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 1.9,
@@ -17584,7 +17652,13 @@
                 "leovegas",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 2.01,
@@ -18090,7 +18164,13 @@
                 "leovegas",
                 1.26
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.6809064263722617,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 1.94,
@@ -20821,7 +20901,13 @@
                 "leovegas",
                 1.26
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.6809064263722617,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 1.82,
@@ -23187,7 +23273,13 @@
                 "leovegas",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 2.01,
@@ -24289,7 +24381,13 @@
                 "leovegas",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 1.9,
@@ -25846,7 +25944,13 @@
                 "leovegas",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.38,
+              "prob": 0.6798096532970768,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 2.01,
@@ -26352,7 +26456,13 @@
                 "leovegas",
                 1.26
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.6809064263722617,
+              "alle": "2026-12-05T05:24:47+01:00",
+              "minutiPrima": 35
+            }
           }
         ],
         "quota": 1.94,
