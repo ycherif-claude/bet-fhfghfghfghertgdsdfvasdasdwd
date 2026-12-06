@@ -1538,9 +1538,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "in_revisione",
+      "motivoStato": "in revisione: quota 2,55 sotto la minima 2,56",
+      "oraUltimoControllo": "2026-12-06T19:54:36+01:00",
       "esito": null,
       "prova": true
     },
@@ -6735,7 +6735,15 @@
                 "leovegas",
                 1.3
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.35,
+              "prob": 0.6860986547085202,
+              "alle": "2026-12-06T19:54:36+01:00",
+              "minutiPrima": 95
+            }
           }
         ],
         "quota": 1.33,
