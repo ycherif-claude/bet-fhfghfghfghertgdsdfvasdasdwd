@@ -1185,7 +1185,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "gambe": [
@@ -1379,7 +1379,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1419,7 +1419,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1459,7 +1459,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1499,7 +1499,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1578,9 +1578,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): mercato contro: da 31% a 26%, confermata con l'avviso",
+      "oraUltimoControllo": "2026-12-07T01:47:33+01:00",
       "esito": null,
       "prova": true
     },
@@ -1701,7 +1701,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -3101,7 +3101,13 @@
               "sunbet",
               1.47
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.53,
+            "prob": 0.6154977930358018,
+            "alle": "2026-12-07T01:47:33+01:00",
+            "minutiPrima": 12
+          }
         }
       ],
       "quota": 33.91,
@@ -4538,7 +4544,13 @@
               "sunbet",
               1.47
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.53,
+            "prob": 0.6154977930358018,
+            "alle": "2026-12-07T01:47:33+01:00",
+            "minutiPrima": 12
+          }
         }
       ],
       "quota": 44.09,
@@ -5750,7 +5762,13 @@
               "fastbet",
               1.32
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.32,
+            "prob": 0.7427658395735266,
+            "alle": "2026-12-07T01:47:33+01:00",
+            "minutiPrima": 12
+          }
         }
       ],
       "quota": 3.92,
@@ -6366,7 +6384,13 @@
               "fastbet",
               1.32
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.32,
+            "prob": 0.7427658395735266,
+            "alle": "2026-12-07T01:47:33+01:00",
+            "minutiPrima": 12
+          }
         }
       ],
       "quota": 4.22,
@@ -7087,7 +7111,21 @@
                 "leovegas",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.44,
+              "prob": 0.6581096849474912,
+              "alle": "2026-12-07T01:47:33+01:00",
+              "minutiPrima": 12
+            },
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.44,
+              "prob": 0.6581096849474912,
+              "alle": "2026-12-07T01:47:33+01:00",
+              "minutiPrima": 12
+            }
           }
         ],
         "quota": 1.44,
@@ -8634,7 +8672,13 @@
                 "fastbet",
                 1.32
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.32,
+              "prob": 0.7427658395735266,
+              "alle": "2026-12-07T01:47:33+01:00",
+              "minutiPrima": 12
+            }
           }
         ],
         "quota": 1.76,
