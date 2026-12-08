@@ -1,20 +1,232 @@
 {
   "data": "2026-12-08",
-  "generataAlle": "2026-12-08T08:08:10+01:00",
-  "giro": "claude",
+  "generataAlle": "2026-12-08T22:34:32+01:00",
+  "giro": "riserva",
   "notizieControllate": false,
   "prova": true,
-  "competizioniNonCoperte": [],
-  "candidati": [],
+  "competizioniNonCoperte": [
+    "Champions League maschile: senza storico gratuito della stagione in corso"
+  ],
+  "candidati": [
+    {
+      "id": "nba-2026-12-08-atlanta-hawks-boston-celtics-vincente-atlanta-hawks",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Atlanta Hawks - Boston Celtics",
+      "idPartita": "nba-2026-12-08-atlanta-hawks-boston-celtics",
+      "inizio": "2026-12-09T01:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Atlanta Hawks",
+      "prob": 0.39174282255127285,
+      "quota": 2.6,
+      "fonteQuota": "mediana di 80 bookmaker (odss-api)",
+      "oraQuota": "2026-12-08T18:06:48+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Atlanta Hawks 106 – Boston Celtics 109 (stagione in corso e precedente)",
+        "Modello 42%, Pinnacle 37%, probabilità usata 39%",
+        "Quota mediana 2,60 su 80 bookmaker alle 18:06",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Atlanta Hawks vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.41844402798007246,
+      "probPinnacle": 0.36504161712247324,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs-vincente-memphis-grizzlies",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Memphis Grizzlies - San Antonio Spurs",
+      "idPartita": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs",
+      "inizio": "2026-12-09T03:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Memphis Grizzlies",
+      "prob": 0.3570635149085302,
+      "quota": 3.7,
+      "fonteQuota": "mediana di 80 bookmaker (odss-api)",
+      "oraQuota": "2026-12-08T18:06:48+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Memphis Grizzlies 112 – San Antonio Spurs 113 (stagione in corso e precedente)",
+        "Modello 46%, Pinnacle 25%, probabilità usata 36%",
+        "Quota mediana 3,70 su 80 bookmaker alle 18:06",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Memphis Grizzlies vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.4613541167989635,
+      "probPinnacle": 0.25277291301809696,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs-handicap-piu-8-5-casa",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Memphis Grizzlies - San Antonio Spurs",
+      "idPartita": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs",
+      "inizio": "2026-12-09T03:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap +8.5",
+      "selezione": "casa",
+      "prob": 0.5941881351731364,
+      "quota": 1.88,
+      "fonteQuota": "mediana di 74 bookmaker (odss-api)",
+      "oraQuota": "2026-12-08T18:06:48+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Memphis Grizzlies 112 – San Antonio Spurs 113 (stagione in corso e precedente)",
+        "Modello 69%, Pinnacle 50%, probabilità usata 59%",
+        "Quota mediana 1,88 su 74 bookmaker alle 18:06",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Memphis Grizzlies perdono con meno di 9 punti di scarto o vincono, supplementari compresi. Gioca solo su Memphis Grizzlies +8.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6929845652771485,
+      "probPinnacle": 0.49539170506912444,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs-totale-punti-218-5-over-218-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Memphis Grizzlies - San Antonio Spurs",
+      "idPartita": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs",
+      "inizio": "2026-12-09T03:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 218.5",
+      "selezione": "Over 218.5",
+      "prob": 0.5688991139836551,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 75 bookmaker (odss-api)",
+      "oraQuota": "2026-12-08T18:06:48+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Memphis Grizzlies 112 – San Antonio Spurs 113 (stagione in corso e precedente)",
+        "Modello 64%, Pinnacle 50%, probabilità usata 57%",
+        "Quota mediana 1,87 su 75 bookmaker alle 18:06",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 218.5: Over vince se le due squadre segnano almeno 219 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (218.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6377982279673102,
+      "probPinnacle": 0.5,
+      "correzioneNotizie": null
+    }
+  ],
   "pronostici": [],
-  "giocate": [],
-  "scartate": [],
+  "giocate": [
+    {
+      "id": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs-vincente-memphis-grizzlies",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Memphis Grizzlies - San Antonio Spurs",
+      "idPartita": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs",
+      "inizio": "2026-12-09T03:40:00+01:00",
+      "tipo": "speciale",
+      "mercato": "Vincente",
+      "selezione": "Memphis Grizzlies",
+      "prob": 0.3570635149085302,
+      "quota": 3.7,
+      "fonteQuota": "mediana di 80 bookmaker (odss-api)",
+      "oraQuota": "2026-12-08T18:06:48+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Memphis Grizzlies 112 – San Antonio Spurs 113 (stagione in corso e precedente)",
+        "Modello 46%, Pinnacle 25%, probabilità usata 36%",
+        "Quota mediana 3,70 su 80 bookmaker alle 18:06",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Memphis Grizzlies vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.4613541167989635,
+      "probPinnacle": 0.25277291301809696,
+      "correzioneNotizie": null,
+      "value": 0.3211350051615618,
+      "quotaMinima": 3.09,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "nba-2026-12-08-atlanta-hawks-boston-celtics-vincente-atlanta-hawks",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Atlanta Hawks - Boston Celtics",
+      "idPartita": "nba-2026-12-08-atlanta-hawks-boston-celtics",
+      "inizio": "2026-12-09T01:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Atlanta Hawks",
+      "prob": 0.39174282255127285,
+      "quota": 2.6,
+      "fonteQuota": "mediana di 80 bookmaker (odss-api)",
+      "oraQuota": "2026-12-08T18:06:48+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Atlanta Hawks 106 – Boston Celtics 109 (stagione in corso e precedente)",
+        "Modello 42%, Pinnacle 37%, probabilità usata 39%",
+        "Quota mediana 2,60 su 80 bookmaker alle 18:06",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Atlanta Hawks vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.41844402798007246,
+      "probPinnacle": 0.36504161712247324,
+      "correzioneNotizie": null,
+      "value": 0.01853133863330947,
+      "quotaMinima": 2.69,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    }
+  ],
+  "taraturaModello": {
+    "calcio": {
+      "a": 0.4482,
+      "b": 0.6168,
+      "partite": 1203
+    },
+    "nba": {
+      "a": 0.0802,
+      "b": 0.8568,
+      "partite": 77
+    }
+  },
+  "scartate": [
+    {
+      "idCandidato": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs-handicap-piu-8-5-casa",
+      "motivo": "altra giocata sulla stessa partita"
+    },
+    {
+      "idCandidato": "nba-2026-12-08-memphis-grizzlies-san-antonio-spurs-totale-punti-218-5-over-218-5",
+      "motivo": "altra giocata sulla stessa partita"
+    }
+  ],
   "erroriGiro": [
-    "Raccolta di oggi mancante: data/raccolta/2026-12-08.json",
-    "Raccolta NBA di oggi mancante: data/raccolta/2026-12-08-nba.json",
-    "Raccolta tennis di oggi mancante: data/raccolta/2026-12-08-tennis.json",
-    "Raccolta basket di oggi mancante: data/raccolta/2026-12-08-basket.json",
-    "Raccolta pallavolo di oggi mancante: data/raccolta/2026-12-08-pallavolo.json",
+    "Quote Champions League: 2 partite su 9 non trovate su odss-api, quote da The Odds API",
+    "Quote Serie B: 1 partite su 2 non trovate su odss-api, quote da The Odds API",
+    "Esiti alle 18:06: Giocata calcio-2026-10-23-gateshead-tamworth-1x2-1 senza esito da 45 giorni",
+    "Esiti alle 18:06: Giocata calcio-2026-11-01-tenerife-andorra-cf-1x2-2 senza esito da 36 giorni",
+    "Esiti alle 18:06: Giocata calcio-2026-11-06-cd-castellon-sd-eibar-under-over-1-5-under-1-5 senza esito da 31 giorni",
+    "Esiti alle 18:06: Giocata calcio-2026-11-08-andorra-cf-mallorca-1x2-1 senza esito da 30 giorni",
+    "Esiti alle 18:06: Giocata calcio-2026-11-08-estoril-cs-maritimo-under-over-2-5-over-2-5 senza esito da 30 giorni",
+    "Esiti alle 18:06: Giocata calcio-2026-11-14-leicester-city-bradford-city-doppia-chance-x2 senza esito da 24 giorni",
+    "Esiti alle 18:06: Giocata calcio-2026-11-14-carlisle-united-boston-united-angoli-under-over-11-5-over-11-5 senza esito da 24 giorni",
+    "odss-api alle 18:06: 2 eventi NBA con casa e trasferta invertite rispetto al calendario, ignorati: Boston Celtics - Atlanta Hawks, San Antonio Spurs - Memphis Grizzlies",
+    "Esiti tennis alle 18:12: Giocata M-tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova+nba-2026-11-13-new-orleans-pelicans-memphis-grizzlies-totale-punti-234-5-over-234-5 senza esito da 24 giorni",
+    "Esiti tennis alle 18:12: Giocata tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova senza esito da 24 giorni",
+    "Giro di Claude non eseguito: notizie non controllate",
+    "27 partite già iniziate escluse",
     "Pronostici del 02/12 senza esito dopo 4 giorni (partita non trovata nella fonte degli esiti): Inter Miami CF - Columbus Crew, Chicago Fire FC - Charlotte FC, FC Dallas - Portland Timbers, Nashville SC - FC Cincinnati, Vancouver Whitecaps - Real Salt Lake"
   ],
   "schedinePronostici": []
