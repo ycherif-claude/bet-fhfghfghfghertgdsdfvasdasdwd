@@ -1,20 +1,44 @@
 {
   "data": "2026-12-09",
-  "generataAlle": "2026-12-09T08:08:13+01:00",
-  "giro": "claude",
+  "generataAlle": "2026-12-10T01:21:58+01:00",
+  "giro": "riserva",
   "notizieControllate": false,
   "prova": true,
-  "competizioniNonCoperte": [],
+  "competizioniNonCoperte": [
+    "Serie A1 femminile: senza storico gratuito della stagione in corso",
+    "Champions League maschile: senza storico gratuito della stagione in corso"
+  ],
   "candidati": [],
   "pronostici": [],
   "giocate": [],
+  "taraturaModello": {
+    "calcio": {
+      "a": 0.4482,
+      "b": 0.6168,
+      "partite": 1203
+    },
+    "nba": {
+      "a": 0.0802,
+      "b": 0.8568,
+      "partite": 77
+    }
+  },
   "scartate": [],
   "erroriGiro": [
-    "Raccolta di oggi mancante: data/raccolta/2026-12-09.json",
-    "Raccolta NBA di oggi mancante: data/raccolta/2026-12-09-nba.json",
-    "Raccolta tennis di oggi mancante: data/raccolta/2026-12-09-tennis.json",
-    "Raccolta basket di oggi mancante: data/raccolta/2026-12-09-basket.json",
-    "Raccolta pallavolo di oggi mancante: data/raccolta/2026-12-09-pallavolo.json"
+    "Quote LaLiga: nessuna partita su odss-api, quote da The Odds API",
+    "Quote Champions League: 4 partite su 9 non trovate su odss-api, quote da The Odds API",
+    "Quote Serie B: nessuna partita su odss-api, quote da The Odds API",
+    "Esiti alle 20:21: Giocata calcio-2026-10-23-gateshead-tamworth-1x2-1 senza esito da 47 giorni",
+    "Esiti alle 20:21: Giocata calcio-2026-11-01-tenerife-andorra-cf-1x2-2 senza esito da 37 giorni",
+    "Esiti alle 20:21: Giocata calcio-2026-11-06-cd-castellon-sd-eibar-under-over-1-5-under-1-5 senza esito da 32 giorni",
+    "Esiti alle 20:21: Giocata calcio-2026-11-08-andorra-cf-mallorca-1x2-1 senza esito da 31 giorni",
+    "Esiti alle 20:21: Giocata calcio-2026-11-08-estoril-cs-maritimo-under-over-2-5-over-2-5 senza esito da 31 giorni",
+    "Esiti alle 20:21: Giocata calcio-2026-11-14-leicester-city-bradford-city-doppia-chance-x2 senza esito da 25 giorni",
+    "Esiti alle 20:21: Giocata calcio-2026-11-14-carlisle-united-boston-united-angoli-under-over-11-5-over-11-5 senza esito da 25 giorni",
+    "Esiti tennis alle 20:27: Giocata M-tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova+nba-2026-11-13-new-orleans-pelicans-memphis-grizzlies-totale-punti-234-5-over-234-5 senza esito da 25 giorni",
+    "Esiti tennis alle 20:27: Giocata tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova senza esito da 25 giorni",
+    "Giro di Claude non eseguito: notizie non controllate",
+    "25 partite già iniziate escluse"
   ],
   "schedinePronostici": []
 }
