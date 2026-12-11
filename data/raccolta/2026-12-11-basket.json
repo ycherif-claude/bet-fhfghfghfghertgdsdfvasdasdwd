@@ -1,0 +1,547 @@
+{
+  "data": "2026-12-11",
+  "generataAlle": "2026-12-11T23:26:05+01:00",
+  "crediti": {
+    "usati": 0,
+    "rimasti": 439
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [],
+  "partite": [
+    {
+      "idOdss": [
+        "820b31d2f4fb8b65",
+        "85fe3443621c199e"
+      ],
+      "idPartita": "basket-2026-12-11-cairns-taipans-brisbane-bullets",
+      "sport": "basket",
+      "competizione": "NBL (Australia)",
+      "partita": "Cairns Taipans - Brisbane Bullets",
+      "casa": "Cairns Taipans",
+      "trasferta": "Brisbane Bullets",
+      "inizio": "2026-12-12T07:36:00+01:00",
+      "modello": "basket",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 97.5,
+        "trasferta": 92.5
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Punti attesi: Cairns Taipans 98 – Brisbane Bullets 93 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Cairns Taipans",
+          "probModello": 0.6481063342831436,
+          "probPinnacle": 0.6655691439322671,
+          "quota": 1.44,
+          "fonteQuota": "mediana di 163 bookmaker (odss-api)",
+          "oraQuota": "2026-12-11T23:26:05+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Cairns Taipans vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.47
+            ],
+            [
+              "888sport",
+              1.45
+            ],
+            [
+              "888sport_it",
+              1.45
+            ],
+            [
+              "winamax",
+              1.43
+            ],
+            [
+              "bwin",
+              1.42
+            ],
+            [
+              "giocodigitale",
+              1.42
+            ],
+            [
+              "fastbet",
+              1.417
+            ],
+            [
+              "zonagioco",
+              1.417
+            ],
+            [
+              "betwin360",
+              1.41
+            ],
+            [
+              "casinosanremo",
+              1.41
+            ],
+            [
+              "daznbet",
+              1.41
+            ],
+            [
+              "eplay24",
+              1.41
+            ],
+            [
+              "gioca7",
+              1.41
+            ],
+            [
+              "netbet",
+              1.41
+            ],
+            [
+              "sportium",
+              1.41
+            ],
+            [
+              "staryes",
+              1.41
+            ],
+            [
+              "vincitu",
+              1.41
+            ],
+            [
+              "admiralbet",
+              1.4
+            ],
+            [
+              "betflag",
+              1.4
+            ],
+            [
+              "eurobet",
+              1.4
+            ],
+            [
+              "stanleybet",
+              1.4
+            ],
+            [
+              "starvegas",
+              1.4
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Brisbane Bullets",
+          "probModello": 0.3518936657168563,
+          "probPinnacle": 0.3344308560677328,
+          "quota": 2.65,
+          "fonteQuota": "mediana di 163 bookmaker (odss-api)",
+          "oraQuota": "2026-12-11T23:26:05+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Brisbane Bullets vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "winamax",
+              2.7
+            ],
+            [
+              "admiralbet",
+              2.65
+            ],
+            [
+              "betflag",
+              2.65
+            ],
+            [
+              "leovegas",
+              2.65
+            ],
+            [
+              "starvegas",
+              2.65
+            ],
+            [
+              "vincitu",
+              2.65
+            ],
+            [
+              "daznbet",
+              2.63
+            ],
+            [
+              "betwin360",
+              2.62
+            ],
+            [
+              "casinosanremo",
+              2.62
+            ],
+            [
+              "eplay24",
+              2.62
+            ],
+            [
+              "gioca7",
+              2.62
+            ],
+            [
+              "netbet",
+              2.62
+            ],
+            [
+              "sportium",
+              2.62
+            ],
+            [
+              "staryes",
+              2.62
+            ],
+            [
+              "888sport",
+              2.6
+            ],
+            [
+              "888sport_it",
+              2.6
+            ],
+            [
+              "fastbet",
+              2.6
+            ],
+            [
+              "stanleybet",
+              2.6
+            ],
+            [
+              "zonagioco",
+              2.6
+            ],
+            [
+              "eurobet",
+              2.55
+            ],
+            [
+              "bwin",
+              2.5
+            ],
+            [
+              "giocodigitale",
+              2.5
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -5.5",
+          "selezione": "casa",
+          "probModello": 0.4855061763194801,
+          "probPinnacle": 0.48741721854304637,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-11T23:26:05+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Cairns Taipans vincono con almeno 6 punti di scarto, supplementari compresi. Gioca solo su Cairns Taipans -5.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.96
+            ],
+            [
+              "888sport",
+              1.93
+            ],
+            [
+              "888sport_it",
+              1.93
+            ],
+            [
+              "betflag",
+              1.88
+            ],
+            [
+              "admiralbet",
+              1.85
+            ],
+            [
+              "bwin",
+              1.85
+            ],
+            [
+              "giocodigitale",
+              1.85
+            ],
+            [
+              "starvegas",
+              1.85
+            ],
+            [
+              "stanleybet",
+              1.84
+            ],
+            [
+              "fastbet",
+              1.833
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "casinosanremo",
+              1.83
+            ],
+            [
+              "gioca7",
+              1.83
+            ],
+            [
+              "netbet",
+              1.83
+            ],
+            [
+              "staryes",
+              1.83
+            ],
+            [
+              "daznbet",
+              1.82
+            ],
+            [
+              "vincitu",
+              1.73
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -5.5",
+          "selezione": "trasferta",
+          "probModello": 0.5144938236805199,
+          "probPinnacle": 0.5125827814569537,
+          "quota": 1.85,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-11T23:26:05+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Brisbane Bullets perdono con meno di 6 punti di scarto o vincono, supplementari compresi. Gioca solo su Brisbane Bullets +5.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "fastbet",
+              1.833
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "leovegas",
+              1.83
+            ],
+            [
+              "admiralbet",
+              1.82
+            ],
+            [
+              "starvegas",
+              1.82
+            ],
+            [
+              "888sport",
+              1.8
+            ],
+            [
+              "888sport_it",
+              1.8
+            ],
+            [
+              "betflag",
+              1.8
+            ],
+            [
+              "casinosanremo",
+              1.8
+            ],
+            [
+              "gioca7",
+              1.8
+            ],
+            [
+              "netbet",
+              1.8
+            ],
+            [
+              "stanleybet",
+              1.8
+            ],
+            [
+              "staryes",
+              1.8
+            ],
+            [
+              "bwin",
+              1.78
+            ],
+            [
+              "daznbet",
+              1.78
+            ],
+            [
+              "giocodigitale",
+              1.78
+            ],
+            [
+              "vincitu",
+              1.69
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 193.5",
+          "selezione": "Over 193.5",
+          "probModello": 0.4194860664152422,
+          "probPinnacle": 0.5105540897097626,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 142 bookmaker (odss-api)",
+          "oraQuota": "2026-12-11T23:26:05+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 193.5: Over vince se le due squadre segnano almeno 194 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (193.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.88
+            ],
+            [
+              "888sport",
+              1.84
+            ],
+            [
+              "888sport_it",
+              1.84
+            ],
+            [
+              "fastbet",
+              1.833
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "daznbet",
+              1.82
+            ],
+            [
+              "casinosanremo",
+              1.81
+            ],
+            [
+              "gioca7",
+              1.81
+            ],
+            [
+              "netbet",
+              1.81
+            ],
+            [
+              "stanleybet",
+              1.81
+            ],
+            [
+              "staryes",
+              1.81
+            ],
+            [
+              "admiralbet",
+              1.8
+            ],
+            [
+              "betflag",
+              1.8
+            ],
+            [
+              "starvegas",
+              1.8
+            ],
+            [
+              "vincitu",
+              1.78
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 193.5",
+          "selezione": "Under 193.5",
+          "probModello": 0.5805139335847578,
+          "probPinnacle": 0.48944591029023754,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 142 bookmaker (odss-api)",
+          "oraQuota": "2026-12-11T23:26:05+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 193.5: Under vince se le due squadre segnano al massimo 193 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (193.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.92
+            ],
+            [
+              "888sport",
+              1.88
+            ],
+            [
+              "888sport_it",
+              1.88
+            ],
+            [
+              "betflag",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.85
+            ],
+            [
+              "fastbet",
+              1.833
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.83
+            ],
+            [
+              "gioca7",
+              1.83
+            ],
+            [
+              "netbet",
+              1.83
+            ],
+            [
+              "stanleybet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "staryes",
+              1.83
+            ],
+            [
+              "vincitu",
+              1.8
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
