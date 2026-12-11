@@ -1,20 +1,2345 @@
 {
   "data": "2026-12-10",
-  "generataAlle": "2026-12-10T08:07:35+01:00",
-  "giro": "claude",
+  "generataAlle": "2026-12-11T03:53:51+01:00",
+  "giro": "riserva",
   "notizieControllate": false,
   "prova": true,
   "competizioniNonCoperte": [],
-  "candidati": [],
+  "candidati": [
+    {
+      "id": "nba-2026-12-10-golden-state-warriors-denver-nuggets-totale-punti-233-5-under-233-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Golden State Warriors - Denver Nuggets",
+      "idPartita": "nba-2026-12-10-golden-state-warriors-denver-nuggets",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 233.5",
+      "selezione": "Under 233.5",
+      "prob": 0.5716713914165303,
+      "quota": 1.84,
+      "fonteQuota": "mediana di 68 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Golden State Warriors 114 – Denver Nuggets 113 (stagione in corso e precedente)",
+        "Modello 63%, Pinnacle 51%, probabilità usata 57%",
+        "Quota mediana 1,84 su 68 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 233.5: Under vince se le due squadre segnano al massimo 233 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (233.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6343035266347137,
+      "probPinnacle": 0.5090392561983471,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-10-los-angeles-lakers-utah-jazz-totale-punti-222-5-over-222-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Los Angeles Lakers - Utah Jazz",
+      "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 222.5",
+      "selezione": "Over 222.5",
+      "prob": 0.5635738783575377,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 70 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Los Angeles Lakers 118 – Utah Jazz 110 (stagione in corso e precedente)",
+        "Modello 62%, Pinnacle 51%, probabilità usata 56%",
+        "Quota mediana 1,87 su 70 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 222.5: Over vince se le due squadre segnano almeno 223 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (222.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.620203312270631,
+      "probPinnacle": 0.5069444444444444,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves-vincente-minnesota-timberwolves",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - Minnesota Timberwolves",
+      "idPartita": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Minnesota Timberwolves",
+      "prob": 0.8397835152803346,
+      "quota": 1.21,
+      "fonteQuota": "mediana di 84 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 103 – Minnesota Timberwolves 120 (stagione in corso e precedente)",
+        "Modello 89%, Pinnacle 79%, probabilità usata 84%",
+        "Quota mediana 1,21 su 84 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Minnesota Timberwolves vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.8916359960779106,
+      "probPinnacle": 0.7879310344827586,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves-handicap-piu-10-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - Minnesota Timberwolves",
+      "idPartita": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap +10.5",
+      "selezione": "trasferta",
+      "prob": 0.5878102552724278,
+      "quota": 1.89,
+      "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 103 – Minnesota Timberwolves 120 (stagione in corso e precedente)",
+        "Modello 68%, Pinnacle 50%, probabilità usata 59%",
+        "Quota mediana 1,89 su 76 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Minnesota Timberwolves vincono con almeno 11 punti di scarto, supplementari compresi. Gioca solo su Minnesota Timberwolves -10.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6802288054757311,
+      "probPinnacle": 0.49539170506912444,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves-totale-punti-216-5-over-216-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - Minnesota Timberwolves",
+      "idPartita": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 216.5",
+      "selezione": "Over 216.5",
+      "prob": 0.5716911861340065,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 103 – Minnesota Timberwolves 120 (stagione in corso e precedente)",
+        "Modello 63%, Pinnacle 51%, probabilità usata 57%",
+        "Quota mediana 1,87 su 76 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 216.5: Over vince se le due squadre segnano almeno 217 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (216.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6310925921903933,
+      "probPinnacle": 0.5122897800776197,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-10-la-clippers-houston-rockets-totale-punti-220-5-over-220-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "LA Clippers - Houston Rockets",
+      "idPartita": "nba-2026-12-10-la-clippers-houston-rockets",
+      "inizio": "2026-12-11T04:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 220.5",
+      "selezione": "Over 220.5",
+      "prob": 0.581141645455439,
+      "quota": 1.85,
+      "fonteQuota": "mediana di 61 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: LA Clippers 108 – Houston Rockets 120 (stagione in corso e precedente)",
+        "Modello 65%, Pinnacle 51%, probabilità usata 58%",
+        "Quota mediana 1,85 su 61 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 220.5: Over vince se le due squadre segnano almeno 221 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.653244034712531,
+      "probPinnacle": 0.5090392561983471,
+      "correzioneNotizie": null
+    }
+  ],
   "pronostici": [],
-  "giocate": [],
-  "scartate": [],
+  "giocate": [
+    {
+      "id": "M-nba-2026-12-10-sacramento-kings-minnesota-timberwolves-handicap-piu-10-5-trasferta+nba-2026-12-10-la-clippers-houston-rockets-totale-punti-220-5-over-220-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - Minnesota Timberwolves + LA Clippers - Houston Rockets",
+      "idPartita": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves+nba-2026-12-10-la-clippers-houston-rockets",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "multipla",
+      "mercato": "Multipla",
+      "selezione": "trasferta + Over 220.5",
+      "prob": 0.3416010189646003,
+      "quota": 3.5,
+      "fonteQuota": null,
+      "oraQuota": null,
+      "quotaDaVerificare": false,
+      "ragionamento": [],
+      "value": 0.1956035663761011,
+      "quotaMinima": 3.08,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "gambe": [
+        {
+          "id": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves-handicap-piu-10-5-trasferta",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "Sacramento Kings - Minnesota Timberwolves",
+          "idPartita": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves",
+          "inizio": "2026-12-11T04:10:00+01:00",
+          "tipo": "singola",
+          "mercato": "Handicap +10.5",
+          "selezione": "trasferta",
+          "prob": 0.5878102552724278,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+          "oraQuota": "2026-12-10T22:16:28+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: Sacramento Kings 103 – Minnesota Timberwolves 120 (stagione in corso e precedente)",
+            "Modello 68%, Pinnacle 50%, probabilità usata 59%",
+            "Quota mediana 1,89 su 76 bookmaker alle 22:16",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Handicap: vince se i Minnesota Timberwolves vincono con almeno 11 punti di scarto, supplementari compresi. Gioca solo su Minnesota Timberwolves -10.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+          ],
+          "probModello": 0.6802288054757311,
+          "probPinnacle": 0.49539170506912444,
+          "correzioneNotizie": null,
+          "value": 0.11096138246488851,
+          "quotaMinima": 1.79,
+          "puntata": {
+            "euro": 5.5,
+            "percentuale": 3
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        },
+        {
+          "id": "nba-2026-12-10-la-clippers-houston-rockets-totale-punti-220-5-over-220-5",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "LA Clippers - Houston Rockets",
+          "idPartita": "nba-2026-12-10-la-clippers-houston-rockets",
+          "inizio": "2026-12-11T04:40:00+01:00",
+          "tipo": "singola",
+          "mercato": "Totale punti 220.5",
+          "selezione": "Over 220.5",
+          "prob": 0.581141645455439,
+          "quota": 1.85,
+          "fonteQuota": "mediana di 61 bookmaker (odss-api)",
+          "oraQuota": "2026-12-10T22:16:28+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: LA Clippers 108 – Houston Rockets 120 (stagione in corso e precedente)",
+            "Modello 65%, Pinnacle 51%, probabilità usata 58%",
+            "Quota mediana 1,85 su 61 bookmaker alle 22:16",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Totale punti 220.5: Over vince se le due squadre segnano almeno 221 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+          ],
+          "probModello": 0.653244034712531,
+          "probPinnacle": 0.5090392561983471,
+          "correzioneNotizie": null,
+          "value": 0.07511204409256211,
+          "quotaMinima": 1.81,
+          "puntata": {
+            "euro": 4,
+            "percentuale": 2.21
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        }
+      ],
+      "prova": true
+    },
+    {
+      "id": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves-handicap-piu-10-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - Minnesota Timberwolves",
+      "idPartita": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap +10.5",
+      "selezione": "trasferta",
+      "prob": 0.5878102552724278,
+      "quota": 1.89,
+      "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 103 – Minnesota Timberwolves 120 (stagione in corso e precedente)",
+        "Modello 68%, Pinnacle 50%, probabilità usata 59%",
+        "Quota mediana 1,89 su 76 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Minnesota Timberwolves vincono con almeno 11 punti di scarto, supplementari compresi. Gioca solo su Minnesota Timberwolves -10.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6802288054757311,
+      "probPinnacle": 0.49539170506912444,
+      "correzioneNotizie": null,
+      "value": 0.11096138246488851,
+      "quotaMinima": 1.79,
+      "puntata": {
+        "euro": 5.5,
+        "percentuale": 3
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "M-nba-2026-12-10-los-angeles-lakers-utah-jazz-totale-punti-222-5-over-222-5+nba-2026-12-10-golden-state-warriors-denver-nuggets-totale-punti-233-5-under-233-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Los Angeles Lakers - Utah Jazz + Golden State Warriors - Denver Nuggets",
+      "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz+nba-2026-12-10-golden-state-warriors-denver-nuggets",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "multipla",
+      "mercato": "Multipla",
+      "selezione": "Over 222.5 + Under 233.5",
+      "prob": 0.322179063206664,
+      "quota": 3.44,
+      "fonteQuota": null,
+      "oraQuota": null,
+      "quotaDaVerificare": false,
+      "ragionamento": [],
+      "value": 0.10829597743092423,
+      "quotaMinima": 3.26,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "gambe": [
+        {
+          "id": "nba-2026-12-10-los-angeles-lakers-utah-jazz-totale-punti-222-5-over-222-5",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "Los Angeles Lakers - Utah Jazz",
+          "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+          "inizio": "2026-12-11T04:10:00+01:00",
+          "tipo": "singola",
+          "mercato": "Totale punti 222.5",
+          "selezione": "Over 222.5",
+          "prob": 0.5635738783575377,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 70 bookmaker (odss-api)",
+          "oraQuota": "2026-12-10T22:16:28+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: Los Angeles Lakers 118 – Utah Jazz 110 (stagione in corso e precedente)",
+            "Modello 62%, Pinnacle 51%, probabilità usata 56%",
+            "Quota mediana 1,87 su 70 bookmaker alle 22:16",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Totale punti 222.5: Over vince se le due squadre segnano almeno 223 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (222.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+          ],
+          "probModello": 0.620203312270631,
+          "probPinnacle": 0.5069444444444444,
+          "correzioneNotizie": null,
+          "value": 0.05388315252859566,
+          "quotaMinima": 1.87,
+          "puntata": {
+            "euro": 3,
+            "percentuale": 1.55
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        },
+        {
+          "id": "nba-2026-12-10-golden-state-warriors-denver-nuggets-totale-punti-233-5-under-233-5",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "Golden State Warriors - Denver Nuggets",
+          "idPartita": "nba-2026-12-10-golden-state-warriors-denver-nuggets",
+          "inizio": "2026-12-11T04:10:00+01:00",
+          "tipo": "singola",
+          "mercato": "Totale punti 233.5",
+          "selezione": "Under 233.5",
+          "prob": 0.5716713914165303,
+          "quota": 1.84,
+          "fonteQuota": "mediana di 68 bookmaker (odss-api)",
+          "oraQuota": "2026-12-10T22:16:28+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: Golden State Warriors 114 – Denver Nuggets 113 (stagione in corso e precedente)",
+            "Modello 63%, Pinnacle 51%, probabilità usata 57%",
+            "Quota mediana 1,84 su 68 bookmaker alle 22:16",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Totale punti 233.5: Under vince se le due squadre segnano al massimo 233 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (233.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+          ],
+          "probModello": 0.6343035266347137,
+          "probPinnacle": 0.5090392561983471,
+          "correzioneNotizie": null,
+          "value": 0.05187536020641592,
+          "quotaMinima": 1.84,
+          "puntata": {
+            "euro": 3,
+            "percentuale": 1.54
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        }
+      ],
+      "prova": true
+    },
+    {
+      "id": "nba-2026-12-10-la-clippers-houston-rockets-totale-punti-220-5-over-220-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "LA Clippers - Houston Rockets",
+      "idPartita": "nba-2026-12-10-la-clippers-houston-rockets",
+      "inizio": "2026-12-11T04:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 220.5",
+      "selezione": "Over 220.5",
+      "prob": 0.581141645455439,
+      "quota": 1.85,
+      "fonteQuota": "mediana di 61 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: LA Clippers 108 – Houston Rockets 120 (stagione in corso e precedente)",
+        "Modello 65%, Pinnacle 51%, probabilità usata 58%",
+        "Quota mediana 1,85 su 61 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 220.5: Over vince se le due squadre segnano almeno 221 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.653244034712531,
+      "probPinnacle": 0.5090392561983471,
+      "correzioneNotizie": null,
+      "value": 0.07511204409256211,
+      "quotaMinima": 1.81,
+      "puntata": {
+        "euro": 4,
+        "percentuale": 2.21
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "nba-2026-12-10-los-angeles-lakers-utah-jazz-totale-punti-222-5-over-222-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Los Angeles Lakers - Utah Jazz",
+      "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 222.5",
+      "selezione": "Over 222.5",
+      "prob": 0.5635738783575377,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 70 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Los Angeles Lakers 118 – Utah Jazz 110 (stagione in corso e precedente)",
+        "Modello 62%, Pinnacle 51%, probabilità usata 56%",
+        "Quota mediana 1,87 su 70 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 222.5: Over vince se le due squadre segnano almeno 223 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (222.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.620203312270631,
+      "probPinnacle": 0.5069444444444444,
+      "correzioneNotizie": null,
+      "value": 0.05388315252859566,
+      "quotaMinima": 1.87,
+      "puntata": {
+        "euro": 3,
+        "percentuale": 1.55
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "nba-2026-12-10-golden-state-warriors-denver-nuggets-totale-punti-233-5-under-233-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Golden State Warriors - Denver Nuggets",
+      "idPartita": "nba-2026-12-10-golden-state-warriors-denver-nuggets",
+      "inizio": "2026-12-11T04:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 233.5",
+      "selezione": "Under 233.5",
+      "prob": 0.5716713914165303,
+      "quota": 1.84,
+      "fonteQuota": "mediana di 68 bookmaker (odss-api)",
+      "oraQuota": "2026-12-10T22:16:28+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Golden State Warriors 114 – Denver Nuggets 113 (stagione in corso e precedente)",
+        "Modello 63%, Pinnacle 51%, probabilità usata 57%",
+        "Quota mediana 1,84 su 68 bookmaker alle 22:16",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 233.5: Under vince se le due squadre segnano al massimo 233 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (233.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6343035266347137,
+      "probPinnacle": 0.5090392561983471,
+      "correzioneNotizie": null,
+      "value": 0.05187536020641592,
+      "quotaMinima": 1.84,
+      "puntata": {
+        "euro": 3,
+        "percentuale": 1.54
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    }
+  ],
+  "coppieQuota2": {
+    "lista": [],
+    "margine": [
+      {
+        "id": "Q2M1-2026-12-10",
+        "criterio": "margine",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "probabilita": [
+      {
+        "id": "Q2P1-2026-12-10",
+        "criterio": "probabilita",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "modello": [
+      {
+        "id": "Q2O1-2026-12-10",
+        "criterio": "modello",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "confermate": [
+      {
+        "id": "Q2C1-2026-12-10",
+        "criterio": "confermate",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "probabilitaConfermate": [
+      {
+        "id": "Q2PC1-2026-12-10",
+        "criterio": "probabilitaConfermate",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "doppie": [],
+    "triple": [],
+    "over15": [],
+    "doppieOver15": [],
+    "tutte": [
+      {
+        "id": "Q2T1-2026-12-10",
+        "criterio": "tutte",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "probabilitaTutte": [
+      {
+        "id": "Q2PT1-2026-12-10",
+        "criterio": "probabilitaTutte",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "modelloTutte": [
+      {
+        "id": "Q2OT1-2026-12-10",
+        "criterio": "modelloTutte",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "confermateTutte": [
+      {
+        "id": "Q2CT1-2026-12-10",
+        "criterio": "confermateTutte",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "nba",
+            "competizione": "NBA",
+            "partita": "Los Angeles Lakers - Utah Jazz",
+            "idPartita": "nba-2026-12-10-los-angeles-lakers-utah-jazz",
+            "inizio": "2026-12-11T04:10:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Los Angeles Lakers",
+            "quota": 1.41,
+            "quotaBet365": null,
+            "probMercato": 0.6851441241685144,
+            "probModello": 0.7194420399602531,
+            "esito": null,
+            "bookmaker": [
+              [
+                "winamax",
+                1.43
+              ],
+              [
+                "bgame",
+                1.42
+              ],
+              [
+                "codere",
+                1.42
+              ],
+              [
+                "daznbet",
+                1.42
+              ],
+              [
+                "perlaplay",
+                1.42
+              ],
+              [
+                "sportbet",
+                1.42
+              ],
+              [
+                "sunbet",
+                1.42
+              ],
+              [
+                "totosi",
+                1.42
+              ],
+              [
+                "888sport",
+                1.41
+              ],
+              [
+                "888sport_it",
+                1.41
+              ],
+              [
+                "betsson",
+                1.41
+              ],
+              [
+                "betwin360",
+                1.41
+              ],
+              [
+                "casinosanremo",
+                1.41
+              ],
+              [
+                "domusbet",
+                1.41
+              ],
+              [
+                "eplay24",
+                1.41
+              ],
+              [
+                "gioca7",
+                1.41
+              ],
+              [
+                "marathonbet",
+                1.41
+              ],
+              [
+                "netbet",
+                1.41
+              ],
+              [
+                "netwin",
+                1.41
+              ],
+              [
+                "sportium",
+                1.41
+              ],
+              [
+                "starcasino",
+                1.41
+              ],
+              [
+                "staryes",
+                1.41
+              ],
+              [
+                "vincitu",
+                1.41
+              ],
+              [
+                "admiralbet",
+                1.4
+              ],
+              [
+                "betflag",
+                1.4
+              ],
+              [
+                "eurobet",
+                1.4
+              ],
+              [
+                "goldbet",
+                1.4
+              ],
+              [
+                "lottomatica",
+                1.4
+              ],
+              [
+                "planetwin365",
+                1.4
+              ],
+              [
+                "stanleybet",
+                1.4
+              ],
+              [
+                "starvegas",
+                1.4
+              ],
+              [
+                "williamhill",
+                1.4
+              ],
+              [
+                "pokerstars",
+                1.38
+              ],
+              [
+                "sisal",
+                1.38
+              ],
+              [
+                "snai",
+                1.38
+              ],
+              [
+                "leovegas",
+                1.35
+              ]
+            ],
+            "probModelloTarato": 0.7083
+          },
+          {
+            "sport": "basket",
+            "competizione": "NBL (Australia)",
+            "partita": "New Zealand Breakers - Sydney Kings",
+            "idPartita": "basket-2026-12-10-new-zealand-breakers-sydney-kings",
+            "inizio": "2026-12-11T07:30:00+01:00",
+            "mercato": "Vincente",
+            "selezione": "Sydney Kings",
+            "quota": 1.44,
+            "quotaBet365": null,
+            "probMercato": 0.6356968215158926,
+            "probModello": 0.603234251225322,
+            "esito": null,
+            "bookmaker": [
+              [
+                "betsson",
+                1.45
+              ]
+            ],
+            "probModelloTarato": null
+          }
+        ],
+        "quota": 2.03,
+        "prob": 0.43554394201421465,
+        "probModello": 0.42727082014289564,
+        "valueAtteso": -0.11567158013433865,
+        "esito": null,
+        "ritorno": null
+      }
+    ]
+  },
+  "taraturaModello": {
+    "calcio": {
+      "a": 0.4482,
+      "b": 0.6168,
+      "partite": 1203
+    },
+    "nba": {
+      "a": 0.0802,
+      "b": 0.8568,
+      "partite": 77
+    }
+  },
+  "scartate": [
+    {
+      "idCandidato": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves-vincente-minnesota-timberwolves",
+      "motivo": "quota fuori range"
+    },
+    {
+      "idCandidato": "nba-2026-12-10-sacramento-kings-minnesota-timberwolves-totale-punti-216-5-over-216-5",
+      "motivo": "altra giocata sulla stessa partita"
+    }
+  ],
   "erroriGiro": [
-    "Raccolta di oggi mancante: data/raccolta/2026-12-10.json",
-    "Raccolta NBA di oggi mancante: data/raccolta/2026-12-10-nba.json",
-    "Raccolta tennis di oggi mancante: data/raccolta/2026-12-10-tennis.json",
-    "Raccolta basket di oggi mancante: data/raccolta/2026-12-10-basket.json",
-    "Raccolta pallavolo di oggi mancante: data/raccolta/2026-12-10-pallavolo.json"
+    "Quote Europa League: nessuna partita su odss-api, quote da The Odds API",
+    "Quote League One: 1 partite su 1 non trovate su odss-api, senza quote",
+    "Quote Liga MX (Messico): 1 partite su 1 non trovate su odss-api, senza quote",
+    "Quote Conference League: 18 partite su 18 non trovate su odss-api, senza quote",
+    "Esiti alle 22:16: Giocata calcio-2026-10-23-gateshead-tamworth-1x2-1 senza esito da 48 giorni",
+    "Esiti alle 22:16: Giocata calcio-2026-11-01-tenerife-andorra-cf-1x2-2 senza esito da 39 giorni",
+    "Esiti alle 22:16: Giocata calcio-2026-11-06-cd-castellon-sd-eibar-under-over-1-5-under-1-5 senza esito da 34 giorni",
+    "Esiti alle 22:16: Giocata calcio-2026-11-08-andorra-cf-mallorca-1x2-1 senza esito da 32 giorni",
+    "Esiti alle 22:16: Giocata calcio-2026-11-08-estoril-cs-maritimo-under-over-2-5-over-2-5 senza esito da 32 giorni",
+    "Esiti alle 22:16: Giocata calcio-2026-11-14-leicester-city-bradford-city-doppia-chance-x2 senza esito da 26 giorni",
+    "Esiti alle 22:16: Giocata calcio-2026-11-14-carlisle-united-boston-united-angoli-under-over-11-5-over-11-5 senza esito da 26 giorni",
+    "odss-api alle 22:16: 13 eventi NBA con casa e trasferta invertite rispetto al calendario, ignorati: New York Knicks - Charlotte Hornets, Detroit Pistons - Philadelphia 76ers, Indiana Pacers - Washington Wizards, Chicago Bulls - Orlando Magic, New Orleans Pelicans - Brooklyn Nets, Cleveland Cavaliers - Miami Heat, Portland Trail Blazers - Dallas Mavericks, Toronto Raptors - Milwaukee Bucks, Oklahoma City Thunder - Phoenix Suns, Utah Jazz - Los Angeles Lakers, Minnesota Timberwolves - Sacramento Kings, Denver Nuggets - Golden State Warriors, Houston Rockets - LA Clippers",
+    "Esiti tennis alle 22:22: Giocata M-tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova+nba-2026-11-13-new-orleans-pelicans-memphis-grizzlies-totale-punti-234-5-over-234-5 senza esito da 26 giorni",
+    "Esiti tennis alle 22:22: Giocata tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova senza esito da 27 giorni",
+    "Quote Eurolega: nessuna partita su odss-api, quote da The Odds API",
+    "odss-api (NBL (Australia)) alle 22:22: budget insufficiente (tetto di 1 richieste al giorno per basket raggiunto; basket oggi 1 su 1, giornata 3 su 19, rimaste 405, riserva 60): quote di NBL (Australia) dalla fonte di prima",
+    "Quote NBL (Australia): nessuna partita su odss-api, quote da The Odds API",
+    "Giro di Claude non eseguito: notizie non controllate",
+    "21 partite già iniziate escluse"
   ],
   "schedinePronostici": []
 }
