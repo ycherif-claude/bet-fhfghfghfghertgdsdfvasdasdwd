@@ -1,0 +1,4147 @@
+{
+  "data": "2026-12-13",
+  "generataAlle": "2026-12-13T21:17:58+01:00",
+  "crediti": {
+    "sportsgameodds": {
+      "oggetti": 0
+    }
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "odss-api alle 21:17: 5 eventi NBA con casa e trasferta invertite rispetto al calendario, ignorati: Toronto Raptors - Oklahoma City Thunder, Detroit Pistons - Indiana Pacers, Houston Rockets - Chicago Bulls, LA Clippers - San Antonio Spurs, New Orleans Pelicans - Sacramento Kings"
+  ],
+  "partite": [
+    {
+      "idPartita": "nba-2026-12-13-brooklyn-nets-boston-celtics",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Brooklyn Nets - Boston Celtics",
+      "casa": "Brooklyn Nets",
+      "trasferta": "Boston Celtics",
+      "inizio": "2026-12-13T21:16:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 102.3,
+        "trasferta": 115.1
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Brooklyn Nets 102 – Boston Celtics 115 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Brooklyn Nets",
+          "probModello": 0.17837632930885336,
+          "probPinnacle": 0.29308924538210224,
+          "quota": 3.25,
+          "fonteQuota": "mediana di 14 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Brooklyn Nets vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Boston Celtics",
+          "probModello": 0.8216236706911466,
+          "probPinnacle": 0.7069107546178979,
+          "quota": 1.35,
+          "fonteQuota": "mediana di 14 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Boston Celtics vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+        },
+        {
+          "mercato": "Handicap +7.5",
+          "selezione": "casa",
+          "probModello": 0.3546933608003018,
+          "probPinnacle": 0.498682747705565,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 13 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Brooklyn Nets perdono con meno di 8 punti di scarto o vincono, supplementari compresi. Gioca solo su Brooklyn Nets +7.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap +7.5",
+          "selezione": "trasferta",
+          "probModello": 0.6453066391996982,
+          "probPinnacle": 0.501317252294435,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 13 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Boston Celtics vincono con almeno 8 punti di scarto, supplementari compresi. Gioca solo su Boston Celtics -7.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 214.5",
+          "selezione": "Over 214.5",
+          "probModello": 0.563934606899525,
+          "probPinnacle": 0.4973595230680251,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 13 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 214.5: Over vince se le due squadre segnano almeno 215 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (214.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 214.5",
+          "selezione": "Under 214.5",
+          "probModello": 0.43606539310047504,
+          "probPinnacle": 0.5026404769319749,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 13 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 214.5: Under vince se le due squadre segnano al massimo 214 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (214.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ],
+      "idOdss": [
+        "590103f4128a13ea"
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-13-oklahoma-city-thunder-toronto-raptors",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Oklahoma City Thunder - Toronto Raptors",
+      "casa": "Oklahoma City Thunder",
+      "trasferta": "Toronto Raptors",
+      "inizio": "2026-12-13T21:30:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 114.5,
+        "trasferta": 112.6
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Oklahoma City Thunder 114 – Toronto Raptors 113 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Oklahoma City Thunder",
+          "probModello": 0.5533291522956564,
+          "probPinnacle": 0.5899851264253843,
+          "quota": 1.6,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Oklahoma City Thunder vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.62
+            ],
+            [
+              "sisal",
+              1.62
+            ],
+            [
+              "snai",
+              1.62
+            ],
+            [
+              "bgame",
+              1.61
+            ],
+            [
+              "codere",
+              1.61
+            ],
+            [
+              "daznbet",
+              1.61
+            ],
+            [
+              "perlaplay",
+              1.61
+            ],
+            [
+              "sportbet",
+              1.61
+            ],
+            [
+              "sunbet",
+              1.61
+            ],
+            [
+              "totosi",
+              1.61
+            ],
+            [
+              "betflag",
+              1.6
+            ],
+            [
+              "betwin360",
+              1.6
+            ],
+            [
+              "casinosanremo",
+              1.6
+            ],
+            [
+              "eplay24",
+              1.6
+            ],
+            [
+              "eurobet",
+              1.6
+            ],
+            [
+              "gioca7",
+              1.6
+            ],
+            [
+              "goldbet",
+              1.6
+            ],
+            [
+              "lottomatica",
+              1.6
+            ],
+            [
+              "netbet",
+              1.6
+            ],
+            [
+              "planetwin365",
+              1.6
+            ],
+            [
+              "sportium",
+              1.6
+            ],
+            [
+              "staryes",
+              1.6
+            ],
+            [
+              "betsson",
+              1.59
+            ],
+            [
+              "domusbet",
+              1.59
+            ],
+            [
+              "marathonbet",
+              1.59
+            ],
+            [
+              "netwin",
+              1.59
+            ],
+            [
+              "starcasino",
+              1.59
+            ],
+            [
+              "vincitu",
+              1.59
+            ],
+            [
+              "888sport",
+              1.58
+            ],
+            [
+              "888sport_it",
+              1.58
+            ],
+            [
+              "admiralbet",
+              1.58
+            ],
+            [
+              "stanleybet",
+              1.58
+            ],
+            [
+              "starvegas",
+              1.58
+            ],
+            [
+              "williamhill",
+              1.58
+            ],
+            [
+              "leovegas",
+              1.52
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Toronto Raptors",
+          "probModello": 0.4466708477043437,
+          "probPinnacle": 0.41001487357461575,
+          "quota": 2.32,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Toronto Raptors vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "888sport",
+              2.38
+            ],
+            [
+              "888sport_it",
+              2.38
+            ],
+            [
+              "bgame",
+              2.34
+            ],
+            [
+              "codere",
+              2.34
+            ],
+            [
+              "daznbet",
+              2.34
+            ],
+            [
+              "perlaplay",
+              2.34
+            ],
+            [
+              "sportbet",
+              2.34
+            ],
+            [
+              "sunbet",
+              2.34
+            ],
+            [
+              "totosi",
+              2.34
+            ],
+            [
+              "betsson",
+              2.31
+            ],
+            [
+              "domusbet",
+              2.31
+            ],
+            [
+              "marathonbet",
+              2.31
+            ],
+            [
+              "netwin",
+              2.31
+            ],
+            [
+              "starcasino",
+              2.31
+            ],
+            [
+              "vincitu",
+              2.31
+            ],
+            [
+              "admiralbet",
+              2.3
+            ],
+            [
+              "betflag",
+              2.3
+            ],
+            [
+              "betwin360",
+              2.3
+            ],
+            [
+              "casinosanremo",
+              2.3
+            ],
+            [
+              "eplay24",
+              2.3
+            ],
+            [
+              "gioca7",
+              2.3
+            ],
+            [
+              "goldbet",
+              2.3
+            ],
+            [
+              "lottomatica",
+              2.3
+            ],
+            [
+              "netbet",
+              2.3
+            ],
+            [
+              "planetwin365",
+              2.3
+            ],
+            [
+              "sportium",
+              2.3
+            ],
+            [
+              "starvegas",
+              2.3
+            ],
+            [
+              "staryes",
+              2.3
+            ],
+            [
+              "leovegas",
+              2.28
+            ],
+            [
+              "stanleybet",
+              2.28
+            ],
+            [
+              "williamhill",
+              2.28
+            ],
+            [
+              "eurobet",
+              2.25
+            ],
+            [
+              "pokerstars",
+              2.25
+            ],
+            [
+              "sisal",
+              2.25
+            ],
+            [
+              "snai",
+              2.25
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -3.5",
+          "selezione": "casa",
+          "probModello": 0.4540829387644485,
+          "probPinnacle": 0.5069124423963134,
+          "quota": 1.86,
+          "fonteQuota": "mediana di 69 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Oklahoma City Thunder vincono con almeno 4 punti di scarto, supplementari compresi. Gioca solo su Oklahoma City Thunder -3.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "sunbet",
+              1.87
+            ],
+            [
+              "betsson",
+              1.86
+            ],
+            [
+              "codere",
+              1.86
+            ],
+            [
+              "daznbet",
+              1.86
+            ],
+            [
+              "domusbet",
+              1.86
+            ],
+            [
+              "marathonbet",
+              1.86
+            ],
+            [
+              "netwin",
+              1.86
+            ],
+            [
+              "sportbet",
+              1.86
+            ],
+            [
+              "stanleybet",
+              1.86
+            ],
+            [
+              "starcasino",
+              1.86
+            ],
+            [
+              "totosi",
+              1.86
+            ],
+            [
+              "williamhill",
+              1.86
+            ],
+            [
+              "admiralbet",
+              1.85
+            ],
+            [
+              "betflag",
+              1.85
+            ],
+            [
+              "casinosanremo",
+              1.85
+            ],
+            [
+              "gioca7",
+              1.85
+            ],
+            [
+              "goldbet",
+              1.85
+            ],
+            [
+              "lottomatica",
+              1.85
+            ],
+            [
+              "netbet",
+              1.85
+            ],
+            [
+              "planetwin365",
+              1.85
+            ],
+            [
+              "pokerstars",
+              1.85
+            ],
+            [
+              "sisal",
+              1.85
+            ],
+            [
+              "snai",
+              1.85
+            ],
+            [
+              "starvegas",
+              1.85
+            ],
+            [
+              "staryes",
+              1.85
+            ],
+            [
+              "888sport",
+              1.84
+            ],
+            [
+              "888sport_it",
+              1.84
+            ],
+            [
+              "bgame",
+              1.84
+            ],
+            [
+              "perlaplay",
+              1.84
+            ],
+            [
+              "vincitu",
+              1.84
+            ],
+            [
+              "leovegas",
+              1.78
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -3.5",
+          "selezione": "trasferta",
+          "probModello": 0.5459170612355515,
+          "probPinnacle": 0.4930875576036867,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 69 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Toronto Raptors perdono con meno di 4 punti di scarto o vincono, supplementari compresi. Gioca solo su Toronto Raptors +3.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.95
+            ],
+            [
+              "sisal",
+              1.95
+            ],
+            [
+              "snai",
+              1.95
+            ],
+            [
+              "sunbet",
+              1.9
+            ],
+            [
+              "888sport",
+              1.89
+            ],
+            [
+              "888sport_it",
+              1.88
+            ],
+            [
+              "betflag",
+              1.88
+            ],
+            [
+              "betsson",
+              1.88
+            ],
+            [
+              "codere",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.88
+            ],
+            [
+              "domusbet",
+              1.88
+            ],
+            [
+              "goldbet",
+              1.88
+            ],
+            [
+              "lottomatica",
+              1.88
+            ],
+            [
+              "marathonbet",
+              1.88
+            ],
+            [
+              "netwin",
+              1.88
+            ],
+            [
+              "planetwin365",
+              1.88
+            ],
+            [
+              "sportbet",
+              1.88
+            ],
+            [
+              "stanleybet",
+              1.88
+            ],
+            [
+              "starcasino",
+              1.88
+            ],
+            [
+              "totosi",
+              1.88
+            ],
+            [
+              "williamhill",
+              1.88
+            ],
+            [
+              "admiralbet",
+              1.87
+            ],
+            [
+              "starvegas",
+              1.87
+            ],
+            [
+              "bgame",
+              1.86
+            ],
+            [
+              "casinosanremo",
+              1.86
+            ],
+            [
+              "gioca7",
+              1.86
+            ],
+            [
+              "netbet",
+              1.86
+            ],
+            [
+              "perlaplay",
+              1.86
+            ],
+            [
+              "staryes",
+              1.86
+            ],
+            [
+              "vincitu",
+              1.86
+            ],
+            [
+              "leovegas",
+              1.82
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 222.5",
+          "selezione": "Over 222.5",
+          "probModello": 0.5975773884811924,
+          "probPinnacle": 0.5,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 74 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 222.5: Over vince se le due squadre segnano almeno 223 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (222.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.95
+            ],
+            [
+              "sisal",
+              1.95
+            ],
+            [
+              "snai",
+              1.95
+            ],
+            [
+              "sunbet",
+              1.9
+            ],
+            [
+              "vincitu",
+              1.89
+            ],
+            [
+              "betflag",
+              1.87
+            ],
+            [
+              "betsson",
+              1.87
+            ],
+            [
+              "codere",
+              1.87
+            ],
+            [
+              "daznbet",
+              1.87
+            ],
+            [
+              "domusbet",
+              1.87
+            ],
+            [
+              "eurobet",
+              1.87
+            ],
+            [
+              "goldbet",
+              1.87
+            ],
+            [
+              "lottomatica",
+              1.87
+            ],
+            [
+              "marathonbet",
+              1.87
+            ],
+            [
+              "netwin",
+              1.87
+            ],
+            [
+              "planetwin365",
+              1.87
+            ],
+            [
+              "sportbet",
+              1.87
+            ],
+            [
+              "stanleybet",
+              1.87
+            ],
+            [
+              "starcasino",
+              1.87
+            ],
+            [
+              "totosi",
+              1.87
+            ],
+            [
+              "williamhill",
+              1.87
+            ],
+            [
+              "admiralbet",
+              1.85
+            ],
+            [
+              "casinosanremo",
+              1.85
+            ],
+            [
+              "gioca7",
+              1.85
+            ],
+            [
+              "netbet",
+              1.85
+            ],
+            [
+              "starvegas",
+              1.85
+            ],
+            [
+              "staryes",
+              1.85
+            ],
+            [
+              "888sport",
+              1.83
+            ],
+            [
+              "888sport_it",
+              1.83
+            ],
+            [
+              "bgame",
+              1.83
+            ],
+            [
+              "perlaplay",
+              1.83
+            ],
+            [
+              "leovegas",
+              1.76
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 222.5",
+          "selezione": "Under 222.5",
+          "probModello": 0.40242261151880765,
+          "probPinnacle": 0.5,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 74 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 222.5: Under vince se le due squadre segnano al massimo 222 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (222.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "sunbet",
+              1.91
+            ],
+            [
+              "888sport",
+              1.9
+            ],
+            [
+              "888sport_it",
+              1.9
+            ],
+            [
+              "vincitu",
+              1.89
+            ],
+            [
+              "betflag",
+              1.87
+            ],
+            [
+              "betsson",
+              1.87
+            ],
+            [
+              "codere",
+              1.87
+            ],
+            [
+              "daznbet",
+              1.87
+            ],
+            [
+              "domusbet",
+              1.87
+            ],
+            [
+              "eurobet",
+              1.87
+            ],
+            [
+              "goldbet",
+              1.87
+            ],
+            [
+              "lottomatica",
+              1.87
+            ],
+            [
+              "marathonbet",
+              1.87
+            ],
+            [
+              "netwin",
+              1.87
+            ],
+            [
+              "planetwin365",
+              1.87
+            ],
+            [
+              "sportbet",
+              1.87
+            ],
+            [
+              "stanleybet",
+              1.87
+            ],
+            [
+              "starcasino",
+              1.87
+            ],
+            [
+              "totosi",
+              1.87
+            ],
+            [
+              "williamhill",
+              1.87
+            ],
+            [
+              "admiralbet",
+              1.85
+            ],
+            [
+              "casinosanremo",
+              1.85
+            ],
+            [
+              "gioca7",
+              1.85
+            ],
+            [
+              "netbet",
+              1.85
+            ],
+            [
+              "pokerstars",
+              1.85
+            ],
+            [
+              "sisal",
+              1.85
+            ],
+            [
+              "snai",
+              1.85
+            ],
+            [
+              "starvegas",
+              1.85
+            ],
+            [
+              "staryes",
+              1.85
+            ],
+            [
+              "bgame",
+              1.84
+            ],
+            [
+              "leovegas",
+              1.84
+            ],
+            [
+              "perlaplay",
+              1.84
+            ]
+          ]
+        }
+      ],
+      "idOdss": [
+        "17fc0a79e3b0e74b",
+        "41e701eab5098da7"
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-13-indiana-pacers-detroit-pistons",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Indiana Pacers - Detroit Pistons",
+      "casa": "Indiana Pacers",
+      "trasferta": "Detroit Pistons",
+      "inizio": "2026-12-13T23:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 106.9,
+        "trasferta": 112
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Indiana Pacers 107 – Detroit Pistons 112 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Indiana Pacers",
+          "probModello": 0.3576596883436484,
+          "probPinnacle": 0.5477707006369427,
+          "quota": 1.74,
+          "fonteQuota": "mediana di 68 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Indiana Pacers vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "888sport",
+              2
+            ],
+            [
+              "pokerstars",
+              1.95
+            ],
+            [
+              "sisal",
+              1.95
+            ],
+            [
+              "snai",
+              1.95
+            ],
+            [
+              "leovegas",
+              1.92
+            ],
+            [
+              "betflag",
+              1.75
+            ],
+            [
+              "betwin360",
+              1.75
+            ],
+            [
+              "casinosanremo",
+              1.75
+            ],
+            [
+              "eplay24",
+              1.75
+            ],
+            [
+              "gioca7",
+              1.75
+            ],
+            [
+              "goldbet",
+              1.75
+            ],
+            [
+              "lottomatica",
+              1.75
+            ],
+            [
+              "netbet",
+              1.75
+            ],
+            [
+              "planetwin365",
+              1.75
+            ],
+            [
+              "sportium",
+              1.75
+            ],
+            [
+              "staryes",
+              1.75
+            ],
+            [
+              "eurobet",
+              1.73
+            ],
+            [
+              "888sport_it",
+              1.72
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Detroit Pistons",
+          "probModello": 0.6423403116563515,
+          "probPinnacle": 0.4522292993630573,
+          "quota": 2.06,
+          "fonteQuota": "mediana di 68 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Detroit Pistons vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "888sport_it",
+              2.12
+            ],
+            [
+              "betflag",
+              2.05
+            ],
+            [
+              "betwin360",
+              2.05
+            ],
+            [
+              "casinosanremo",
+              2.05
+            ],
+            [
+              "eplay24",
+              2.05
+            ],
+            [
+              "eurobet",
+              2.05
+            ],
+            [
+              "gioca7",
+              2.05
+            ],
+            [
+              "goldbet",
+              2.05
+            ],
+            [
+              "lottomatica",
+              2.05
+            ],
+            [
+              "netbet",
+              2.05
+            ],
+            [
+              "planetwin365",
+              2.05
+            ],
+            [
+              "sportium",
+              2.05
+            ],
+            [
+              "staryes",
+              2.05
+            ],
+            [
+              "pokerstars",
+              1.85
+            ],
+            [
+              "sisal",
+              1.85
+            ],
+            [
+              "snai",
+              1.85
+            ],
+            [
+              "888sport",
+              1.8
+            ],
+            [
+              "leovegas",
+              1.73
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -2.5",
+          "selezione": "casa",
+          "probModello": 0.29789090204110424,
+          "probPinnacle": 0.4811932555123216,
+          "quota": 1.94,
+          "fonteQuota": "mediana di 52 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Indiana Pacers vincono con almeno 3 punti di scarto, supplementari compresi. Gioca solo su Indiana Pacers -2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              2.2
+            ],
+            [
+              "sisal",
+              2.2
+            ],
+            [
+              "snai",
+              2.2
+            ],
+            [
+              "betflag",
+              1.95
+            ],
+            [
+              "goldbet",
+              1.95
+            ],
+            [
+              "lottomatica",
+              1.95
+            ],
+            [
+              "planetwin365",
+              1.95
+            ],
+            [
+              "casinosanremo",
+              1.92
+            ],
+            [
+              "gioca7",
+              1.92
+            ],
+            [
+              "netbet",
+              1.92
+            ],
+            [
+              "staryes",
+              1.92
+            ],
+            [
+              "888sport",
+              1.9
+            ],
+            [
+              "888sport_it",
+              1.9
+            ],
+            [
+              "leovegas",
+              1.84
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -2.5",
+          "selezione": "trasferta",
+          "probModello": 0.7021090979588958,
+          "probPinnacle": 0.5188067444876783,
+          "quota": 1.84,
+          "fonteQuota": "mediana di 52 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Detroit Pistons perdono con meno di 3 punti di scarto o vincono, supplementari compresi. Gioca solo su Detroit Pistons +2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.83
+            ],
+            [
+              "888sport_it",
+              1.83
+            ],
+            [
+              "betflag",
+              1.8
+            ],
+            [
+              "goldbet",
+              1.8
+            ],
+            [
+              "lottomatica",
+              1.8
+            ],
+            [
+              "planetwin365",
+              1.8
+            ],
+            [
+              "casinosanremo",
+              1.78
+            ],
+            [
+              "gioca7",
+              1.78
+            ],
+            [
+              "netbet",
+              1.78
+            ],
+            [
+              "staryes",
+              1.78
+            ],
+            [
+              "leovegas",
+              1.76
+            ],
+            [
+              "pokerstars",
+              1.65
+            ],
+            [
+              "sisal",
+              1.65
+            ],
+            [
+              "snai",
+              1.65
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 218.5",
+          "selezione": "Over 218.5",
+          "probModello": 0.5090208230802409,
+          "probPinnacle": 0.48376113148245153,
+          "quota": 1.94,
+          "fonteQuota": "mediana di 51 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 218.5: Over vince se le due squadre segnano almeno 219 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (218.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              2.1
+            ],
+            [
+              "sisal",
+              2.1
+            ],
+            [
+              "snai",
+              2.1
+            ],
+            [
+              "eurobet",
+              1.93
+            ],
+            [
+              "betflag",
+              1.92
+            ],
+            [
+              "goldbet",
+              1.92
+            ],
+            [
+              "lottomatica",
+              1.92
+            ],
+            [
+              "planetwin365",
+              1.92
+            ],
+            [
+              "888sport",
+              1.9
+            ],
+            [
+              "888sport_it",
+              1.9
+            ],
+            [
+              "casinosanremo",
+              1.9
+            ],
+            [
+              "gioca7",
+              1.9
+            ],
+            [
+              "netbet",
+              1.9
+            ],
+            [
+              "staryes",
+              1.9
+            ],
+            [
+              "leovegas",
+              1.84
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 218.5",
+          "selezione": "Under 218.5",
+          "probModello": 0.4909791769197592,
+          "probPinnacle": 0.5162388685175485,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 51 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 218.5: Under vince se le due squadre segnano al massimo 218 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (218.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.83
+            ],
+            [
+              "888sport_it",
+              1.83
+            ],
+            [
+              "betflag",
+              1.82
+            ],
+            [
+              "goldbet",
+              1.82
+            ],
+            [
+              "lottomatica",
+              1.82
+            ],
+            [
+              "planetwin365",
+              1.82
+            ],
+            [
+              "casinosanremo",
+              1.81
+            ],
+            [
+              "gioca7",
+              1.81
+            ],
+            [
+              "netbet",
+              1.81
+            ],
+            [
+              "staryes",
+              1.81
+            ],
+            [
+              "eurobet",
+              1.8
+            ],
+            [
+              "leovegas",
+              1.76
+            ],
+            [
+              "pokerstars",
+              1.72
+            ],
+            [
+              "sisal",
+              1.72
+            ],
+            [
+              "snai",
+              1.72
+            ]
+          ]
+        }
+      ],
+      "idOdss": [
+        "1d6f537295abf671",
+        "44192760c683830c"
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-13-chicago-bulls-houston-rockets",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Chicago Bulls - Houston Rockets",
+      "casa": "Chicago Bulls",
+      "trasferta": "Houston Rockets",
+      "inizio": "2026-12-14T00:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 112,
+        "trasferta": 126.3
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Chicago Bulls 112 – Houston Rockets 126 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Chicago Bulls",
+          "probModello": 0.15170462410094684,
+          "probPinnacle": 0.22936782656221533,
+          "quota": 4.1,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Chicago Bulls vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "bgame",
+              4.3
+            ],
+            [
+              "codere",
+              4.3
+            ],
+            [
+              "eurobet",
+              4.3
+            ],
+            [
+              "perlaplay",
+              4.3
+            ],
+            [
+              "sunbet",
+              4.3
+            ],
+            [
+              "totosi",
+              4.3
+            ],
+            [
+              "betflag",
+              4.25
+            ],
+            [
+              "daznbet",
+              4.25
+            ],
+            [
+              "goldbet",
+              4.25
+            ],
+            [
+              "lottomatica",
+              4.25
+            ],
+            [
+              "planetwin365",
+              4.25
+            ],
+            [
+              "pokerstars",
+              4.25
+            ],
+            [
+              "sisal",
+              4.25
+            ],
+            [
+              "snai",
+              4.25
+            ],
+            [
+              "sportbet",
+              4.25
+            ],
+            [
+              "domusbet",
+              4.2
+            ],
+            [
+              "marathonbet",
+              4.2
+            ],
+            [
+              "vincitu",
+              4.2
+            ],
+            [
+              "betsson",
+              4.15
+            ],
+            [
+              "betwin360",
+              4.15
+            ],
+            [
+              "casinosanremo",
+              4.15
+            ],
+            [
+              "eplay24",
+              4.15
+            ],
+            [
+              "gioca7",
+              4.15
+            ],
+            [
+              "netbet",
+              4.15
+            ],
+            [
+              "netwin",
+              4.15
+            ],
+            [
+              "sportium",
+              4.15
+            ],
+            [
+              "starcasino",
+              4.15
+            ],
+            [
+              "staryes",
+              4.15
+            ],
+            [
+              "888sport",
+              4.1
+            ],
+            [
+              "888sport_it",
+              4.1
+            ],
+            [
+              "admiralbet",
+              4.1
+            ],
+            [
+              "stanleybet",
+              4.1
+            ],
+            [
+              "starvegas",
+              4.1
+            ],
+            [
+              "williamhill",
+              4.1
+            ],
+            [
+              "leovegas",
+              3.85
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Houston Rockets",
+          "probModello": 0.8482953758990531,
+          "probPinnacle": 0.7706321734377848,
+          "quota": 1.23,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Houston Rockets vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.24
+            ],
+            [
+              "888sport_it",
+              1.24
+            ],
+            [
+              "bgame",
+              1.23
+            ],
+            [
+              "codere",
+              1.23
+            ],
+            [
+              "daznbet",
+              1.23
+            ],
+            [
+              "perlaplay",
+              1.23
+            ],
+            [
+              "sportbet",
+              1.23
+            ],
+            [
+              "sunbet",
+              1.23
+            ],
+            [
+              "totosi",
+              1.23
+            ],
+            [
+              "admiralbet",
+              1.22
+            ],
+            [
+              "betsson",
+              1.22
+            ],
+            [
+              "betwin360",
+              1.22
+            ],
+            [
+              "casinosanremo",
+              1.22
+            ],
+            [
+              "domusbet",
+              1.22
+            ],
+            [
+              "eplay24",
+              1.22
+            ],
+            [
+              "gioca7",
+              1.22
+            ],
+            [
+              "marathonbet",
+              1.22
+            ],
+            [
+              "netbet",
+              1.22
+            ],
+            [
+              "netwin",
+              1.22
+            ],
+            [
+              "sportium",
+              1.22
+            ],
+            [
+              "starcasino",
+              1.22
+            ],
+            [
+              "starvegas",
+              1.22
+            ],
+            [
+              "staryes",
+              1.22
+            ],
+            [
+              "vincitu",
+              1.22
+            ],
+            [
+              "eurobet",
+              1.21
+            ],
+            [
+              "stanleybet",
+              1.21
+            ],
+            [
+              "williamhill",
+              1.21
+            ],
+            [
+              "betflag",
+              1.2
+            ],
+            [
+              "goldbet",
+              1.2
+            ],
+            [
+              "lottomatica",
+              1.2
+            ],
+            [
+              "planetwin365",
+              1.2
+            ],
+            [
+              "pokerstars",
+              1.2
+            ],
+            [
+              "sisal",
+              1.2
+            ],
+            [
+              "snai",
+              1.2
+            ],
+            [
+              "leovegas",
+              1.19
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +10.5",
+          "selezione": "casa",
+          "probModello": 0.39445518580049255,
+          "probPinnacle": 0.5069124423963134,
+          "quota": 1.88,
+          "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Chicago Bulls perdono con meno di 11 punti di scarto o vincono, supplementari compresi. Gioca solo su Chicago Bulls +10.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "sunbet",
+              1.9
+            ],
+            [
+              "betflag",
+              1.88
+            ],
+            [
+              "betsson",
+              1.88
+            ],
+            [
+              "codere",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.88
+            ],
+            [
+              "domusbet",
+              1.88
+            ],
+            [
+              "goldbet",
+              1.88
+            ],
+            [
+              "lottomatica",
+              1.88
+            ],
+            [
+              "marathonbet",
+              1.88
+            ],
+            [
+              "netwin",
+              1.88
+            ],
+            [
+              "planetwin365",
+              1.88
+            ],
+            [
+              "sportbet",
+              1.88
+            ],
+            [
+              "stanleybet",
+              1.88
+            ],
+            [
+              "starcasino",
+              1.88
+            ],
+            [
+              "totosi",
+              1.88
+            ],
+            [
+              "williamhill",
+              1.88
+            ],
+            [
+              "admiralbet",
+              1.87
+            ],
+            [
+              "starvegas",
+              1.87
+            ],
+            [
+              "bgame",
+              1.86
+            ],
+            [
+              "casinosanremo",
+              1.86
+            ],
+            [
+              "gioca7",
+              1.86
+            ],
+            [
+              "netbet",
+              1.86
+            ],
+            [
+              "perlaplay",
+              1.86
+            ],
+            [
+              "staryes",
+              1.86
+            ],
+            [
+              "vincitu",
+              1.86
+            ],
+            [
+              "888sport",
+              1.84
+            ],
+            [
+              "888sport_it",
+              1.84
+            ],
+            [
+              "leovegas",
+              1.77
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +10.5",
+          "selezione": "trasferta",
+          "probModello": 0.6055448141995075,
+          "probPinnacle": 0.4930875576036867,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Houston Rockets vincono con almeno 11 punti di scarto, supplementari compresi. Gioca solo su Houston Rockets -10.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.9
+            ],
+            [
+              "888sport_it",
+              1.9
+            ],
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "sunbet",
+              1.88
+            ],
+            [
+              "betsson",
+              1.86
+            ],
+            [
+              "codere",
+              1.86
+            ],
+            [
+              "daznbet",
+              1.86
+            ],
+            [
+              "domusbet",
+              1.86
+            ],
+            [
+              "marathonbet",
+              1.86
+            ],
+            [
+              "netwin",
+              1.86
+            ],
+            [
+              "sportbet",
+              1.86
+            ],
+            [
+              "stanleybet",
+              1.86
+            ],
+            [
+              "starcasino",
+              1.86
+            ],
+            [
+              "totosi",
+              1.86
+            ],
+            [
+              "williamhill",
+              1.86
+            ],
+            [
+              "admiralbet",
+              1.85
+            ],
+            [
+              "betflag",
+              1.85
+            ],
+            [
+              "casinosanremo",
+              1.85
+            ],
+            [
+              "gioca7",
+              1.85
+            ],
+            [
+              "goldbet",
+              1.85
+            ],
+            [
+              "lottomatica",
+              1.85
+            ],
+            [
+              "netbet",
+              1.85
+            ],
+            [
+              "planetwin365",
+              1.85
+            ],
+            [
+              "starvegas",
+              1.85
+            ],
+            [
+              "staryes",
+              1.85
+            ],
+            [
+              "bgame",
+              1.84
+            ],
+            [
+              "perlaplay",
+              1.84
+            ],
+            [
+              "vincitu",
+              1.84
+            ],
+            [
+              "leovegas",
+              1.83
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 226.5",
+          "selezione": "Over 226.5",
+          "probModello": 0.7373259779941215,
+          "probPinnacle": 0.518041237113402,
+          "quota": 1.86,
+          "fonteQuota": "mediana di 71 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 226.5: Over vince se le due squadre segnano almeno 227 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (226.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.89
+            ],
+            [
+              "888sport_it",
+              1.89
+            ],
+            [
+              "sunbet",
+              1.88
+            ],
+            [
+              "vincitu",
+              1.86
+            ],
+            [
+              "betflag",
+              1.85
+            ],
+            [
+              "betsson",
+              1.85
+            ],
+            [
+              "codere",
+              1.85
+            ],
+            [
+              "daznbet",
+              1.85
+            ],
+            [
+              "domusbet",
+              1.85
+            ],
+            [
+              "goldbet",
+              1.85
+            ],
+            [
+              "lottomatica",
+              1.85
+            ],
+            [
+              "marathonbet",
+              1.85
+            ],
+            [
+              "netwin",
+              1.85
+            ],
+            [
+              "planetwin365",
+              1.85
+            ],
+            [
+              "pokerstars",
+              1.85
+            ],
+            [
+              "sisal",
+              1.85
+            ],
+            [
+              "snai",
+              1.85
+            ],
+            [
+              "sportbet",
+              1.85
+            ],
+            [
+              "stanleybet",
+              1.85
+            ],
+            [
+              "starcasino",
+              1.85
+            ],
+            [
+              "totosi",
+              1.85
+            ],
+            [
+              "williamhill",
+              1.85
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.83
+            ],
+            [
+              "gioca7",
+              1.83
+            ],
+            [
+              "leovegas",
+              1.83
+            ],
+            [
+              "netbet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "staryes",
+              1.83
+            ],
+            [
+              "bgame",
+              1.81
+            ],
+            [
+              "perlaplay",
+              1.81
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 226.5",
+          "selezione": "Under 226.5",
+          "probModello": 0.2626740220058785,
+          "probPinnacle": 0.48195876288659806,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 71 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 226.5: Under vince se le due squadre segnano al massimo 226 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (226.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.95
+            ],
+            [
+              "sisal",
+              1.95
+            ],
+            [
+              "snai",
+              1.95
+            ],
+            [
+              "sunbet",
+              1.93
+            ],
+            [
+              "vincitu",
+              1.91
+            ],
+            [
+              "betflag",
+              1.9
+            ],
+            [
+              "daznbet",
+              1.9
+            ],
+            [
+              "goldbet",
+              1.9
+            ],
+            [
+              "lottomatica",
+              1.9
+            ],
+            [
+              "planetwin365",
+              1.9
+            ],
+            [
+              "betsson",
+              1.89
+            ],
+            [
+              "codere",
+              1.89
+            ],
+            [
+              "domusbet",
+              1.89
+            ],
+            [
+              "marathonbet",
+              1.89
+            ],
+            [
+              "netwin",
+              1.89
+            ],
+            [
+              "sportbet",
+              1.89
+            ],
+            [
+              "stanleybet",
+              1.89
+            ],
+            [
+              "starcasino",
+              1.89
+            ],
+            [
+              "totosi",
+              1.89
+            ],
+            [
+              "williamhill",
+              1.89
+            ],
+            [
+              "admiralbet",
+              1.87
+            ],
+            [
+              "casinosanremo",
+              1.87
+            ],
+            [
+              "gioca7",
+              1.87
+            ],
+            [
+              "netbet",
+              1.87
+            ],
+            [
+              "starvegas",
+              1.87
+            ],
+            [
+              "staryes",
+              1.87
+            ],
+            [
+              "bgame",
+              1.86
+            ],
+            [
+              "perlaplay",
+              1.86
+            ],
+            [
+              "888sport",
+              1.83
+            ],
+            [
+              "888sport_it",
+              1.83
+            ],
+            [
+              "leovegas",
+              1.77
+            ]
+          ]
+        }
+      ],
+      "idOdss": [
+        "3805f4d61d6a2959",
+        "7a129493c7694ae2"
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-13-san-antonio-spurs-la-clippers",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "San Antonio Spurs - LA Clippers",
+      "casa": "San Antonio Spurs",
+      "trasferta": "LA Clippers",
+      "inizio": "2026-12-14T01:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 119.5,
+        "trasferta": 104.1
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: San Antonio Spurs 119 – LA Clippers 104 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "San Antonio Spurs",
+          "probModello": 0.8654538083829504,
+          "probPinnacle": 0.6985854189336235,
+          "quota": 1.35,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se San Antonio Spurs vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "bgame",
+              1.36
+            ],
+            [
+              "codere",
+              1.36
+            ],
+            [
+              "perlaplay",
+              1.36
+            ],
+            [
+              "pokerstars",
+              1.36
+            ],
+            [
+              "sisal",
+              1.36
+            ],
+            [
+              "snai",
+              1.36
+            ],
+            [
+              "sportbet",
+              1.36
+            ],
+            [
+              "sunbet",
+              1.36
+            ],
+            [
+              "totosi",
+              1.36
+            ],
+            [
+              "888sport",
+              1.35
+            ],
+            [
+              "888sport_it",
+              1.35
+            ],
+            [
+              "admiralbet",
+              1.35
+            ],
+            [
+              "betflag",
+              1.35
+            ],
+            [
+              "betsson",
+              1.35
+            ],
+            [
+              "betwin360",
+              1.35
+            ],
+            [
+              "casinosanremo",
+              1.35
+            ],
+            [
+              "domusbet",
+              1.35
+            ],
+            [
+              "eplay24",
+              1.35
+            ],
+            [
+              "gioca7",
+              1.35
+            ],
+            [
+              "goldbet",
+              1.35
+            ],
+            [
+              "lottomatica",
+              1.35
+            ],
+            [
+              "marathonbet",
+              1.35
+            ],
+            [
+              "netbet",
+              1.35
+            ],
+            [
+              "netwin",
+              1.35
+            ],
+            [
+              "planetwin365",
+              1.35
+            ],
+            [
+              "sportium",
+              1.35
+            ],
+            [
+              "starcasino",
+              1.35
+            ],
+            [
+              "starvegas",
+              1.35
+            ],
+            [
+              "staryes",
+              1.35
+            ],
+            [
+              "vincitu",
+              1.35
+            ],
+            [
+              "daznbet",
+              1.34
+            ],
+            [
+              "stanleybet",
+              1.34
+            ],
+            [
+              "williamhill",
+              1.34
+            ],
+            [
+              "eurobet",
+              1.33
+            ],
+            [
+              "leovegas",
+              1.29
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "LA Clippers",
+          "probModello": 0.13454619161704964,
+          "probPinnacle": 0.3014145810663765,
+          "quota": 3.2,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se LA Clippers vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "888sport",
+              3.2
+            ],
+            [
+              "888sport_it",
+              3.2
+            ],
+            [
+              "betflag",
+              3.2
+            ],
+            [
+              "bgame",
+              3.2
+            ],
+            [
+              "codere",
+              3.2
+            ],
+            [
+              "eurobet",
+              3.2
+            ],
+            [
+              "goldbet",
+              3.2
+            ],
+            [
+              "lottomatica",
+              3.2
+            ],
+            [
+              "perlaplay",
+              3.2
+            ],
+            [
+              "planetwin365",
+              3.2
+            ],
+            [
+              "sunbet",
+              3.2
+            ],
+            [
+              "totosi",
+              3.2
+            ],
+            [
+              "sportbet",
+              3.19
+            ],
+            [
+              "betsson",
+              3.15
+            ],
+            [
+              "betwin360",
+              3.15
+            ],
+            [
+              "casinosanremo",
+              3.15
+            ],
+            [
+              "domusbet",
+              3.15
+            ],
+            [
+              "eplay24",
+              3.15
+            ],
+            [
+              "gioca7",
+              3.15
+            ],
+            [
+              "marathonbet",
+              3.15
+            ],
+            [
+              "netbet",
+              3.15
+            ],
+            [
+              "netwin",
+              3.15
+            ],
+            [
+              "sportium",
+              3.15
+            ],
+            [
+              "starcasino",
+              3.15
+            ],
+            [
+              "staryes",
+              3.15
+            ],
+            [
+              "vincitu",
+              3.15
+            ],
+            [
+              "admiralbet",
+              3.1
+            ],
+            [
+              "daznbet",
+              3.1
+            ],
+            [
+              "leovegas",
+              3.1
+            ],
+            [
+              "stanleybet",
+              3.1
+            ],
+            [
+              "starvegas",
+              3.1
+            ],
+            [
+              "williamhill",
+              3.1
+            ],
+            [
+              "pokerstars",
+              3
+            ],
+            [
+              "sisal",
+              3
+            ],
+            [
+              "snai",
+              3
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -7.5",
+          "selezione": "casa",
+          "probModello": 0.709927697149733,
+          "probPinnacle": 0.48856335132356715,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 81 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i San Antonio Spurs vincono con almeno 8 punti di scarto, supplementari compresi. Gioca solo su San Antonio Spurs -7.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "sunbet",
+              1.92
+            ],
+            [
+              "betflag",
+              1.9
+            ],
+            [
+              "betsson",
+              1.9
+            ],
+            [
+              "codere",
+              1.9
+            ],
+            [
+              "domusbet",
+              1.9
+            ],
+            [
+              "goldbet",
+              1.9
+            ],
+            [
+              "lottomatica",
+              1.9
+            ],
+            [
+              "marathonbet",
+              1.9
+            ],
+            [
+              "netwin",
+              1.9
+            ],
+            [
+              "planetwin365",
+              1.9
+            ],
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "sportbet",
+              1.9
+            ],
+            [
+              "stanleybet",
+              1.9
+            ],
+            [
+              "starcasino",
+              1.9
+            ],
+            [
+              "totosi",
+              1.9
+            ],
+            [
+              "williamhill",
+              1.9
+            ],
+            [
+              "888sport",
+              1.88
+            ],
+            [
+              "888sport_it",
+              1.88
+            ],
+            [
+              "admiralbet",
+              1.88
+            ],
+            [
+              "bgame",
+              1.88
+            ],
+            [
+              "casinosanremo",
+              1.88
+            ],
+            [
+              "gioca7",
+              1.88
+            ],
+            [
+              "netbet",
+              1.88
+            ],
+            [
+              "perlaplay",
+              1.88
+            ],
+            [
+              "starvegas",
+              1.88
+            ],
+            [
+              "staryes",
+              1.88
+            ],
+            [
+              "vincitu",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.87
+            ],
+            [
+              "leovegas",
+              1.82
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -7.5",
+          "selezione": "trasferta",
+          "probModello": 0.29007230285026697,
+          "probPinnacle": 0.5114366486764328,
+          "quota": 1.85,
+          "fonteQuota": "mediana di 81 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i LA Clippers perdono con meno di 8 punti di scarto o vincono, supplementari compresi. Gioca solo su LA Clippers +7.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "daznbet",
+              1.87
+            ],
+            [
+              "sunbet",
+              1.86
+            ],
+            [
+              "888sport",
+              1.85
+            ],
+            [
+              "888sport_it",
+              1.85
+            ],
+            [
+              "betflag",
+              1.85
+            ],
+            [
+              "goldbet",
+              1.85
+            ],
+            [
+              "lottomatica",
+              1.85
+            ],
+            [
+              "planetwin365",
+              1.85
+            ],
+            [
+              "betsson",
+              1.84
+            ],
+            [
+              "codere",
+              1.84
+            ],
+            [
+              "domusbet",
+              1.84
+            ],
+            [
+              "marathonbet",
+              1.84
+            ],
+            [
+              "netwin",
+              1.84
+            ],
+            [
+              "sportbet",
+              1.84
+            ],
+            [
+              "stanleybet",
+              1.84
+            ],
+            [
+              "starcasino",
+              1.84
+            ],
+            [
+              "totosi",
+              1.84
+            ],
+            [
+              "williamhill",
+              1.84
+            ],
+            [
+              "admiralbet",
+              1.82
+            ],
+            [
+              "bgame",
+              1.82
+            ],
+            [
+              "casinosanremo",
+              1.82
+            ],
+            [
+              "gioca7",
+              1.82
+            ],
+            [
+              "netbet",
+              1.82
+            ],
+            [
+              "perlaplay",
+              1.82
+            ],
+            [
+              "starvegas",
+              1.82
+            ],
+            [
+              "staryes",
+              1.82
+            ],
+            [
+              "vincitu",
+              1.82
+            ],
+            [
+              "leovegas",
+              1.78
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 220.5",
+          "selezione": "Over 220.5",
+          "probModello": 0.566276167832686,
+          "probPinnacle": 0.5045231325924011,
+          "quota": 1.86,
+          "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 220.5: Over vince se le due squadre segnano almeno 221 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "sunbet",
+              1.89
+            ],
+            [
+              "vincitu",
+              1.87
+            ],
+            [
+              "betsson",
+              1.86
+            ],
+            [
+              "codere",
+              1.86
+            ],
+            [
+              "daznbet",
+              1.86
+            ],
+            [
+              "domusbet",
+              1.86
+            ],
+            [
+              "marathonbet",
+              1.86
+            ],
+            [
+              "netwin",
+              1.86
+            ],
+            [
+              "sportbet",
+              1.86
+            ],
+            [
+              "stanleybet",
+              1.86
+            ],
+            [
+              "starcasino",
+              1.86
+            ],
+            [
+              "totosi",
+              1.86
+            ],
+            [
+              "williamhill",
+              1.86
+            ],
+            [
+              "betflag",
+              1.85
+            ],
+            [
+              "eurobet",
+              1.85
+            ],
+            [
+              "goldbet",
+              1.85
+            ],
+            [
+              "lottomatica",
+              1.85
+            ],
+            [
+              "planetwin365",
+              1.85
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.83
+            ],
+            [
+              "gioca7",
+              1.83
+            ],
+            [
+              "netbet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "staryes",
+              1.83
+            ],
+            [
+              "bgame",
+              1.82
+            ],
+            [
+              "perlaplay",
+              1.82
+            ],
+            [
+              "888sport",
+              1.8
+            ],
+            [
+              "888sport_it",
+              1.8
+            ],
+            [
+              "leovegas",
+              1.74
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 220.5",
+          "selezione": "Under 220.5",
+          "probModello": 0.4337238321673141,
+          "probPinnacle": 0.49547686740759883,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 220.5: Under vince se le due squadre segnano al massimo 220 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.94
+            ],
+            [
+              "888sport_it",
+              1.94
+            ],
+            [
+              "sunbet",
+              1.92
+            ],
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "vincitu",
+              1.9
+            ],
+            [
+              "betflag",
+              1.88
+            ],
+            [
+              "betsson",
+              1.88
+            ],
+            [
+              "codere",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.88
+            ],
+            [
+              "domusbet",
+              1.88
+            ],
+            [
+              "eurobet",
+              1.88
+            ],
+            [
+              "goldbet",
+              1.88
+            ],
+            [
+              "lottomatica",
+              1.88
+            ],
+            [
+              "marathonbet",
+              1.88
+            ],
+            [
+              "netwin",
+              1.88
+            ],
+            [
+              "planetwin365",
+              1.88
+            ],
+            [
+              "sportbet",
+              1.88
+            ],
+            [
+              "stanleybet",
+              1.88
+            ],
+            [
+              "starcasino",
+              1.88
+            ],
+            [
+              "totosi",
+              1.88
+            ],
+            [
+              "williamhill",
+              1.88
+            ],
+            [
+              "admiralbet",
+              1.87
+            ],
+            [
+              "leovegas",
+              1.87
+            ],
+            [
+              "starvegas",
+              1.87
+            ],
+            [
+              "casinosanremo",
+              1.86
+            ],
+            [
+              "gioca7",
+              1.86
+            ],
+            [
+              "netbet",
+              1.86
+            ],
+            [
+              "staryes",
+              1.86
+            ],
+            [
+              "bgame",
+              1.85
+            ],
+            [
+              "perlaplay",
+              1.85
+            ]
+          ]
+        }
+      ],
+      "idOdss": [
+        "46fb60caea6ff343",
+        "0092487253d9c0ac",
+        "7b36067d5389f505"
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - New Orleans Pelicans",
+      "casa": "Sacramento Kings",
+      "trasferta": "New Orleans Pelicans",
+      "inizio": "2026-12-14T03:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 116,
+        "trasferta": 117.8
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Sacramento Kings 116 – New Orleans Pelicans 118 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Sacramento Kings",
+          "probModello": 0.4503869941531979,
+          "probPinnacle": 0.38367844092570047,
+          "quota": 2.5,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Sacramento Kings vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "bgame",
+              2.6
+            ],
+            [
+              "codere",
+              2.6
+            ],
+            [
+              "perlaplay",
+              2.6
+            ],
+            [
+              "sunbet",
+              2.6
+            ],
+            [
+              "totosi",
+              2.6
+            ],
+            [
+              "daznbet",
+              2.58
+            ],
+            [
+              "sportbet",
+              2.58
+            ],
+            [
+              "betflag",
+              2.55
+            ],
+            [
+              "betsson",
+              2.55
+            ],
+            [
+              "betwin360",
+              2.55
+            ],
+            [
+              "casinosanremo",
+              2.55
+            ],
+            [
+              "domusbet",
+              2.55
+            ],
+            [
+              "eplay24",
+              2.55
+            ],
+            [
+              "gioca7",
+              2.55
+            ],
+            [
+              "goldbet",
+              2.55
+            ],
+            [
+              "lottomatica",
+              2.55
+            ],
+            [
+              "marathonbet",
+              2.55
+            ],
+            [
+              "netbet",
+              2.55
+            ],
+            [
+              "netwin",
+              2.55
+            ],
+            [
+              "planetwin365",
+              2.55
+            ],
+            [
+              "sportium",
+              2.55
+            ],
+            [
+              "starcasino",
+              2.55
+            ],
+            [
+              "staryes",
+              2.55
+            ],
+            [
+              "vincitu",
+              2.55
+            ],
+            [
+              "888sport",
+              2.5
+            ],
+            [
+              "888sport_it",
+              2.5
+            ],
+            [
+              "admiralbet",
+              2.5
+            ],
+            [
+              "stanleybet",
+              2.5
+            ],
+            [
+              "starvegas",
+              2.5
+            ],
+            [
+              "williamhill",
+              2.5
+            ],
+            [
+              "eurobet",
+              2.45
+            ],
+            [
+              "leovegas",
+              2.4
+            ],
+            [
+              "pokerstars",
+              2.4
+            ],
+            [
+              "sisal",
+              2.4
+            ],
+            [
+              "snai",
+              2.4
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "New Orleans Pelicans",
+          "probModello": 0.5496130058468022,
+          "probPinnacle": 0.6163215590742996,
+          "quota": 1.52,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se New Orleans Pelicans vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.53
+            ],
+            [
+              "888sport_it",
+              1.53
+            ],
+            [
+              "eurobet",
+              1.53
+            ],
+            [
+              "pokerstars",
+              1.52
+            ],
+            [
+              "sisal",
+              1.52
+            ],
+            [
+              "snai",
+              1.52
+            ],
+            [
+              "bgame",
+              1.51
+            ],
+            [
+              "codere",
+              1.51
+            ],
+            [
+              "daznbet",
+              1.51
+            ],
+            [
+              "perlaplay",
+              1.51
+            ],
+            [
+              "sportbet",
+              1.51
+            ],
+            [
+              "sunbet",
+              1.51
+            ],
+            [
+              "totosi",
+              1.51
+            ],
+            [
+              "betflag",
+              1.5
+            ],
+            [
+              "betsson",
+              1.5
+            ],
+            [
+              "betwin360",
+              1.5
+            ],
+            [
+              "casinosanremo",
+              1.5
+            ],
+            [
+              "domusbet",
+              1.5
+            ],
+            [
+              "eplay24",
+              1.5
+            ],
+            [
+              "gioca7",
+              1.5
+            ],
+            [
+              "goldbet",
+              1.5
+            ],
+            [
+              "lottomatica",
+              1.5
+            ],
+            [
+              "marathonbet",
+              1.5
+            ],
+            [
+              "netbet",
+              1.5
+            ],
+            [
+              "netwin",
+              1.5
+            ],
+            [
+              "planetwin365",
+              1.5
+            ],
+            [
+              "sportium",
+              1.5
+            ],
+            [
+              "starcasino",
+              1.5
+            ],
+            [
+              "staryes",
+              1.5
+            ],
+            [
+              "vincitu",
+              1.5
+            ],
+            [
+              "stanleybet",
+              1.49
+            ],
+            [
+              "williamhill",
+              1.49
+            ],
+            [
+              "admiralbet",
+              1.48
+            ],
+            [
+              "starvegas",
+              1.48
+            ],
+            [
+              "leovegas",
+              1.46
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +4.5",
+          "selezione": "casa",
+          "probModello": 0.5771894271891461,
+          "probPinnacle": 0.4978132235657319,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 79 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i Sacramento Kings perdono con meno di 5 punti di scarto o vincono, supplementari compresi. Gioca solo su Sacramento Kings +4.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "pokerstars",
+              1.95
+            ],
+            [
+              "sisal",
+              1.95
+            ],
+            [
+              "snai",
+              1.95
+            ],
+            [
+              "sunbet",
+              1.94
+            ],
+            [
+              "betflag",
+              1.92
+            ],
+            [
+              "betsson",
+              1.92
+            ],
+            [
+              "codere",
+              1.92
+            ],
+            [
+              "daznbet",
+              1.92
+            ],
+            [
+              "domusbet",
+              1.92
+            ],
+            [
+              "goldbet",
+              1.92
+            ],
+            [
+              "lottomatica",
+              1.92
+            ],
+            [
+              "marathonbet",
+              1.92
+            ],
+            [
+              "netwin",
+              1.92
+            ],
+            [
+              "planetwin365",
+              1.92
+            ],
+            [
+              "sportbet",
+              1.92
+            ],
+            [
+              "stanleybet",
+              1.92
+            ],
+            [
+              "starcasino",
+              1.92
+            ],
+            [
+              "totosi",
+              1.92
+            ],
+            [
+              "williamhill",
+              1.92
+            ],
+            [
+              "admiralbet",
+              1.9
+            ],
+            [
+              "bgame",
+              1.9
+            ],
+            [
+              "casinosanremo",
+              1.9
+            ],
+            [
+              "gioca7",
+              1.9
+            ],
+            [
+              "netbet",
+              1.9
+            ],
+            [
+              "perlaplay",
+              1.9
+            ],
+            [
+              "starvegas",
+              1.9
+            ],
+            [
+              "staryes",
+              1.9
+            ],
+            [
+              "vincitu",
+              1.9
+            ],
+            [
+              "888sport",
+              1.85
+            ],
+            [
+              "888sport_it",
+              1.85
+            ],
+            [
+              "leovegas",
+              1.79
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +4.5",
+          "selezione": "trasferta",
+          "probModello": 0.4228105728108539,
+          "probPinnacle": 0.502186776434268,
+          "quota": 1.85,
+          "fonteQuota": "mediana di 79 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap: vince se i New Orleans Pelicans vincono con almeno 5 punti di scarto, supplementari compresi. Gioca solo su New Orleans Pelicans -4.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.88
+            ],
+            [
+              "888sport_it",
+              1.88
+            ],
+            [
+              "pokerstars",
+              1.85
+            ],
+            [
+              "sisal",
+              1.85
+            ],
+            [
+              "snai",
+              1.85
+            ],
+            [
+              "sunbet",
+              1.84
+            ],
+            [
+              "betflag",
+              1.82
+            ],
+            [
+              "betsson",
+              1.82
+            ],
+            [
+              "codere",
+              1.82
+            ],
+            [
+              "daznbet",
+              1.82
+            ],
+            [
+              "domusbet",
+              1.82
+            ],
+            [
+              "goldbet",
+              1.82
+            ],
+            [
+              "lottomatica",
+              1.82
+            ],
+            [
+              "marathonbet",
+              1.82
+            ],
+            [
+              "netwin",
+              1.82
+            ],
+            [
+              "planetwin365",
+              1.82
+            ],
+            [
+              "sportbet",
+              1.82
+            ],
+            [
+              "stanleybet",
+              1.82
+            ],
+            [
+              "starcasino",
+              1.82
+            ],
+            [
+              "totosi",
+              1.82
+            ],
+            [
+              "williamhill",
+              1.82
+            ],
+            [
+              "leovegas",
+              1.81
+            ],
+            [
+              "admiralbet",
+              1.8
+            ],
+            [
+              "bgame",
+              1.8
+            ],
+            [
+              "casinosanremo",
+              1.8
+            ],
+            [
+              "gioca7",
+              1.8
+            ],
+            [
+              "netbet",
+              1.8
+            ],
+            [
+              "perlaplay",
+              1.8
+            ],
+            [
+              "starvegas",
+              1.8
+            ],
+            [
+              "staryes",
+              1.8
+            ],
+            [
+              "vincitu",
+              1.8
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 230.5",
+          "selezione": "Over 230.5",
+          "probModello": 0.571168003613227,
+          "probPinnacle": 0.4888485477178423,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 71 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 230.5: Over vince se le due squadre segnano almeno 231 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (230.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "sunbet",
+              1.92
+            ],
+            [
+              "betflag",
+              1.9
+            ],
+            [
+              "eurobet",
+              1.9
+            ],
+            [
+              "goldbet",
+              1.9
+            ],
+            [
+              "lottomatica",
+              1.9
+            ],
+            [
+              "planetwin365",
+              1.9
+            ],
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "vincitu",
+              1.9
+            ],
+            [
+              "betsson",
+              1.89
+            ],
+            [
+              "codere",
+              1.89
+            ],
+            [
+              "domusbet",
+              1.89
+            ],
+            [
+              "marathonbet",
+              1.89
+            ],
+            [
+              "netwin",
+              1.89
+            ],
+            [
+              "sportbet",
+              1.89
+            ],
+            [
+              "stanleybet",
+              1.89
+            ],
+            [
+              "starcasino",
+              1.89
+            ],
+            [
+              "totosi",
+              1.89
+            ],
+            [
+              "williamhill",
+              1.89
+            ],
+            [
+              "admiralbet",
+              1.87
+            ],
+            [
+              "casinosanremo",
+              1.87
+            ],
+            [
+              "gioca7",
+              1.87
+            ],
+            [
+              "netbet",
+              1.87
+            ],
+            [
+              "starvegas",
+              1.87
+            ],
+            [
+              "staryes",
+              1.87
+            ],
+            [
+              "bgame",
+              1.85
+            ],
+            [
+              "perlaplay",
+              1.85
+            ],
+            [
+              "888sport",
+              1.84
+            ],
+            [
+              "888sport_it",
+              1.84
+            ],
+            [
+              "leovegas",
+              1.77
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 230.5",
+          "selezione": "Under 230.5",
+          "probModello": 0.4288319963867731,
+          "probPinnacle": 0.5111514522821577,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 71 bookmaker (odss-api)",
+          "oraQuota": "2026-12-13T21:17:58+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale punti 230.5: Under vince se le due squadre segnano al massimo 230 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (230.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.9
+            ],
+            [
+              "888sport_it",
+              1.9
+            ],
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "sunbet",
+              1.89
+            ],
+            [
+              "vincitu",
+              1.87
+            ],
+            [
+              "betflag",
+              1.85
+            ],
+            [
+              "betsson",
+              1.85
+            ],
+            [
+              "codere",
+              1.85
+            ],
+            [
+              "domusbet",
+              1.85
+            ],
+            [
+              "goldbet",
+              1.85
+            ],
+            [
+              "lottomatica",
+              1.85
+            ],
+            [
+              "marathonbet",
+              1.85
+            ],
+            [
+              "netwin",
+              1.85
+            ],
+            [
+              "planetwin365",
+              1.85
+            ],
+            [
+              "sportbet",
+              1.85
+            ],
+            [
+              "stanleybet",
+              1.85
+            ],
+            [
+              "starcasino",
+              1.85
+            ],
+            [
+              "totosi",
+              1.85
+            ],
+            [
+              "williamhill",
+              1.85
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.83
+            ],
+            [
+              "eurobet",
+              1.83
+            ],
+            [
+              "gioca7",
+              1.83
+            ],
+            [
+              "leovegas",
+              1.83
+            ],
+            [
+              "netbet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "staryes",
+              1.83
+            ],
+            [
+              "bgame",
+              1.82
+            ],
+            [
+              "perlaplay",
+              1.82
+            ]
+          ]
+        }
+      ],
+      "idOdss": [
+        "26c7f709dcb2da90",
+        "4831f8de9b9c781f"
+      ]
+    }
+  ]
+}
