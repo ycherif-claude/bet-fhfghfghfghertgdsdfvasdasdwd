@@ -1,20 +1,182 @@
 {
   "data": "2026-12-13",
-  "generataAlle": "2026-12-13T08:08:37+01:00",
-  "giro": "claude",
+  "generataAlle": "2026-12-14T02:20:38+01:00",
+  "giro": "riserva",
   "notizieControllate": false,
   "prova": true,
   "competizioniNonCoperte": [],
-  "candidati": [],
+  "candidati": [
+    {
+      "id": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans-vincente-sacramento-kings",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - New Orleans Pelicans",
+      "idPartita": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans",
+      "inizio": "2026-12-14T03:00:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Sacramento Kings",
+      "prob": 0.41703271753944915,
+      "quota": 2.5,
+      "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+      "oraQuota": "2026-12-13T21:17:58+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 116 – New Orleans Pelicans 118 (stagione in corso e precedente)",
+        "Modello 45%, Pinnacle 38%, probabilità usata 42%",
+        "Quota mediana 2,50 su 85 bookmaker alle 21:17",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Sacramento Kings vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.4503869941531979,
+      "probPinnacle": 0.38367844092570047,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans-handicap-piu-4-5-casa",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - New Orleans Pelicans",
+      "idPartita": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans",
+      "inizio": "2026-12-14T03:00:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap +4.5",
+      "selezione": "casa",
+      "prob": 0.537501325377439,
+      "quota": 1.9,
+      "fonteQuota": "mediana di 79 bookmaker (odss-api)",
+      "oraQuota": "2026-12-13T21:17:58+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 116 – New Orleans Pelicans 118 (stagione in corso e precedente)",
+        "Modello 58%, Pinnacle 50%, probabilità usata 54%",
+        "Quota mediana 1,90 su 79 bookmaker alle 21:17",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Sacramento Kings perdono con meno di 5 punti di scarto o vincono, supplementari compresi. Gioca solo su Sacramento Kings +4.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.5771894271891461,
+      "probPinnacle": 0.4978132235657319,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans-totale-punti-230-5-over-230-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - New Orleans Pelicans",
+      "idPartita": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans",
+      "inizio": "2026-12-14T03:00:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 230.5",
+      "selezione": "Over 230.5",
+      "prob": 0.5300082756655347,
+      "quota": 1.89,
+      "fonteQuota": "mediana di 71 bookmaker (odss-api)",
+      "oraQuota": "2026-12-13T21:17:58+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 116 – New Orleans Pelicans 118 (stagione in corso e precedente)",
+        "Modello 57%, Pinnacle 49%, probabilità usata 53%",
+        "Quota mediana 1,89 su 71 bookmaker alle 21:17",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 230.5: Over vince se le due squadre segnano almeno 231 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (230.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.571168003613227,
+      "probPinnacle": 0.4888485477178423,
+      "correzioneNotizie": null
+    }
+  ],
   "pronostici": [],
-  "giocate": [],
-  "scartate": [],
+  "giocate": [
+    {
+      "id": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans-vincente-sacramento-kings",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Sacramento Kings - New Orleans Pelicans",
+      "idPartita": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans",
+      "inizio": "2026-12-14T03:00:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Sacramento Kings",
+      "prob": 0.41703271753944915,
+      "quota": 2.5,
+      "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+      "oraQuota": "2026-12-13T21:17:58+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Sacramento Kings 116 – New Orleans Pelicans 118 (stagione in corso e precedente)",
+        "Modello 45%, Pinnacle 38%, probabilità usata 42%",
+        "Quota mediana 2,50 su 85 bookmaker alle 21:17",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Sacramento Kings vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.4503869941531979,
+      "probPinnacle": 0.38367844092570047,
+      "correzioneNotizie": null,
+      "value": 0.04258179384862282,
+      "quotaMinima": 2.52,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    }
+  ],
+  "taraturaModello": {
+    "calcio": {
+      "a": 0.4533,
+      "b": 0.6059,
+      "partite": 1212
+    },
+    "nba": {
+      "a": 0.0845,
+      "b": 0.8291,
+      "partite": 79
+    }
+  },
+  "scartate": [
+    {
+      "idCandidato": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans-handicap-piu-4-5-casa",
+      "motivo": "altra giocata sulla stessa partita"
+    },
+    {
+      "idCandidato": "nba-2026-12-13-sacramento-kings-new-orleans-pelicans-totale-punti-230-5-over-230-5",
+      "motivo": "altra giocata sulla stessa partita"
+    }
+  ],
   "erroriGiro": [
-    "Raccolta di oggi mancante: data/raccolta/2026-12-13.json",
-    "Raccolta NBA di oggi mancante: data/raccolta/2026-12-13-nba.json",
-    "Raccolta tennis di oggi mancante: data/raccolta/2026-12-13-tennis.json",
-    "Raccolta basket di oggi mancante: data/raccolta/2026-12-13-basket.json",
-    "Raccolta pallavolo di oggi mancante: data/raccolta/2026-12-13-pallavolo.json"
+    "Quote Premier League: nessuna partita su odss-api, quote da The Odds API",
+    "Quote Serie A: nessuna partita su odss-api, quote da The Odds API",
+    "Quote Bundesliga: nessuna partita su odss-api, quote da The Odds API",
+    "Quote Ligue 1: nessuna partita su odss-api, quote da The Odds API",
+    "Quote Eredivisie: nessuna partita su odss-api, quote da The Odds API",
+    "Quote Serie B: nessuna partita su odss-api, quote da The Odds API",
+    "Quote Scottish Premiership: 1 partite su 1 non trovate su odss-api, senza quote",
+    "Quote Pro League (Belgio): 4 partite su 4 non trovate su odss-api, senza quote",
+    "Quote Süper Lig (Turchia): 4 partite su 4 non trovate su odss-api, senza quote",
+    "Quote Super League (Grecia): 3 partite su 3 non trovate su odss-api, senza quote",
+    "Quote Bundesliga (Austria): 3 partite su 3 non trovate su odss-api, senza quote",
+    "Quote Super League (Svizzera): 3 partite su 3 non trovate su odss-api, senza quote",
+    "Quote Eliteserien (Norvegia): 8 partite su 8 non trovate su odss-api, senza quote",
+    "Quote Ekstraklasa (Polonia): 3 partite su 3 non trovate su odss-api, senza quote",
+    "Quote Superliga (Romania): 2 partite su 2 non trovate su odss-api, senza quote",
+    "Quote Liga MX (Messico): 1 partite su 1 non trovate su odss-api, senza quote",
+    "Squadre non riconosciute: Goztepe (Süper Lig (Turchia))",
+    "Esiti alle 21:16: Giocata calcio-2026-10-23-gateshead-tamworth-1x2-1 senza esito da 51 giorni",
+    "Esiti alle 21:16: Giocata calcio-2026-11-01-tenerife-andorra-cf-1x2-2 senza esito da 42 giorni",
+    "Esiti alle 21:16: Giocata calcio-2026-11-06-cd-castellon-sd-eibar-under-over-1-5-under-1-5 senza esito da 37 giorni",
+    "Esiti alle 21:16: Giocata calcio-2026-11-08-andorra-cf-mallorca-1x2-1 senza esito da 35 giorni",
+    "Esiti alle 21:16: Giocata calcio-2026-11-08-estoril-cs-maritimo-under-over-2-5-over-2-5 senza esito da 35 giorni",
+    "Esiti alle 21:16: Giocata calcio-2026-11-14-leicester-city-bradford-city-doppia-chance-x2 senza esito da 29 giorni",
+    "Esiti alle 21:16: Giocata calcio-2026-11-14-carlisle-united-boston-united-angoli-under-over-11-5-over-11-5 senza esito da 29 giorni",
+    "odss-api alle 21:17: 5 eventi NBA con casa e trasferta invertite rispetto al calendario, ignorati: Toronto Raptors - Oklahoma City Thunder, Detroit Pistons - Indiana Pacers, Houston Rockets - Chicago Bulls, LA Clippers - San Antonio Spurs, New Orleans Pelicans - Sacramento Kings",
+    "Esiti tennis alle 21:24: Giocata M-tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova+nba-2026-11-13-new-orleans-pelicans-memphis-grizzlies-totale-punti-234-5-over-234-5 senza esito da 29 giorni",
+    "Esiti tennis alle 21:24: Giocata tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova senza esito da 30 giorni",
+    "Giro di Claude non eseguito: notizie non controllate",
+    "14 partite già iniziate escluse"
   ],
   "schedinePronostici": []
 }
