@@ -1,0 +1,2954 @@
+{
+  "data": "2026-12-16",
+  "generataAlle": "2026-12-16T02:29:40+01:00",
+  "crediti": {
+    "usati": 0,
+    "rimasti": 411
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "Esiti alle 02:29: Giocata calcio-2026-10-23-gateshead-tamworth-1x2-1 senza esito da 53 giorni",
+    "Esiti alle 02:29: Giocata calcio-2026-11-01-tenerife-andorra-cf-1x2-2 senza esito da 44 giorni",
+    "Esiti alle 02:29: Giocata calcio-2026-11-06-cd-castellon-sd-eibar-under-over-1-5-under-1-5 senza esito da 39 giorni",
+    "Esiti alle 02:29: Giocata calcio-2026-11-08-andorra-cf-mallorca-1x2-1 senza esito da 37 giorni",
+    "Esiti alle 02:29: Giocata calcio-2026-11-08-estoril-cs-maritimo-under-over-2-5-over-2-5 senza esito da 37 giorni",
+    "Esiti alle 02:29: Giocata calcio-2026-11-14-leicester-city-bradford-city-doppia-chance-x2 senza esito da 31 giorni",
+    "Esiti alle 02:29: Giocata calcio-2026-11-14-carlisle-united-boston-united-angoli-under-over-11-5-over-11-5 senza esito da 31 giorni"
+  ],
+  "partite": [
+    {
+      "idPartita": "calcio-2026-12-16-atromitos-aek-athens",
+      "competizione": "Super League (Grecia)",
+      "partita": "Atromitos - AEK Athens",
+      "casa": "Atromitos",
+      "trasferta": "AEK Athens",
+      "inizio": "2026-12-16T18:00:00+01:00",
+      "modello": "dixon-coles",
+      "lambda": {
+        "casa": 0.8809489461732298,
+        "trasferta": 1.686171402606532
+      },
+      "ragionamentoBase": [
+        "Gol attesi: Atromitos 0,9 – AEK Athens 1,7 (gol e xG, ultime 2 stagioni)"
+      ],
+      "mercati": [
+        {
+          "mercato": "1X2",
+          "selezione": "1",
+          "probModello": 0.1859655554010642,
+          "probPinnacle": 0.1424,
+          "quota": 6.05,
+          "fonteQuota": "mediana di 9 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.4475925598459592
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "X",
+          "probModello": 0.25903339195343517,
+          "probPinnacle": 0.2093,
+          "quota": 4.2,
+          "fonteQuota": "mediana di 9 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.24613659989898046
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "2",
+          "probModello": 0.5550010526455006,
+          "probPinnacle": 0.6483,
+          "quota": 1.47,
+          "fonteQuota": "mediana di 9 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.30627084025506246
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "1X",
+          "probModello": 0.44499894735449946,
+          "probPinnacle": 0.3708,
+          "quota": 2.5,
+          "fonteQuota": "mediana di 3 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.6937291597449395,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "12",
+          "probModello": 0.7409666080465649,
+          "probPinnacle": 0.7839,
+          "quota": 1.2,
+          "fonteQuota": "mediana di 3 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.7538634001010226,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "X2",
+          "probModello": 0.8140344445989358,
+          "probPinnacle": 0.8504,
+          "quota": 1.11,
+          "fonteQuota": "mediana di 3 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.5524074401540424,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.7353220296488436,
+          "probPinnacle": 0.7739,
+          "quota": 1.18,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.7757808886920158
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.2646779703511564,
+          "probPinnacle": 0.2261,
+          "quota": 4.23,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.22421911130798672
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.47328432240204865,
+          "probPinnacle": 0.5617,
+          "quota": 1.65,
+          "fonteQuota": "mediana di 8 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.517600546492811
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.5267156775979513,
+          "probPinnacle": 0.4383,
+          "quota": 2.11,
+          "fonteQuota": "mediana di 8 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.482399453507191
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Over 3.5",
+          "probModello": 0.2568620415083443,
+          "probPinnacle": 0.3425,
+          "quota": 2.7,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.2690074048596198
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Under 3.5",
+          "probModello": 0.7431379584916556,
+          "probPinnacle": 0.6575,
+          "quota": 1.4,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.730992595140383
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.5856105071275984,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7552238732124488
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.4143894928724015,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.24477612678755412
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.22055452007639706,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.44746648467170086
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.7794454799236028,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5525335153283009
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.059756676532905104,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.22463795414125945
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.9402433234670949,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7753620458587432
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.8147723582835862,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6622406358770238
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.18522764171641398,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.3377593641229781
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.5024468058491202,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.31208790141290527
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.49755319415088,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6879120985870972
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.23912959843997822,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.09772204087964145
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.7608704015600215,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.9022779591203584
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.6805402293271902,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7129405505907114
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.31945977067281023,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2870594494092905
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.3159970412954719,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.34158447171382855
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.6840029587045275,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6584155282861737
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "Gol",
+          "probModello": 0.4862605589540222,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.49960739470817145
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "No gol",
+          "probModello": 0.5137394410459777,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5003926052918306
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-0",
+          "probModello": 0.08587769354283774,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0821428856187019
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-1",
+          "probModello": 0.12030312225838896,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.07979136701116928
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-2",
+          "probModello": 0.1091158840428512,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.05166465328343894
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-3",
+          "probModello": 0.06132936108106204,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.01724150373722439
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-4",
+          "probModello": 0.025852953698754205,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.010642682479396207
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-0",
+          "probModello": 0.05849715454992972,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.06228485867811553
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-1",
+          "probModello": 0.12313761785129777,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.12665314458321403
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-2",
+          "probModello": 0.09612552305831013,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.08315556429922566
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-3",
+          "probModello": 0.0540280360138391,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.022388024144302215
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-4",
+          "probModello": 0.022775132316382823,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.013275796835889232
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-0",
+          "probModello": 0.02978420535264593,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.07986254433255105
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-1",
+          "probModello": 0.050221275314991966,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.08194403420840086
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-2",
+          "probModello": 0.0423408391192844,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.03620373818269651
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-3",
+          "probModello": 0.02379797069510043,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.022869862949348282
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-4",
+          "probModello": 0.010031864406536658,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0007852425168198288
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-0",
+          "probModello": 0.008746121439340167,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.06625203938834051
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-1",
+          "probModello": 0.014747459854739272,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.04994931005916972
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-2",
+          "probModello": 0.012433372534074618,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.027807781083853175
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-3",
+          "probModello": 0.006988265734970044,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0011368315143676713
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-4",
+          "probModello": 0.0029458534590304014,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.000001
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-0",
+          "probModello": 0.0019262216162724533,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.026956837346505277
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-1",
+          "probModello": 0.0032479398044411435,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.006888924898119677
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-2",
+          "probModello": 0.002738291607818054,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.005973887432393409
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-3",
+          "probModello": 0.0015390763337000879,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.00492595370404493
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-4",
+          "probModello": 0.000648786625078399,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.000001
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "casa",
+          "probModello": 0.06315450152405018,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2706299321715446
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "trasferta",
+          "probModello": 0.93684549847595,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7293700678284576
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "casa",
+          "probModello": 0.0719964630233674,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.32881852182100596
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "trasferta",
+          "probModello": 0.9280035369766326,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6711814781789935
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "casa",
+          "probModello": 0.1859655554010642,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.4475925598459592
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "trasferta",
+          "probModello": 0.8140344445989358,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5524074401540424
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "casa",
+          "probModello": 0.44499894735449946,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6937291597449395
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "trasferta",
+          "probModello": 0.5550010526455006,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.30627084025506246
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "casa",
+          "probModello": 0.5881580908894537,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8520553541929144
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "trasferta",
+          "probModello": 0.4118419091105463,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.14794464580708477
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "casa",
+          "probModello": 0.6884014368424176,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8795459540046807
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "trasferta",
+          "probModello": 0.31159856315758244,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.12045404599531956
+        },
+        {
+          "mercato": "Angoli Under/Over 8.5",
+          "selezione": "Over 8.5",
+          "probModello": 0.5454927950893861,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5540105020610471
+        },
+        {
+          "mercato": "Angoli Under/Over 8.5",
+          "selezione": "Under 8.5",
+          "probModello": 0.4545072049106139,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.44598949793895293
+        },
+        {
+          "mercato": "Angoli Under/Over 9.5",
+          "selezione": "Over 9.5",
+          "probModello": 0.4137377084456949,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.41529388037513676
+        },
+        {
+          "mercato": "Angoli Under/Over 9.5",
+          "selezione": "Under 9.5",
+          "probModello": 0.5862622915543051,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5847061196248633
+        },
+        {
+          "mercato": "Angoli Under/Over 10.5",
+          "selezione": "Over 10.5",
+          "probModello": 0.29504353550944584,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.29780005563197687
+        },
+        {
+          "mercato": "Angoli Under/Over 10.5",
+          "selezione": "Under 10.5",
+          "probModello": 0.7049564644905542,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7021999443680231
+        },
+        {
+          "mercato": "Angoli Under/Over 11.5",
+          "selezione": "Over 11.5",
+          "probModello": 0.19783627116974944,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.20673268322663543
+        },
+        {
+          "mercato": "Angoli Under/Over 11.5",
+          "selezione": "Under 11.5",
+          "probModello": 0.8021637288302506,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7932673167733646
+        },
+        {
+          "mercato": "Cartellini Under/Over 3.5",
+          "selezione": "Over 3.5",
+          "probModello": 0.7663016178738122,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7601206680350193
+        },
+        {
+          "mercato": "Cartellini Under/Over 3.5",
+          "selezione": "Under 3.5",
+          "probModello": 0.23369838212618774,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.23987933196498068
+        },
+        {
+          "mercato": "Cartellini Under/Over 4.5",
+          "selezione": "Over 4.5",
+          "probModello": 0.5995677791591767,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.577328981168083
+        },
+        {
+          "mercato": "Cartellini Under/Over 4.5",
+          "selezione": "Under 4.5",
+          "probModello": 0.40043222084082336,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.42267101883191704
+        },
+        {
+          "mercato": "Cartellini Under/Over 5.5",
+          "selezione": "Over 5.5",
+          "probModello": 0.425029961706215,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.44081265366927797
+        },
+        {
+          "mercato": "Cartellini Under/Over 5.5",
+          "selezione": "Under 5.5",
+          "probModello": 0.574970038293785,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.559187346330722
+        }
+      ],
+      "filtriVideo": {
+        "passa": false,
+        "mediaGol": false,
+        "scontriDiretti": false,
+        "forma": false,
+        "scontri": 10
+      }
+    },
+    {
+      "idPartita": "calcio-2026-12-16-jagiellonia-pogon-szczecin",
+      "competizione": "Ekstraklasa (Polonia)",
+      "partita": "Jagiellonia - Pogon Szczecin",
+      "casa": "Jagiellonia",
+      "trasferta": "Pogon Szczecin",
+      "inizio": "2026-12-16T20:00:00+01:00",
+      "modello": "dixon-coles",
+      "lambda": {
+        "casa": 1.4662853405674015,
+        "trasferta": 1.194579581208061
+      },
+      "ragionamentoBase": [
+        "Gol attesi: Jagiellonia 1,5 – Pogon Szczecin 1,2 (gol e xG, ultime 2 stagioni)"
+      ],
+      "mercati": [
+        {
+          "mercato": "1X2",
+          "selezione": "1",
+          "probModello": 0.42424270906795736,
+          "probPinnacle": 0.4665,
+          "quota": 2,
+          "fonteQuota": "mediana di 5 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.4640804436345509,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "X",
+          "probModello": 0.27715358677761376,
+          "probPinnacle": 0.2579,
+          "quota": 3.6,
+          "fonteQuota": "mediana di 5 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.23920881320011958,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "2",
+          "probModello": 0.29860370415442883,
+          "probPinnacle": 0.2744,
+          "quota": 3.4,
+          "fonteQuota": "mediana di 5 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.29671074316533136,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "1X",
+          "probModello": 0.7013962958455714,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.70328925683467
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "12",
+          "probModello": 0.7228464132223863,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7607911867998817
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "X2",
+          "probModello": 0.5757572909320425,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.535919556365451
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.7539434704265955,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7884674422403971
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.24605652957340457,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.21153255775960403
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.4967404496322227,
+          "probPinnacle": 0.5703,
+          "quota": 1.62,
+          "fonteQuota": "mediana di 5 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.5596568479278666,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.5032595503677773,
+          "probPinnacle": 0.4297,
+          "quota": 2.15,
+          "fonteQuota": "mediana di 5 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.44034315207213515,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Over 3.5",
+          "probModello": 0.27729908265113673,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.3191736474489078
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Under 3.5",
+          "probModello": 0.7227009173488633,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6808263525510935
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.7692187293975911,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.802888168913701
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.23078127060240894,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.19711183108630007
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.4308275354357601,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.47823469504890304
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.5691724645642396,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5217653049510989
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.18273851189409404,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2077495215691693
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.817261488105906,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7922504784308317
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.6971687386115671,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7353668104176869
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.3028312613884328,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2646331895823145
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.3354126972054641,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.35455649990222404
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.6645873027945359,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6454435000977773
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.11933950698427,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1326013802696976
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.8806604930157302,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8673986197303029
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.6980184072551797,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.30198159274482067,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.3364289050347201,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.6635710949652802,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "Gol",
+          "probModello": 0.5460684559924565,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.606685882258158
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "No gol",
+          "probModello": 0.45393154400754365,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.3933141177418436
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-0",
+          "probModello": 0.07968098798329808,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0684309029267708
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-1",
+          "probModello": 0.07369331418185276,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.05746071994852541
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-2",
+          "probModello": 0.049865645382363204,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.048783773902887656
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-3",
+          "probModello": 0.01985616059251104,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.015126371267502336
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-4",
+          "probModello": 0.005929941001250462,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.002871409247595309
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-0",
+          "probModello": 0.09268222740825373,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.08564093488430786
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-1",
+          "probModello": 0.13220826347626202,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1130732439829928
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-2",
+          "probModello": 0.0731172648220917,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0782952117978958
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-3",
+          "probModello": 0.029114797196751068,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.03304603451897181
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-4",
+          "probModello": 0.008694985560563131,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.014598048680630665
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-0",
+          "probModello": 0.07512911193574741,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0669535764266506
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-1",
+          "probModello": 0.08974770307273867,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1170584098787935
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-2",
+          "probModello": 0.0536053867755088,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.04946187004897827
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-3",
+          "probModello": 0.02134530016159448,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.02752953767266291
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-4",
+          "probModello": 0.006374664931949473,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.005696667676923392
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-0",
+          "probModello": 0.03672023849374461,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.030003207534767488
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-1",
+          "probModello": 0.04386524712171756,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.06958105990549872
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-2",
+          "probModello": 0.026200264268124735,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.03727312049310134
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-3",
+          "probModello": 0.010432766905652324,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.008242796241377743
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-4",
+          "probModello": 0.0031156925802488683,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.004631804433745228
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-0",
+          "probModello": 0.013460586851379129,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.007507021730464433
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-1",
+          "probModello": 0.01607974220373521,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.010878213013263171
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-2",
+          "probModello": 0.009604265853835798,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0027090002134962108
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-3",
+          "probModello": 0.0038243532938286827,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.007658937241538604
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-4",
+          "probModello": 0.0011421235890333842,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.000001
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "casa",
+          "probModello": 0.21143282777859737,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2164490411368097
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "trasferta",
+          "probModello": 0.7885671722214025,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7835509588631913
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "casa",
+          "probModello": 0.26859182140765303,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2876901585943178
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "trasferta",
+          "probModello": 0.7314081785923471,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7123098414056827
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "casa",
+          "probModello": 0.42424270906795736,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.4640804436345509
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "trasferta",
+          "probModello": 0.5757572909320425,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.535919556365451
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "casa",
+          "probModello": 0.7013962958455714,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.70328925683467
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "trasferta",
+          "probModello": 0.29860370415442883,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.29671074316533136
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "casa",
+          "probModello": 0.8466481509029693,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8456702516251526
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "trasferta",
+          "probModello": 0.15335184909703112,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.15432974837484792
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "casa",
+          "probModello": 0.8729573568394253,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8716539291367457
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "trasferta",
+          "probModello": 0.1270426431605751,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.12834607086325486
+        }
+      ],
+      "filtriVideo": {
+        "passa": false,
+        "mediaGol": true,
+        "scontriDiretti": true,
+        "forma": false,
+        "scontri": 10
+      }
+    },
+    {
+      "idPartita": "calcio-2026-12-16-gamba-osaka-kashiwa-reysol",
+      "competizione": "J1 League (Giappone)",
+      "partita": "Gamba Osaka - Kashiwa Reysol",
+      "casa": "Gamba Osaka",
+      "trasferta": "Kashiwa Reysol",
+      "inizio": "2026-12-16T11:00:00+01:00",
+      "modello": "dixon-coles",
+      "lambda": {
+        "casa": 1.12972503778505,
+        "trasferta": 1.5806492405732704
+      },
+      "ragionamentoBase": [
+        "Gol attesi: Gamba Osaka 1,1 – Kashiwa Reysol 1,6 (gol e xG, ultime 2 stagioni)"
+      ],
+      "mercati": [
+        {
+          "mercato": "1X2",
+          "selezione": "1",
+          "probModello": 0.26259073146801026,
+          "probPinnacle": 0.2618,
+          "quota": 3.55,
+          "fonteQuota": "mediana di 182 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.4314416455134382
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "X",
+          "probModello": 0.2690900691560868,
+          "probPinnacle": 0.2397,
+          "quota": 3.7,
+          "fonteQuota": "mediana di 182 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.2658928377623335
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "2",
+          "probModello": 0.46831919937590377,
+          "probPinnacle": 0.4985,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 182 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.30266551672423003
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "1X",
+          "probModello": 0.531680800624097,
+          "probPinnacle": 0.5243,
+          "quota": 1.74,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.6973344832757706,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "12",
+          "probModello": 0.7309099308439136,
+          "probPinnacle": 0.7451,
+          "quota": 1.23,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.7341071622376669,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "X2",
+          "probModello": 0.7374092685319901,
+          "probPinnacle": 0.7271,
+          "quota": 1.26,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.5685583544865629,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.7627173223730397,
+          "probPinnacle": 0.7973,
+          "quota": 1.17,
+          "fonteQuota": "mediana di 96 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.7214462359843982
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.23728267762696065,
+          "probPinnacle": 0.2027,
+          "quota": 4.4,
+          "fonteQuota": "mediana di 96 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.2785537640156027
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.5089129427893129,
+          "probPinnacle": 0.5816,
+          "quota": 1.6,
+          "fonteQuota": "mediana di 173 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.5169221490084778
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.49108705721068757,
+          "probPinnacle": 0.4184,
+          "quota": 2.2,
+          "fonteQuota": "mediana di 173 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.4830778509915235
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Over 3.5",
+          "probModello": 0.28819564562764993,
+          "probPinnacle": 0.3655,
+          "quota": 2.48,
+          "fonteQuota": "mediana di 96 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.30344094995921483
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Under 3.5",
+          "probModello": 0.7118043543723508,
+          "probPinnacle": 0.6345,
+          "quota": 1.47,
+          "fonteQuota": "mediana di 96 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.6965590500407853
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.6768778983881538,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7567433553256957
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.3231221016118466,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.24325664467430486
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.311838769935526,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.42156695828315893
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.6881612300644747,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5784330417168417
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.10564184834344233,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.19443966662798048
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.8943581516565582,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8055603333720203
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.7941583979800242,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6852642938159024
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.20584160201997626,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.3147357061840983
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.46879502606876383,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.34395110280312613
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.5312049739312371,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6560488971968752
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.21165234270781705,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1294550297560815
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.7883476572921836,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.870544970243919
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.7046719258859009,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.2953280741140991,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.3444695987957214,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.6555304012042784,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "Gol",
+          "probModello": 0.5470498963490534,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5258205854811832
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "No gol",
+          "probModello": 0.4529501036509473,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.4741794145188181
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-0",
+          "probModello": 0.0760135999808756,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.08381293633958464
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-1",
+          "probModello": 0.09563046758245179,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.08247411949584575
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-2",
+          "probModello": 0.08308848426169858,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.02939224457016698
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-3",
+          "probModello": 0.04377791651621267,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.028867808112945415
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-4",
+          "probModello": 0.017299382623807896,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.01380270927291523
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-0",
+          "probModello": 0.06563861006363324,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.11226670818017233
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-1",
+          "probModello": 0.12827199064992648,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.11356764019397467
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-2",
+          "probModello": 0.09386714102204997,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0733468577030326
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-3",
+          "probModello": 0.04945700839042912,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.02843660668367895
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-4",
+          "probModello": 0.019543545688339416,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.004667950069559923
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-0",
+          "probModello": 0.042443904672101886,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.06156420221177938
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-1",
+          "probModello": 0.06708892568692214,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.07652037460391163
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-2",
+          "probModello": 0.05302202971895502,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.061442183390688
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-3",
+          "probModello": 0.027936410336306543,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.01837599529326187
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-4",
+          "probModello": 0.01103941644560655,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.008132196528474567
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-0",
+          "probModello": 0.015983313936478453,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.03474615862937336
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-1",
+          "probModello": 0.02526401303553884,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.04966086009858118
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-2",
+          "probModello": 0.019966771509228834,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.02879422263338838
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-3",
+          "probModello": 0.01052015407425419,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.006092225122883221
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-4",
+          "probModello": 0.004157168387045921,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.004933611572979354
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-0",
+          "probModello": 0.004514187485204609,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.01737765424454235
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-1",
+          "probModello": 0.007135347020294027,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.015183790479923088
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-2",
+          "probModello": 0.0056392404244272505,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.020156049239448574
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-3",
+          "probModello": 0.0029712203647603405,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0028796461661281217
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-4",
+          "probModello": 0.0011741143032835669,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.000977852715202987
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "casa",
+          "probModello": 0.10664343460843381,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.21098069392983781
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "trasferta",
+          "probModello": 0.8933565653915666,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7890193060701628
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "casa",
+          "probModello": 0.1263468906759626,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2706480122560069
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "trasferta",
+          "probModello": 0.8736531093240377,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7293519877439938
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "casa",
+          "probModello": 0.26259073146801026,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.4314416455134382
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "trasferta",
+          "probModello": 0.7374092685319901,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5685583544865629
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "casa",
+          "probModello": 0.531680800624097,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6973344832757706
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "trasferta",
+          "probModello": 0.46831919937590377,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.30266551672423003
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "casa",
+          "probModello": 0.6833815414191183,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8507094465387375
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "trasferta",
+          "probModello": 0.31661845858088233,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1492905534612626
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "casa",
+          "probModello": 0.753666223993885,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8776251381956147
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "trasferta",
+          "probModello": 0.24633377600611545,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1223748618043856
+        }
+      ],
+      "filtriVideo": {
+        "passa": false,
+        "mediaGol": true,
+        "scontriDiretti": false,
+        "forma": false,
+        "scontri": 10
+      }
+    },
+    {
+      "idPartita": "calcio-2026-12-16-kashima-antlers-machida-zelvia",
+      "competizione": "J1 League (Giappone)",
+      "partita": "Kashima Antlers - Machida Zelvia",
+      "casa": "Kashima Antlers",
+      "trasferta": "Machida Zelvia",
+      "inizio": "2026-12-16T11:00:00+01:00",
+      "modello": "dixon-coles",
+      "lambda": {
+        "casa": 1.2320629129285343,
+        "trasferta": 1.6697046577000922
+      },
+      "ragionamentoBase": [
+        "Gol attesi: Kashima Antlers 1,2 – Machida Zelvia 1,7 (gol e xG, ultime 2 stagioni)"
+      ],
+      "mercati": [
+        {
+          "mercato": "1X2",
+          "selezione": "1",
+          "probModello": 0.273432714911087,
+          "probPinnacle": 0.3836,
+          "quota": 2.42,
+          "fonteQuota": "mediana di 178 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.4314416455134382
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "X",
+          "probModello": 0.25924950328619284,
+          "probPinnacle": 0.2829,
+          "quota": 3.2,
+          "fonteQuota": "mediana di 178 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.2658928377623335
+        },
+        {
+          "mercato": "1X2",
+          "selezione": "2",
+          "probModello": 0.4673177818027205,
+          "probPinnacle": 0.3335,
+          "quota": 2.85,
+          "fonteQuota": "mediana di 178 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.30266551672423003
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "1X",
+          "probModello": 0.5326822181972803,
+          "probPinnacle": 0.6802,
+          "quota": 1.35,
+          "fonteQuota": "mediana di 142 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.6973344832757706,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "12",
+          "probModello": 0.7407504967138077,
+          "probPinnacle": 0.7075,
+          "quota": 1.32,
+          "fonteQuota": "mediana di 142 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.7341071622376669,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Doppia chance",
+          "selezione": "X2",
+          "probModello": 0.7265672850889139,
+          "probPinnacle": 0.6242,
+          "quota": 1.47,
+          "fonteQuota": "mediana di 142 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.5685583544865629,
+          "etichettaMercato": "Consenso bookmaker"
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.7947304194365861,
+          "probPinnacle": 0.7175,
+          "quota": 1.3,
+          "fonteQuota": "mediana di 95 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.7214462359843982
+        },
+        {
+          "mercato": "Under/Over 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.20526958056341482,
+          "probPinnacle": 0.2825,
+          "quota": 3.15,
+          "fonteQuota": "mediana di 95 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.2785537640156027
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.5544449354378788,
+          "probPinnacle": 0.4627,
+          "quota": 2,
+          "fonteQuota": "mediana di 170 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.5169221490084778
+        },
+        {
+          "mercato": "Under/Over 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.44555506456212246,
+          "probPinnacle": 0.5373,
+          "quota": 1.71,
+          "fonteQuota": "mediana di 170 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.4830778509915235
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Over 3.5",
+          "probModello": 0.3307708462765475,
+          "probPinnacle": 0.2574,
+          "quota": 3.35,
+          "fonteQuota": "mediana di 95 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.30344094995921483
+        },
+        {
+          "mercato": "Under/Over 3.5",
+          "selezione": "Under 3.5",
+          "probModello": 0.6692291537234528,
+          "probPinnacle": 0.7426,
+          "quota": 1.27,
+          "fonteQuota": "mediana di 95 bookmaker (odss-api)",
+          "oraQuota": "2026-12-16T02:29:40+01:00",
+          "frequenzaCampionato": 0.6965590500407853
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.7083097513769847,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7567433553256957
+        },
+        {
+          "mercato": "Under/Over casa 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.29169024862301624,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.24325664467430486
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.34892901398566245,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.42156695828315893
+        },
+        {
+          "mercato": "Under/Over casa 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.6510709860143381,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5784330417168417
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.1275391749052845,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.19443966662798048
+        },
+        {
+          "mercato": "Under/Over casa 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.8724608250947162,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8055603333720203
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.8116970392073928,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6852642938159024
+        },
+        {
+          "mercato": "Under/Over trasferta 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.18830296079260792,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.3147357061840983
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.49728670851325707,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.34395110280312613
+        },
+        {
+          "mercato": "Under/Over trasferta 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.5027132914867435,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6560488971968752
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Over 2.5",
+          "probModello": 0.23480051171874539,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1294550297560815
+        },
+        {
+          "mercato": "Under/Over trasferta 2.5",
+          "selezione": "Under 2.5",
+          "probModello": 0.7651994882812556,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.870544970243919
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Over 0.5",
+          "probModello": 0.7290430715158555,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 0.5",
+          "selezione": "Under 0.5",
+          "probModello": 0.27095692848414404,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Over 1.5",
+          "probModello": 0.37522875886526186,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Under/Over 1° tempo 1.5",
+          "selezione": "Under 1.5",
+          "probModello": 0.6247712411347371,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": null
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "Gol",
+          "probModello": 0.5839723693534872,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5258205854811832
+        },
+        {
+          "mercato": "Gol/No gol",
+          "selezione": "No gol",
+          "probModello": 0.4160276306465137,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.4741794145188181
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-0",
+          "probModello": 0.06396557876911045,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.08381293633958464
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-1",
+          "probModello": 0.08267098621075242,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.08247411949584575
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-2",
+          "probModello": 0.07656466400310112,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.02939224457016698
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-3",
+          "probModello": 0.04261345870040685,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.028867808112945415
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "0-4",
+          "probModello": 0.017787972618194956,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.01380270927291523
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-0",
+          "probModello": 0.05863301558355193,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.11226670818017233
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-1",
+          "probModello": 0.12203245780737224,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.11356764019397467
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-2",
+          "probModello": 0.09433248295905525,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0733468577030326
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-3",
+          "probModello": 0.05250246205638306,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.02843660668367895
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "1-4",
+          "probModello": 0.02191590135906629,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.004667950069559923
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-0",
+          "probModello": 0.04168836218823422,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.06156420221177938
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-1",
+          "probModello": 0.06960725251758308,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.07652037460391163
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-2",
+          "probModello": 0.058111776869157465,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.061442183390688
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-3",
+          "probModello": 0.03234316816855357,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.01837599529326187
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "2-4",
+          "probModello": 0.013500884633952815,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.008132196528474567
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-0",
+          "probModello": 0.01712089498428521,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.03474615862937336
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-1",
+          "probModello": 0.028586838099255163,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.04966086009858118
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-2",
+          "probModello": 0.023865788361622394,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.02879422263338838
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-3",
+          "probModello": 0.013282939329028524,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.006092225122883221
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "3-4",
+          "probModello": 0.005544646416406666,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.004933611572979354
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-0",
+          "probModello": 0.005273504936570491,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.01737765424454235
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-1",
+          "probModello": 0.008805195754996178,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.015183790479923088
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-2",
+          "probModello": 0.007351038182039099,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.020156049239448574
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-3",
+          "probModello": 0.004091354230493969,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.0028796461661281217
+        },
+        {
+          "mercato": "Risultato esatto",
+          "selezione": "4-4",
+          "probModello": 0.001707838303739189,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.000977852715202987
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "casa",
+          "probModello": 0.1167841468199536,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.21098069392983781
+        },
+        {
+          "mercato": "Handicap asiatico -1.5",
+          "selezione": "trasferta",
+          "probModello": 0.8832158531800474,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7890193060701628
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "casa",
+          "probModello": 0.1384762536723521,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.2706480122560069
+        },
+        {
+          "mercato": "Handicap asiatico -1",
+          "selezione": "trasferta",
+          "probModello": 0.861523746327649,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.7293519877439938
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "casa",
+          "probModello": 0.273432714911087,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.4314416455134382
+        },
+        {
+          "mercato": "Handicap asiatico -0.5",
+          "selezione": "trasferta",
+          "probModello": 0.7265672850889139,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.5685583544865629
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "casa",
+          "probModello": 0.5326822181972803,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.6973344832757706
+        },
+        {
+          "mercato": "Handicap asiatico +0.5",
+          "selezione": "trasferta",
+          "probModello": 0.4673177818027205,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.30266551672423003
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "casa",
+          "probModello": 0.6790108980283895,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8507094465387375
+        },
+        {
+          "mercato": "Handicap asiatico +1",
+          "selezione": "trasferta",
+          "probModello": 0.3209891019716114,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1492905534612626
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "casa",
+          "probModello": 0.7481849152173083,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.8776251381956147
+        },
+        {
+          "mercato": "Handicap asiatico +1.5",
+          "selezione": "trasferta",
+          "probModello": 0.2518150847826924,
+          "probPinnacle": null,
+          "quota": null,
+          "fonteQuota": null,
+          "oraQuota": null,
+          "frequenzaCampionato": 0.1223748618043856
+        }
+      ],
+      "filtriVideo": {
+        "passa": false,
+        "mediaGol": true,
+        "scontriDiretti": false,
+        "forma": false,
+        "scontri": 4
+      }
+    }
+  ]
+}

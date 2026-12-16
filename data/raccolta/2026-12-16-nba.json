@@ -1,0 +1,904 @@
+{
+  "data": "2026-12-16",
+  "generataAlle": "2026-12-16T02:29:56+01:00",
+  "crediti": {
+    "sportsgameodds": {
+      "oggetti": 13
+    }
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "NBA: 4 partite su 13 non coperte da odss-api, quote da SportsGameOdds",
+    "SportsGameOdds alle 02:29: nessuna quota utilizzabile per Orlando Magic - Cleveland Cavaliers",
+    "SportsGameOdds alle 02:29: nessuna quota utilizzabile per Brooklyn Nets - Dallas Mavericks",
+    "SportsGameOdds alle 02:29: nessuna quota utilizzabile per Toronto Raptors - San Antonio Spurs",
+    "SportsGameOdds alle 02:29: nessuna quota utilizzabile per Oklahoma City Thunder - Sacramento Kings"
+  ],
+  "partite": [
+    {
+      "idPartita": "nba-2026-12-16-boston-celtics-washington-wizards",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Boston Celtics - Washington Wizards",
+      "casa": "Boston Celtics",
+      "trasferta": "Washington Wizards",
+      "inizio": "2026-12-17T01:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 118.6,
+        "trasferta": 100.1
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Boston Celtics 119 – Washington Wizards 100 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Boston Celtics",
+          "probModello": 0.9079138720600459,
+          "probPinnacle": 0.8223485202860306,
+          "quota": 1.16,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Boston Celtics vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.15
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Washington Wizards",
+          "probModello": 0.09208612793995402,
+          "probPinnacle": 0.17765147971396955,
+          "quota": 5.37,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Washington Wizards vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              5.2
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -11.5",
+          "selezione": "casa",
+          "probModello": 0.6887884841019325,
+          "probPinnacle": 0.5016745800396666,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Boston Celtics vincono con almeno 12 punti di scarto, supplementari compresi. Gioca solo su Boston Celtics -11.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap -11.5",
+          "selezione": "trasferta",
+          "probModello": 0.3112115158980675,
+          "probPinnacle": 0.49832541996033336,
+          "quota": 1.92,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Washington Wizards perdono con meno di 12 punti di scarto o vincono, supplementari compresi. Gioca solo su Washington Wizards +11.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 216.5",
+          "selezione": "Over 216.5",
+          "probModello": 0.54887938439546,
+          "probPinnacle": 0.5003127050524935,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 216.5: Over vince se le due squadre segnano almeno 217 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (216.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 216.5",
+          "selezione": "Under 216.5",
+          "probModello": 0.45112061560454003,
+          "probPinnacle": 0.4996872949475065,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 216.5: Under vince se le due squadre segnano al massimo 216 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (216.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-detroit-pistons-phoenix-suns",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Detroit Pistons - Phoenix Suns",
+      "casa": "Detroit Pistons",
+      "trasferta": "Phoenix Suns",
+      "inizio": "2026-12-17T01:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 113.5,
+        "trasferta": 107
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Detroit Pistons 114 – Phoenix Suns 107 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Detroit Pistons",
+          "probModello": 0.6798334092931522,
+          "probPinnacle": 0.6308549133916279,
+          "quota": 1.52,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Detroit Pistons vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.5
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Phoenix Suns",
+          "probModello": 0.3201665907068479,
+          "probPinnacle": 0.3691450866083723,
+          "quota": 2.6,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Phoenix Suns vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              2.6
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -4.5",
+          "selezione": "casa",
+          "probModello": 0.5552668323093933,
+          "probPinnacle": 0.5104575342091232,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Detroit Pistons vincono con almeno 5 punti di scarto, supplementari compresi. Gioca solo su Detroit Pistons -4.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap -4.5",
+          "selezione": "trasferta",
+          "probModello": 0.44473316769060667,
+          "probPinnacle": 0.4895424657908767,
+          "quota": 1.95,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Phoenix Suns perdono con meno di 5 punti di scarto o vincono, supplementari compresi. Gioca solo su Phoenix Suns +4.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 216.5",
+          "selezione": "Over 216.5",
+          "probModello": 0.5869308732415297,
+          "probPinnacle": 0.49563354492746664,
+          "quota": 1.93,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 216.5: Over vince se le due squadre segnano almeno 217 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (216.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 216.5",
+          "selezione": "Under 216.5",
+          "probModello": 0.4130691267584703,
+          "probPinnacle": 0.5043664550725334,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 216.5: Under vince se le due squadre segnano al massimo 216 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (216.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-charlotte-hornets-la-clippers",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Charlotte Hornets - LA Clippers",
+      "casa": "Charlotte Hornets",
+      "trasferta": "LA Clippers",
+      "inizio": "2026-12-17T01:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 106.3,
+        "trasferta": 107.2
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Charlotte Hornets 106 – LA Clippers 107 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Charlotte Hornets",
+          "probModello": 0.47572808611863104,
+          "probPinnacle": 0.5698144501530732,
+          "quota": 1.68,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Charlotte Hornets vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.67
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "LA Clippers",
+          "probModello": 0.524271913881369,
+          "probPinnacle": 0.4301855498469268,
+          "quota": 2.22,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se LA Clippers vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              2.2
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -2.5",
+          "selezione": "casa",
+          "probModello": 0.4072214498410309,
+          "probPinnacle": 0.510151708785093,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Charlotte Hornets vincono con almeno 3 punti di scarto, supplementari compresi. Gioca solo su Charlotte Hornets -2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap -2.5",
+          "selezione": "trasferta",
+          "probModello": 0.5927785501589691,
+          "probPinnacle": 0.48984829121490714,
+          "quota": 1.95,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i LA Clippers perdono con meno di 3 punti di scarto o vincono, supplementari compresi. Gioca solo su LA Clippers +2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 212.5",
+          "selezione": "Over 212.5",
+          "probModello": 0.5219105708495491,
+          "probPinnacle": 0.508497627617801,
+          "quota": 1.88,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 212.5: Over vince se le due squadre segnano almeno 213 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (212.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 212.5",
+          "selezione": "Under 212.5",
+          "probModello": 0.47808942915045094,
+          "probPinnacle": 0.491502372382199,
+          "quota": 1.94,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 212.5: Under vince se le due squadre segnano al massimo 212 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (212.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-indiana-pacers-golden-state-warriors",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Indiana Pacers - Golden State Warriors",
+      "casa": "Indiana Pacers",
+      "trasferta": "Golden State Warriors",
+      "inizio": "2026-12-17T01:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 115.4,
+        "trasferta": 114.6
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Indiana Pacers 115 – Golden State Warriors 115 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Indiana Pacers",
+          "probModello": 0.5212482522674203,
+          "probPinnacle": 0.5127289190770801,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Indiana Pacers vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.8
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Golden State Warriors",
+          "probModello": 0.4787517477325796,
+          "probPinnacle": 0.4872710809229199,
+          "quota": 1.95,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Golden State Warriors vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              2
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -1.5",
+          "selezione": "casa",
+          "probModello": 0.47868055053340175,
+          "probPinnacle": 0.49110220331588145,
+          "quota": 1.95,
+          "fonteQuota": "mediana di 5 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Indiana Pacers vincono con almeno 2 punti di scarto, supplementari compresi. Gioca solo su Indiana Pacers -1.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap -1.5",
+          "selezione": "trasferta",
+          "probModello": 0.5213194494665983,
+          "probPinnacle": 0.5088977966841186,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 5 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Golden State Warriors perdono con meno di 2 punti di scarto o vincono, supplementari compresi. Gioca solo su Golden State Warriors +1.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 233.5",
+          "selezione": "Over 233.5",
+          "probModello": 0.42463919197076416,
+          "probPinnacle": 0.4986979166666667,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 233.5: Over vince se le due squadre segnano almeno 234 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (233.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 233.5",
+          "selezione": "Under 233.5",
+          "probModello": 0.5753608080292358,
+          "probPinnacle": 0.5013020833333334,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 233.5: Under vince se le due squadre segnano al massimo 233 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (233.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-new-orleans-pelicans-new-york-knicks",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "New Orleans Pelicans - New York Knicks",
+      "casa": "New Orleans Pelicans",
+      "trasferta": "New York Knicks",
+      "inizio": "2026-12-17T02:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 109.7,
+        "trasferta": 114.1
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: New Orleans Pelicans 110 – New York Knicks 114 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "New Orleans Pelicans",
+          "probModello": 0.3748175414274698,
+          "probPinnacle": 0.31732542026455496,
+          "quota": 3,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se New Orleans Pelicans vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              3.1
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "New York Knicks",
+          "probModello": 0.6251824585725302,
+          "probPinnacle": 0.682674579735445,
+          "quota": 1.41,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se New York Knicks vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.36
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +6.5",
+          "selezione": "casa",
+          "probModello": 0.5579415693069437,
+          "probPinnacle": 0.49345400971639025,
+          "quota": 1.94,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i New Orleans Pelicans perdono con meno di 7 punti di scarto o vincono, supplementari compresi. Gioca solo su New Orleans Pelicans +6.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap +6.5",
+          "selezione": "trasferta",
+          "probModello": 0.4420584306930563,
+          "probPinnacle": 0.5065459902836098,
+          "quota": 1.88,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i New York Knicks vincono con almeno 7 punti di scarto, supplementari compresi. Gioca solo su New York Knicks -6.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 220.5",
+          "selezione": "Over 220.5",
+          "probModello": 0.569622176889582,
+          "probPinnacle": 0.5057509816753927,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 5 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 220.5: Over vince se le due squadre segnano almeno 221 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 220.5",
+          "selezione": "Under 220.5",
+          "probModello": 0.43037782311041795,
+          "probPinnacle": 0.4942490183246074,
+          "quota": 1.94,
+          "fonteQuota": "mediana di 5 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 220.5: Under vince se le due squadre segnano al massimo 220 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-chicago-bulls-utah-jazz",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Chicago Bulls - Utah Jazz",
+      "casa": "Chicago Bulls",
+      "trasferta": "Utah Jazz",
+      "inizio": "2026-12-17T02:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 117.8,
+        "trasferta": 118.1
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Chicago Bulls 118 – Utah Jazz 118 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Chicago Bulls",
+          "probModello": 0.49155713100733484,
+          "probPinnacle": 0.5301647306538042,
+          "quota": 1.8,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Chicago Bulls vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.8
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Utah Jazz",
+          "probModello": 0.5084428689926652,
+          "probPinnacle": 0.46983526934619574,
+          "quota": 2.04,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Utah Jazz vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-memphis-grizzlies-miami-heat",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Memphis Grizzlies - Miami Heat",
+      "casa": "Memphis Grizzlies",
+      "trasferta": "Miami Heat",
+      "inizio": "2026-12-17T02:00:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 120.2,
+        "trasferta": 114.6
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Memphis Grizzlies 120 – Miami Heat 115 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Memphis Grizzlies",
+          "probModello": 0.6566271587765834,
+          "probPinnacle": 0.4508865256271488,
+          "quota": 2.11,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Memphis Grizzlies vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              2.15
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Miami Heat",
+          "probModello": 0.3433728412234167,
+          "probPinnacle": 0.5491134743728512,
+          "quota": 1.74,
+          "fonteQuota": "mediana di 8 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Miami Heat vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.7
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +2.5",
+          "selezione": "casa",
+          "probModello": 0.7149788233354717,
+          "probPinnacle": 0.5058798265706806,
+          "quota": 1.88,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Memphis Grizzlies perdono con meno di 3 punti di scarto o vincono, supplementari compresi. Gioca solo su Memphis Grizzlies +2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap +2.5",
+          "selezione": "trasferta",
+          "probModello": 0.28502117666452836,
+          "probPinnacle": 0.4941201734293194,
+          "quota": 1.94,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Miami Heat vincono con almeno 3 punti di scarto, supplementari compresi. Gioca solo su Miami Heat -2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 230.5",
+          "selezione": "Over 230.5",
+          "probModello": 0.590928761795139,
+          "probPinnacle": 0.5,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 5 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 230.5: Over vince se le due squadre segnano almeno 231 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (230.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 230.5",
+          "selezione": "Under 230.5",
+          "probModello": 0.409071238204861,
+          "probPinnacle": 0.5,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 5 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 230.5: Under vince se le due squadre segnano al massimo 230 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (230.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-houston-rockets-milwaukee-bucks",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Houston Rockets - Milwaukee Bucks",
+      "casa": "Houston Rockets",
+      "trasferta": "Milwaukee Bucks",
+      "inizio": "2026-12-17T02:30:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 127.7,
+        "trasferta": 109.7
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Houston Rockets 128 – Milwaukee Bucks 110 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Houston Rockets",
+          "probModello": 0.90236296606193,
+          "probPinnacle": 0.87072851291353,
+          "quota": 1.1,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Houston Rockets vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.08
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Milwaukee Bucks",
+          "probModello": 0.09763703393807006,
+          "probPinnacle": 0.12927148708646993,
+          "quota": 7.5,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Milwaukee Bucks vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              7.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "nba-2026-12-16-minnesota-timberwolves-los-angeles-lakers",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Minnesota Timberwolves - Los Angeles Lakers",
+      "casa": "Minnesota Timberwolves",
+      "trasferta": "Los Angeles Lakers",
+      "inizio": "2026-12-17T03:30:00+01:00",
+      "modello": "nba",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 115.8,
+        "trasferta": 111.1
+      },
+      "pesoModello": 0.5,
+      "backToBack": {
+        "casa": false,
+        "trasferta": false
+      },
+      "ragionamentoBase": [
+        "Punti attesi: Minnesota Timberwolves 116 – Los Angeles Lakers 111 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Minnesota Timberwolves",
+          "probModello": 0.6346513712780478,
+          "probPinnacle": 0.5494364114246387,
+          "quota": 1.73,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Minnesota Timberwolves vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              1.7
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Los Angeles Lakers",
+          "probModello": 0.36534862872195206,
+          "probPinnacle": 0.4505635885753612,
+          "quota": 2.14,
+          "fonteQuota": "mediana di 7 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Los Angeles Lakers vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "williamhill",
+              2.15
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap -2.5",
+          "selezione": "casa",
+          "probModello": 0.5633438656239746,
+          "probPinnacle": 0.4978162267306574,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Minnesota Timberwolves vincono con almeno 3 punti di scarto, supplementari compresi. Gioca solo su Minnesota Timberwolves -2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Handicap -2.5",
+          "selezione": "trasferta",
+          "probModello": 0.4366561343760253,
+          "probPinnacle": 0.5021837732693427,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 6 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Los Angeles Lakers perdono con meno di 3 punti di scarto o vincono, supplementari compresi. Gioca solo su Los Angeles Lakers +2.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 224.5",
+          "selezione": "Over 224.5",
+          "probModello": 0.5513310799578285,
+          "probPinnacle": 0.49673797447643975,
+          "quota": 1.92,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 224.5: Over vince se le due squadre segnano almeno 225 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (224.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        },
+        {
+          "mercato": "Totale punti 224.5",
+          "selezione": "Under 224.5",
+          "probModello": 0.4486689200421715,
+          "probPinnacle": 0.5032620255235603,
+          "quota": 1.89,
+          "fonteQuota": "mediana di 4 bookmaker (SportsGameOdds)",
+          "oraQuota": "2026-12-16T02:29:56+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 224.5: Under vince se le due squadre segnano al massimo 224 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (224.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+        }
+      ]
+    }
+  ]
+}
