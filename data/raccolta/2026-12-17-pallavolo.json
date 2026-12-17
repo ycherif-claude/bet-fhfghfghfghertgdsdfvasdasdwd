@@ -1,0 +1,413 @@
+{
+  "data": "2026-12-17",
+  "generataAlle": "2026-12-17T12:59:27+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 2,
+      "rimaste": 227
+    }
+  },
+  "competizioniNonCoperte": [
+    "Champions League femminile: senza storico gratuito della stagione in corso"
+  ],
+  "erroriGiro": [
+    "Quote PlusLiga: nessuna partita su odss-api, quote da OddsPapi"
+  ],
+  "partite": [
+    {
+      "idPartita": "pallavolo-2026-12-17-azs-olsztyn-chks-chelm",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "AZS Olsztyn - Chks Chelm",
+      "casa": "AZS Olsztyn",
+      "trasferta": "Chks Chelm",
+      "inizio": "2026-12-17T20:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "AZS Olsztyn": 1382,
+        "Chks Chelm": 1321
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: AZS Olsztyn 1382 – Chks Chelm 1321, vantaggio campo compreso: vittoria della casa 67% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "AZS Olsztyn",
+          "probModello": null,
+          "probModelloStudio": 0.6680244917785991,
+          "probPinnacle": 0.7541302235179786,
+          "quota": 1.2,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,23 su 171 bookmaker",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "quotaBet365": 1.2,
+          "oraQuotaBet365": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se AZS Olsztyn vince la partita.",
+          "bookmaker": [
+            [
+              "888sport",
+              1.25
+            ],
+            [
+              "admiralbet",
+              1.25
+            ],
+            [
+              "bwin",
+              1.24
+            ],
+            [
+              "leovegas",
+              1.24
+            ],
+            [
+              "winamax",
+              1.24
+            ],
+            [
+              "betflag",
+              1.23
+            ],
+            [
+              "eurobet",
+              1.23
+            ],
+            [
+              "goldbet",
+              1.23
+            ],
+            [
+              "lottomatica",
+              1.23
+            ],
+            [
+              "netbet",
+              1.23
+            ],
+            [
+              "planetwin365",
+              1.23
+            ],
+            [
+              "stake",
+              1.23
+            ],
+            [
+              "winbet",
+              1.23
+            ],
+            [
+              "betsson",
+              1.22
+            ],
+            [
+              "pokerstars",
+              1.22
+            ],
+            [
+              "sisal",
+              1.22
+            ],
+            [
+              "snai",
+              1.22
+            ],
+            [
+              "quigioco",
+              1.21
+            ],
+            [
+              "bet365",
+              1.2
+            ],
+            [
+              "marathonbet",
+              1.197
+            ],
+            [
+              "starcasino",
+              1.182
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Chks Chelm",
+          "probModello": null,
+          "probModelloStudio": 0.3319755082214009,
+          "probPinnacle": 0.24586977648202138,
+          "quota": 3.75,
+          "fonteQuota": "mediana di 171 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "quotaBet365": 4.33,
+          "oraQuotaBet365": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Chks Chelm vince la partita.",
+          "bookmaker": [
+            [
+              "bet365",
+              4.33
+            ],
+            [
+              "starcasino",
+              4.2
+            ],
+            [
+              "marathonbet",
+              4.05
+            ],
+            [
+              "admiralbet",
+              3.85
+            ],
+            [
+              "bwin",
+              3.8
+            ],
+            [
+              "888sport",
+              3.75
+            ],
+            [
+              "pokerstars",
+              3.75
+            ],
+            [
+              "sisal",
+              3.75
+            ],
+            [
+              "snai",
+              3.75
+            ],
+            [
+              "winamax",
+              3.75
+            ],
+            [
+              "winbet",
+              3.75
+            ],
+            [
+              "betflag",
+              3.71
+            ],
+            [
+              "goldbet",
+              3.71
+            ],
+            [
+              "lottomatica",
+              3.71
+            ],
+            [
+              "planetwin365",
+              3.71
+            ],
+            [
+              "netbet",
+              3.7
+            ],
+            [
+              "stake",
+              3.7
+            ],
+            [
+              "eurobet",
+              3.65
+            ],
+            [
+              "quigioco",
+              3.65
+            ],
+            [
+              "betsson",
+              3.6
+            ],
+            [
+              "leovegas",
+              3.55
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.46081454654592846,
+          "probPinnacle": 0.6056733963710709,
+          "quota": 1.54,
+          "fonteQuota": "mediana di 76 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: AZS Olsztyn -1,5 vince se AZS Olsztyn vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.55
+            ],
+            [
+              "marathonbet",
+              1.49
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.5391854534540715,
+          "probPinnacle": 0.3943266036289292,
+          "quota": 2.3,
+          "fonteQuota": "mediana di 76 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Chks Chelm +1,5 vince se Chks Chelm vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              2.4
+            ],
+            [
+              "leovegas",
+              2.28
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.8110414070086104,
+          "probPinnacle": 0.8617212937040566,
+          "quota": 1.05,
+          "fonteQuota": "mediana di 16 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: AZS Olsztyn +1,5 vince se AZS Olsztyn vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.075
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.18895859299138962,
+          "probPinnacle": 0.1382787062959433,
+          "quota": 7.05,
+          "fonteQuota": "mediana di 16 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: Chks Chelm -1,5 vince se Chks Chelm vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              6.35
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Over 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.7248036221584595,
+          "probPinnacle": 0.5973223480947477,
+          "quota": 1.53,
+          "fonteQuota": "mediana di 78 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Over 3.5 vince se si gioca il quarto set (la partita finisce 3-1, 1-3, 3-2 o 2-3).",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.58
+            ],
+            [
+              "888sport",
+              1.444
+            ],
+            [
+              "bwin",
+              1.44
+            ],
+            [
+              "stake",
+              1.44
+            ],
+            [
+              "winbet",
+              1.44
+            ],
+            [
+              "winamax",
+              1.43
+            ],
+            [
+              "betsson",
+              1.42
+            ],
+            [
+              "netbet",
+              1.42
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Under 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.2751963778415405,
+          "probPinnacle": 0.40267765190525234,
+          "quota": 2.36,
+          "fonteQuota": "mediana di 78 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-17T12:59:27+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Under 3.5 vince se la partita finisce 3-0 o 0-3.",
+          "bookmaker": [
+            [
+              "888sport",
+              2.625
+            ],
+            [
+              "bwin",
+              2.6
+            ],
+            [
+              "stake",
+              2.6
+            ],
+            [
+              "winbet",
+              2.6
+            ],
+            [
+              "betsson",
+              2.55
+            ],
+            [
+              "netbet",
+              2.52
+            ],
+            [
+              "winamax",
+              2.5
+            ],
+            [
+              "marathonbet",
+              2.2
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
