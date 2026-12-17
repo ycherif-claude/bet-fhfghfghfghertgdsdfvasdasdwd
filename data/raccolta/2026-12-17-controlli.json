@@ -70,6 +70,41 @@
       "esito": "non-eseguito",
       "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "alle": "2026-12-17T21:44:51+01:00"
+    },
+    "M-nba-2026-12-17-philadelphia-76ers-dallas-mavericks-vincente-dallas-mavericks+calcio-2026-12-17-fc-lugano-sint-truidense-under-over-3-5-under-3-5#0": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 3,40",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 3,40"
+      ],
+      "alle": "2026-12-18T00:54:43+01:00"
+    },
+    "nba-2026-12-17-philadelphia-76ers-dallas-mavericks-vincente-dallas-mavericks": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 3,40 ≥ minima 2,59",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 3,40 ≥ minima 2,59"
+      ],
+      "alle": "2026-12-18T00:54:43+01:00"
+    },
+    "nba-2026-12-17-indiana-pacers-portland-trail-blazers-vincente-indiana-pacers": {
+      "esito": "annullata",
+      "motivo": "regola automatica (troppo tardi per Claude): quota 2,01 sotto la minima 2,13",
+      "problemi": [
+        {
+          "tipo": "quota",
+          "testo": "quota 2,01 sotto la minima 2,13"
+        }
+      ],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino"
+      ],
+      "alle": "2026-12-18T00:54:43+01:00",
+      "regola": true
     }
   },
   "claude": {
