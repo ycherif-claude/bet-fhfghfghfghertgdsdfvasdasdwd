@@ -65,6 +65,92 @@
       "esito": "non-eseguito",
       "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "alle": "2026-12-18T21:13:43+01:00"
+    },
+    "M-nba-2026-12-18-milwaukee-bucks-phoenix-suns-totale-punti-227-5-over-227-5+nba-2026-12-18-brooklyn-nets-orlando-magic-totale-punti-214-5-over-214-5#1": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 1,94",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 1,94"
+      ],
+      "alle": "2026-12-19T00:43:59+01:00"
+    },
+    "nba-2026-12-18-brooklyn-nets-orlando-magic-totale-punti-214-5-over-214-5": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 1,94 ≥ minima 1,74",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 1,94 ≥ minima 1,74"
+      ],
+      "alle": "2026-12-19T00:43:59+01:00"
+    },
+    "nba-2026-12-18-detroit-pistons-cleveland-cavaliers-vincente-detroit-pistons": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 1,86 ≥ minima 1,77",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 1,86 ≥ minima 1,77"
+      ],
+      "alle": "2026-12-19T00:43:59+01:00"
+    },
+    "nba-2026-12-18-toronto-raptors-golden-state-warriors-totale-punti-223-5-over-223-5": {
+      "esito": "annullata",
+      "motivo": "regola automatica (troppo tardi per Claude): quota 1,68 sotto la minima 1,89",
+      "problemi": [
+        {
+          "tipo": "quota",
+          "testo": "quota 1,68 sotto la minima 1,89"
+        }
+      ],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino"
+      ],
+      "alle": "2026-12-19T00:43:59+01:00",
+      "regola": true
+    },
+    "nba-2026-12-18-boston-celtics-utah-jazz-totale-punti-223-5-under-223-5": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 2,02 ≥ minima 1,86",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 2,02 ≥ minima 1,86"
+      ],
+      "alle": "2026-12-19T00:43:59+01:00"
+    },
+    "nba-2026-12-18-miami-heat-la-clippers-totale-punti-227-5-over-227-5": {
+      "esito": "annullata",
+      "motivo": "regola automatica (troppo tardi per Claude): quota 1,68 sotto la minima 1,86",
+      "problemi": [
+        {
+          "tipo": "quota",
+          "testo": "quota 1,68 sotto la minima 1,86"
+        }
+      ],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino"
+      ],
+      "alle": "2026-12-19T00:43:59+01:00",
+      "regola": true
+    },
+    "nba-2026-12-18-washington-wizards-new-york-knicks-vincente-washington-wizards": {
+      "esito": "confermata",
+      "motivo": "regola automatica (troppo tardi per Claude): mercato contro: da 31% a 25%, confermata con l'avviso",
+      "problemi": [
+        {
+          "tipo": "mercato",
+          "testo": "mercato contro: da 31% a 25%"
+        }
+      ],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 3,75 ≥ minima 3,32"
+      ],
+      "alle": "2026-12-19T00:43:59+01:00",
+      "regola": true
     }
   },
   "claude": {

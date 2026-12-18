@@ -2212,9 +2212,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,94 ≥ minima 1,74",
+      "oraUltimoControllo": "2026-12-19T00:43:59+01:00",
       "esito": null,
       "prova": true
     },
@@ -2253,9 +2253,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,86 ≥ minima 1,77",
+      "oraUltimoControllo": "2026-12-19T00:43:59+01:00",
       "esito": null,
       "prova": true
     },
@@ -2455,9 +2455,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,68 sotto la minima 1,89",
+      "oraUltimoControllo": "2026-12-19T00:43:59+01:00",
       "esito": null,
       "prova": true
     },
@@ -2618,9 +2618,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 2,02 ≥ minima 1,86",
+      "oraUltimoControllo": "2026-12-19T00:43:59+01:00",
       "esito": null,
       "prova": true
     },
@@ -2699,9 +2699,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,68 sotto la minima 1,86",
+      "oraUltimoControllo": "2026-12-19T00:43:59+01:00",
       "esito": null,
       "prova": true
     },
@@ -3068,9 +3068,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): mercato contro: da 31% a 25%, confermata con l'avviso",
+      "oraUltimoControllo": "2026-12-19T00:43:59+01:00",
       "esito": null,
       "prova": true
     }
@@ -5610,7 +5610,13 @@
               1.29
             ]
           ],
-          "probModelloTarato": 0.6425
+          "probModelloTarato": 0.6425,
+          "chiusura": {
+            "quota": 1.27,
+            "prob": 0.7461240310077518,
+            "alle": "2026-12-19T00:43:59+01:00",
+            "minutiPrima": 16
+          }
         },
         {
           "sport": "nba",
@@ -8298,7 +8304,13 @@
               1.29
             ]
           ],
-          "probModelloTarato": 0.6425
+          "probModelloTarato": 0.6425,
+          "chiusura": {
+            "quota": 1.27,
+            "prob": 0.7461240310077518,
+            "alle": "2026-12-19T00:43:59+01:00",
+            "minutiPrima": 16
+          }
         },
         {
           "sport": "nba",
@@ -10943,7 +10955,13 @@
               1.29
             ]
           ],
-          "probModelloTarato": 0.6425
+          "probModelloTarato": 0.6425,
+          "chiusura": {
+            "quota": 1.27,
+            "prob": 0.7461240310077518,
+            "alle": "2026-12-19T00:43:59+01:00",
+            "minutiPrima": 16
+          }
         },
         {
           "sport": "nba",
@@ -13092,7 +13110,13 @@
               1.29
             ]
           ],
-          "probModelloTarato": 0.6425
+          "probModelloTarato": 0.6425,
+          "chiusura": {
+            "quota": 1.27,
+            "prob": 0.7461240310077518,
+            "alle": "2026-12-19T00:43:59+01:00",
+            "minutiPrima": 16
+          }
         },
         {
           "sport": "calcio",
@@ -19019,7 +19043,13 @@
                 1.29
               ]
             ],
-            "probModelloTarato": 0.6425
+            "probModelloTarato": 0.6425,
+            "chiusura": {
+              "quota": 1.27,
+              "prob": 0.7461240310077518,
+              "alle": "2026-12-19T00:43:59+01:00",
+              "minutiPrima": 16
+            }
           },
           {
             "sport": "basket",
@@ -21766,7 +21796,13 @@
                 1.29
               ]
             ],
-            "probModelloTarato": 0.6425
+            "probModelloTarato": 0.6425,
+            "chiusura": {
+              "quota": 1.27,
+              "prob": 0.7461240310077518,
+              "alle": "2026-12-19T00:43:59+01:00",
+              "minutiPrima": 16
+            }
           }
         ],
         "quota": 1.92,
@@ -23533,7 +23569,13 @@
                 1.29
               ]
             ],
-            "probModelloTarato": 0.6425
+            "probModelloTarato": 0.6425,
+            "chiusura": {
+              "quota": 1.27,
+              "prob": 0.7461240310077518,
+              "alle": "2026-12-19T00:43:59+01:00",
+              "minutiPrima": 16
+            }
           },
           {
             "sport": "calcio",
@@ -29266,7 +29308,13 @@
                 1.29
               ]
             ],
-            "probModelloTarato": 0.6425
+            "probModelloTarato": 0.6425,
+            "chiusura": {
+              "quota": 1.27,
+              "prob": 0.7461240310077518,
+              "alle": "2026-12-19T00:43:59+01:00",
+              "minutiPrima": 16
+            }
           },
           {
             "sport": "basket",
@@ -32013,7 +32061,13 @@
                 1.29
               ]
             ],
-            "probModelloTarato": 0.6425
+            "probModelloTarato": 0.6425,
+            "chiusura": {
+              "quota": 1.27,
+              "prob": 0.7461240310077518,
+              "alle": "2026-12-19T00:43:59+01:00",
+              "minutiPrima": 16
+            }
           }
         ],
         "quota": 1.92,
