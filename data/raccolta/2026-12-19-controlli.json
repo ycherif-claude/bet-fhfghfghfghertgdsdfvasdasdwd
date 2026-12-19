@@ -88,7 +88,7 @@
     },
     "calcio-2026-12-19-charleroi-genk-under-over-2-5-under-2-5": {
       "esito": "revisione",
-      "motivo": "in revisione: quota 2,12 sotto la minima 2,27",
+      "motivo": "in revisione: quota 2,12 sotto la minima 2,27 (controllo non eseguito prima dell'inizio)",
       "problemi": [
         {
           "tipo": "quota",
@@ -96,11 +96,13 @@
         }
       ],
       "dettagli": [],
-      "alle": "2026-12-19T19:46:20+01:00"
+      "alle": "2026-12-19T22:43:44+01:00",
+      "regola": true,
+      "tardi": true
     },
     "calcio-2026-12-19-lommel-sk-raal-la-louviere-1x2-1": {
       "esito": "revisione",
-      "motivo": "in revisione: quota 2,50 sotto la minima 2,66",
+      "motivo": "in revisione: quota 2,50 sotto la minima 2,66 (controllo non eseguito prima dell'inizio)",
       "problemi": [
         {
           "tipo": "quota",
@@ -108,7 +110,9 @@
         }
       ],
       "dettagli": [],
-      "alle": "2026-12-19T19:46:20+01:00"
+      "alle": "2026-12-19T22:43:44+01:00",
+      "regola": true,
+      "tardi": true
     },
     "pallavolo-2026-12-19-gks-katowice-zaksa-kedzierzyn-kozle-vincente-zaksa-kedzierzyn-kozle": {
       "esito": "annullata",
@@ -122,6 +126,16 @@
       "dettagli": [],
       "alle": "2026-12-19T19:46:20+01:00",
       "regola": true
+    },
+    "calcio-2026-12-19-arouca-casa-pia-1x2-1": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-19T22:43:44+01:00"
+    },
+    "calcio-2026-12-19-tamworth-hartlepool-united-1x2-1": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-19T22:43:44+01:00"
     }
   },
   "claude": {
