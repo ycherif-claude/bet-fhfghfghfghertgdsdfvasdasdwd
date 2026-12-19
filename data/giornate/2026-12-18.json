@@ -1933,9 +1933,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,94",
+      "oraUltimoControllo": "2026-12-19T03:42:32+01:00",
       "esito": null,
       "gambe": [
         {
@@ -2131,7 +2131,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2295,7 +2295,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2824,7 +2824,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2865,7 +2865,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2906,7 +2906,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -15821,7 +15821,15 @@
                 "leovegas",
                 1.23
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.35,
+              "prob": 0.6909575649855587,
+              "alle": "2026-12-19T03:42:32+01:00",
+              "minutiPrima": 77
+            }
           }
         ],
         "quota": 1.33,
@@ -16019,7 +16027,15 @@
                 "leovegas",
                 1.16
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.23,
+              "prob": 0.7411106671993608,
+              "alle": "2026-12-19T03:42:32+01:00",
+              "minutiPrima": 137
+            }
           }
         ],
         "quota": 1.26,
