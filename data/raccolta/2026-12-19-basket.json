@@ -1,0 +1,999 @@
+{
+  "data": "2026-12-19",
+  "generataAlle": "2026-12-19T12:05:15+01:00",
+  "crediti": {
+    "usati": 0,
+    "rimasti": 395
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [],
+  "partite": [
+    {
+      "idOdss": [
+        "97f5709cba346f75",
+        "a01b7cdd6ef2edfe",
+        "d71742a6932109e7"
+      ],
+      "idPartita": "basket-2026-12-19-illawarra-hawks-melbourne-united",
+      "sport": "basket",
+      "competizione": "NBL (Australia)",
+      "partita": "Illawarra Hawks - Melbourne United",
+      "casa": "Illawarra Hawks",
+      "trasferta": "Melbourne United",
+      "inizio": "2026-12-20T05:00:00+01:00",
+      "modello": "basket",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 96.3,
+        "trasferta": 106.3
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Punti attesi: Illawarra Hawks 96 – Melbourne United 106 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Illawarra Hawks",
+          "probModello": 0.22377321311906412,
+          "probPinnacle": 0.3710548009178311,
+          "quota": 2.5,
+          "fonteQuota": "mediana di 146 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Illawarra Hawks vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "leovegas",
+              2.63
+            ],
+            [
+              "888sport",
+              2.55
+            ],
+            [
+              "888sport_it",
+              2.55
+            ],
+            [
+              "winamax",
+              2.55
+            ],
+            [
+              "admiralbet",
+              2.5
+            ],
+            [
+              "starvegas",
+              2.5
+            ],
+            [
+              "betwin360",
+              2.48
+            ],
+            [
+              "casinosanremo",
+              2.48
+            ],
+            [
+              "daznbet",
+              2.48
+            ],
+            [
+              "eplay24",
+              2.48
+            ],
+            [
+              "gioca7",
+              2.48
+            ],
+            [
+              "netbet",
+              2.48
+            ],
+            [
+              "sportium",
+              2.48
+            ],
+            [
+              "staryes",
+              2.48
+            ],
+            [
+              "vincitu",
+              2.48
+            ],
+            [
+              "stanleybet",
+              2.44
+            ],
+            [
+              "zonagioco",
+              2.4
+            ],
+            [
+              "eurobet",
+              2.35
+            ],
+            [
+              "bwin",
+              2.3
+            ],
+            [
+              "giocodigitale",
+              2.3
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Melbourne United",
+          "probModello": 0.7762267868809358,
+          "probPinnacle": 0.6289451990821704,
+          "quota": 1.5,
+          "fonteQuota": "mediana di 146 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Melbourne United vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "bwin",
+              1.5
+            ],
+            [
+              "giocodigitale",
+              1.5
+            ],
+            [
+              "eurobet",
+              1.48
+            ],
+            [
+              "leovegas",
+              1.48
+            ],
+            [
+              "winamax",
+              1.48
+            ],
+            [
+              "zonagioco",
+              1.48
+            ],
+            [
+              "betwin360",
+              1.46
+            ],
+            [
+              "casinosanremo",
+              1.46
+            ],
+            [
+              "daznbet",
+              1.46
+            ],
+            [
+              "eplay24",
+              1.46
+            ],
+            [
+              "gioca7",
+              1.46
+            ],
+            [
+              "netbet",
+              1.46
+            ],
+            [
+              "sportium",
+              1.46
+            ],
+            [
+              "staryes",
+              1.46
+            ],
+            [
+              "vincitu",
+              1.46
+            ],
+            [
+              "888sport",
+              1.45
+            ],
+            [
+              "888sport_it",
+              1.45
+            ],
+            [
+              "admiralbet",
+              1.45
+            ],
+            [
+              "stanleybet",
+              1.45
+            ],
+            [
+              "starvegas",
+              1.45
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +4.5",
+          "selezione": "casa",
+          "probModello": 0.3422445513586121,
+          "probPinnacle": 0.4973629845474189,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 133 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Illawarra Hawks perdono con meno di 5 punti di scarto o vincono, supplementari compresi. Gioca solo su Illawarra Hawks +4.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.92
+            ],
+            [
+              "888sport",
+              1.89
+            ],
+            [
+              "888sport_it",
+              1.89
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.82
+            ],
+            [
+              "gioca7",
+              1.82
+            ],
+            [
+              "netbet",
+              1.82
+            ],
+            [
+              "stanleybet",
+              1.82
+            ],
+            [
+              "staryes",
+              1.82
+            ],
+            [
+              "daznbet",
+              1.8
+            ],
+            [
+              "vincitu",
+              1.71
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +4.5",
+          "selezione": "trasferta",
+          "probModello": 0.6577554486413879,
+          "probPinnacle": 0.5026370154525811,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 133 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Melbourne United vincono con almeno 5 punti di scarto, supplementari compresi. Gioca solo su Melbourne United -4.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.86
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "888sport",
+              1.83
+            ],
+            [
+              "888sport_it",
+              1.83
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.82
+            ],
+            [
+              "gioca7",
+              1.82
+            ],
+            [
+              "netbet",
+              1.82
+            ],
+            [
+              "stanleybet",
+              1.82
+            ],
+            [
+              "staryes",
+              1.82
+            ],
+            [
+              "daznbet",
+              1.8
+            ],
+            [
+              "vincitu",
+              1.71
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 198.5",
+          "selezione": "Over 198.5",
+          "probModello": 0.5911023775528012,
+          "probPinnacle": 0.5020313602583885,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 135 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 198.5: Over vince se le due squadre segnano almeno 199 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (198.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.88
+            ],
+            [
+              "888sport",
+              1.84
+            ],
+            [
+              "888sport_it",
+              1.84
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "daznbet",
+              1.82
+            ],
+            [
+              "admiralbet",
+              1.8
+            ],
+            [
+              "casinosanremo",
+              1.8
+            ],
+            [
+              "eurobet",
+              1.8
+            ],
+            [
+              "gioca7",
+              1.8
+            ],
+            [
+              "netbet",
+              1.8
+            ],
+            [
+              "stanleybet",
+              1.8
+            ],
+            [
+              "starvegas",
+              1.8
+            ],
+            [
+              "staryes",
+              1.8
+            ],
+            [
+              "vincitu",
+              1.77
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 198.5",
+          "selezione": "Under 198.5",
+          "probModello": 0.40889762244719885,
+          "probPinnacle": 0.4979686397416116,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 135 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 198.5: Under vince se le due squadre segnano al massimo 198 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (198.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.92
+            ],
+            [
+              "888sport",
+              1.88
+            ],
+            [
+              "888sport_it",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.85
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.83
+            ],
+            [
+              "eurobet",
+              1.83
+            ],
+            [
+              "gioca7",
+              1.83
+            ],
+            [
+              "netbet",
+              1.83
+            ],
+            [
+              "stanleybet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "staryes",
+              1.83
+            ],
+            [
+              "vincitu",
+              1.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "5ebadb2adffa8b04",
+        "f30bec15ca9adac4"
+      ],
+      "idPartita": "basket-2026-12-19-cairns-taipans-perth-wildcats",
+      "sport": "basket",
+      "competizione": "NBL (Australia)",
+      "partita": "Cairns Taipans - Perth Wildcats",
+      "casa": "Cairns Taipans",
+      "trasferta": "Perth Wildcats",
+      "inizio": "2026-12-20T07:00:00+01:00",
+      "modello": "basket",
+      "lambda": null,
+      "puntiAttesi": {
+        "casa": 94.2,
+        "trasferta": 96.7
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Punti attesi: Cairns Taipans 94 – Perth Wildcats 97 (stagione in corso e precedente)"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Cairns Taipans",
+          "probModello": 0.42375964891986306,
+          "probPinnacle": 0.492749421231043,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 145 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Cairns Taipans vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.9
+            ],
+            [
+              "winamax",
+              1.9
+            ],
+            [
+              "zonagioco",
+              1.889
+            ],
+            [
+              "888sport",
+              1.87
+            ],
+            [
+              "888sport_it",
+              1.87
+            ],
+            [
+              "admiralbet",
+              1.85
+            ],
+            [
+              "betwin360",
+              1.85
+            ],
+            [
+              "casinosanremo",
+              1.85
+            ],
+            [
+              "daznbet",
+              1.85
+            ],
+            [
+              "eplay24",
+              1.85
+            ],
+            [
+              "eurobet",
+              1.85
+            ],
+            [
+              "gioca7",
+              1.85
+            ],
+            [
+              "netbet",
+              1.85
+            ],
+            [
+              "sportium",
+              1.85
+            ],
+            [
+              "starvegas",
+              1.85
+            ],
+            [
+              "staryes",
+              1.85
+            ],
+            [
+              "vincitu",
+              1.85
+            ],
+            [
+              "stanleybet",
+              1.84
+            ],
+            [
+              "quigioco",
+              1.83
+            ],
+            [
+              "bwin",
+              1.78
+            ],
+            [
+              "giocodigitale",
+              1.78
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Perth Wildcats",
+          "probModello": 0.5762403510801369,
+          "probPinnacle": 0.5072505787689571,
+          "quota": 1.83,
+          "fonteQuota": "mediana di 145 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Perth Wildcats vince la partita, supplementari compresi. Gioca solo con quota almeno la minima.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.88
+            ],
+            [
+              "winamax",
+              1.86
+            ],
+            [
+              "888sport",
+              1.85
+            ],
+            [
+              "888sport_it",
+              1.85
+            ],
+            [
+              "bwin",
+              1.85
+            ],
+            [
+              "giocodigitale",
+              1.85
+            ],
+            [
+              "admiralbet",
+              1.82
+            ],
+            [
+              "betwin360",
+              1.82
+            ],
+            [
+              "casinosanremo",
+              1.82
+            ],
+            [
+              "daznbet",
+              1.82
+            ],
+            [
+              "eplay24",
+              1.82
+            ],
+            [
+              "gioca7",
+              1.82
+            ],
+            [
+              "netbet",
+              1.82
+            ],
+            [
+              "sportium",
+              1.82
+            ],
+            [
+              "starvegas",
+              1.82
+            ],
+            [
+              "staryes",
+              1.82
+            ],
+            [
+              "vincitu",
+              1.82
+            ],
+            [
+              "quigioco",
+              1.8
+            ],
+            [
+              "stanleybet",
+              1.8
+            ],
+            [
+              "zonagioco",
+              1.786
+            ],
+            [
+              "eurobet",
+              1.78
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +1.5",
+          "selezione": "casa",
+          "probModello": 0.4698124077343311,
+          "probPinnacle": 0.5188574615412735,
+          "quota": 1.79,
+          "fonteQuota": "mediana di 106 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Cairns Taipans perdono con meno di 2 punti di scarto o vincono, supplementari compresi. Gioca solo su Cairns Taipans +1.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "zonagioco",
+              1.8
+            ],
+            [
+              "leovegas",
+              1.78
+            ],
+            [
+              "admiralbet",
+              1.77
+            ],
+            [
+              "starvegas",
+              1.77
+            ],
+            [
+              "888sport",
+              1.75
+            ],
+            [
+              "888sport_it",
+              1.75
+            ],
+            [
+              "casinosanremo",
+              1.75
+            ],
+            [
+              "gioca7",
+              1.75
+            ],
+            [
+              "netbet",
+              1.75
+            ],
+            [
+              "quigioco",
+              1.75
+            ],
+            [
+              "staryes",
+              1.75
+            ],
+            [
+              "daznbet",
+              1.73
+            ],
+            [
+              "vincitu",
+              1.65
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap +1.5",
+          "selezione": "trasferta",
+          "probModello": 0.5301875922656689,
+          "probPinnacle": 0.48114253845872657,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 106 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap: vince se i Perth Wildcats vincono con almeno 2 punti di scarto, supplementari compresi. Gioca solo su Perth Wildcats -1.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              2
+            ],
+            [
+              "888sport",
+              1.98
+            ],
+            [
+              "888sport_it",
+              1.98
+            ],
+            [
+              "admiralbet",
+              1.92
+            ],
+            [
+              "starvegas",
+              1.92
+            ],
+            [
+              "casinosanremo",
+              1.9
+            ],
+            [
+              "gioca7",
+              1.9
+            ],
+            [
+              "netbet",
+              1.9
+            ],
+            [
+              "quigioco",
+              1.9
+            ],
+            [
+              "staryes",
+              1.9
+            ],
+            [
+              "zonagioco",
+              1.9
+            ],
+            [
+              "daznbet",
+              1.88
+            ],
+            [
+              "vincitu",
+              1.78
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 188.5",
+          "selezione": "Over 188.5",
+          "probModello": 0.5542002749928177,
+          "probPinnacle": 0.5018318578037887,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 134 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 188.5: Over vince se le due squadre segnano almeno 189 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (188.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.88
+            ],
+            [
+              "888sport",
+              1.84
+            ],
+            [
+              "888sport_it",
+              1.84
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "daznbet",
+              1.82
+            ],
+            [
+              "casinosanremo",
+              1.81
+            ],
+            [
+              "gioca7",
+              1.81
+            ],
+            [
+              "netbet",
+              1.81
+            ],
+            [
+              "stanleybet",
+              1.81
+            ],
+            [
+              "staryes",
+              1.81
+            ],
+            [
+              "admiralbet",
+              1.8
+            ],
+            [
+              "eurobet",
+              1.8
+            ],
+            [
+              "starvegas",
+              1.8
+            ],
+            [
+              "vincitu",
+              1.77
+            ],
+            [
+              "quigioco",
+              1.73
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale punti 188.5",
+          "selezione": "Under 188.5",
+          "probModello": 0.4457997250071823,
+          "probPinnacle": 0.4981681421962112,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 134 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:15+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Totale punti 188.5: Under vince se le due squadre segnano al massimo 188 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (188.5) e quota almeno la minima: con una linea diversa il calcolo non vale.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.92
+            ],
+            [
+              "888sport",
+              1.88
+            ],
+            [
+              "888sport_it",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.85
+            ],
+            [
+              "zonagioco",
+              1.833
+            ],
+            [
+              "admiralbet",
+              1.83
+            ],
+            [
+              "casinosanremo",
+              1.83
+            ],
+            [
+              "eurobet",
+              1.83
+            ],
+            [
+              "gioca7",
+              1.83
+            ],
+            [
+              "netbet",
+              1.83
+            ],
+            [
+              "stanleybet",
+              1.83
+            ],
+            [
+              "starvegas",
+              1.83
+            ],
+            [
+              "staryes",
+              1.83
+            ],
+            [
+              "vincitu",
+              1.8
+            ],
+            [
+              "quigioco",
+              1.75
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

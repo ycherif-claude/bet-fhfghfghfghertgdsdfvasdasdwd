@@ -1,0 +1,2377 @@
+{
+  "data": "2026-12-19",
+  "generataAlle": "2026-12-19T12:05:24+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 3,
+      "rimaste": 223
+    }
+  },
+  "competizioniNonCoperte": [
+    "Serie A1 femminile: senza storico gratuito della stagione in corso"
+  ],
+  "erroriGiro": [
+    "Squadre Efeler Ligi non riconosciute: Sultanbeyli Bld",
+    "Squadre Bundesliga non riconosciute: VCO Berlin",
+    "Quote pallavolo: 7 partite di odss-api nei campionati ammessi non abbinate (squadre o orario)",
+    "Quote PlusLiga: 2 partite su 3 non trovate su odss-api, quote da OddsPapi"
+  ],
+  "partite": [
+    {
+      "idOdss": [
+        "28e5796a8efd86bf",
+        "812a1b2da42ed3a7"
+      ],
+      "idPartita": "pallavolo-2026-12-19-gaziantep-genclik-spor-onikisubat-bld",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "Gaziantep Genclik Spor - Onikisubat Bld",
+      "casa": "Gaziantep Genclik Spor",
+      "trasferta": "Onikisubat Bld",
+      "inizio": "2026-12-19T14:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Gaziantep Genclik Spor",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.6206916005640971,
+          "quota": 1.48,
+          "fonteQuota": "mediana di 118 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Gaziantep Genclik Spor vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.52
+            ],
+            [
+              "marathonbet",
+              1.52
+            ],
+            [
+              "netwin",
+              1.52
+            ],
+            [
+              "starcasino",
+              1.52
+            ],
+            [
+              "betwin360",
+              1.51
+            ],
+            [
+              "casinosanremo",
+              1.51
+            ],
+            [
+              "eplay24",
+              1.51
+            ],
+            [
+              "gioca7",
+              1.51
+            ],
+            [
+              "netbet",
+              1.51
+            ],
+            [
+              "sportium",
+              1.51
+            ],
+            [
+              "stanleybet",
+              1.51
+            ],
+            [
+              "staryes",
+              1.51
+            ],
+            [
+              "vincitu",
+              1.51
+            ],
+            [
+              "williamhill",
+              1.51
+            ],
+            [
+              "admiralbet",
+              1.5
+            ],
+            [
+              "bgame",
+              1.5
+            ],
+            [
+              "codere",
+              1.5
+            ],
+            [
+              "perlaplay",
+              1.5
+            ],
+            [
+              "sportbet",
+              1.5
+            ],
+            [
+              "starvegas",
+              1.5
+            ],
+            [
+              "sunbet",
+              1.5
+            ],
+            [
+              "totosi",
+              1.5
+            ],
+            [
+              "domusbet",
+              1.49
+            ],
+            [
+              "eurobet",
+              1.48
+            ],
+            [
+              "fastbet",
+              1.48
+            ],
+            [
+              "quigioco",
+              1.48
+            ],
+            [
+              "zonagioco",
+              1.48
+            ],
+            [
+              "betflag",
+              1.46
+            ],
+            [
+              "goldbet",
+              1.46
+            ],
+            [
+              "lottomatica",
+              1.46
+            ],
+            [
+              "planetwin365",
+              1.46
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Onikisubat Bld",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.379308399435903,
+          "quota": 2.45,
+          "fonteQuota": "mediana di 118 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Onikisubat Bld vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              2.46
+            ],
+            [
+              "goldbet",
+              2.46
+            ],
+            [
+              "lottomatica",
+              2.46
+            ],
+            [
+              "planetwin365",
+              2.46
+            ],
+            [
+              "fastbet",
+              2.455
+            ],
+            [
+              "zonagioco",
+              2.455
+            ],
+            [
+              "betsson",
+              2.43
+            ],
+            [
+              "marathonbet",
+              2.43
+            ],
+            [
+              "netwin",
+              2.43
+            ],
+            [
+              "starcasino",
+              2.43
+            ],
+            [
+              "betwin360",
+              2.4
+            ],
+            [
+              "casinosanremo",
+              2.4
+            ],
+            [
+              "eplay24",
+              2.4
+            ],
+            [
+              "gioca7",
+              2.4
+            ],
+            [
+              "netbet",
+              2.4
+            ],
+            [
+              "sportium",
+              2.4
+            ],
+            [
+              "stanleybet",
+              2.4
+            ],
+            [
+              "staryes",
+              2.4
+            ],
+            [
+              "vincitu",
+              2.4
+            ],
+            [
+              "williamhill",
+              2.4
+            ],
+            [
+              "bgame",
+              2.37
+            ],
+            [
+              "codere",
+              2.37
+            ],
+            [
+              "perlaplay",
+              2.37
+            ],
+            [
+              "sportbet",
+              2.37
+            ],
+            [
+              "sunbet",
+              2.37
+            ],
+            [
+              "totosi",
+              2.37
+            ],
+            [
+              "admiralbet",
+              2.35
+            ],
+            [
+              "quigioco",
+              2.35
+            ],
+            [
+              "starvegas",
+              2.35
+            ],
+            [
+              "domusbet",
+              2.34
+            ],
+            [
+              "eurobet",
+              2.31
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "89270498976785eb",
+        "c91111774e4f40c3",
+        "f66ce0f1ee2a2832",
+        "f6ab8bca6a39cf62"
+      ],
+      "idPartita": "pallavolo-2026-12-19-alanya-belediye-halkbank-ankara",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "Alanya Belediye - Halkbank Ankara",
+      "casa": "Alanya Belediye",
+      "trasferta": "Halkbank Ankara",
+      "inizio": "2026-12-19T14:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Alanya Belediye": 1357,
+        "Halkbank Ankara": 1785
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Alanya Belediye 1357 – Halkbank Ankara 1785, vantaggio campo compreso: vittoria della casa 11% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Alanya Belediye",
+          "probModello": null,
+          "probModelloStudio": 0.1073694033550442,
+          "probPinnacle": 0.23220623949187374,
+          "quota": 3.8,
+          "fonteQuota": "mediana di 118 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Alanya Belediye vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              3.9
+            ],
+            [
+              "goldbet",
+              3.9
+            ],
+            [
+              "lottomatica",
+              3.9
+            ],
+            [
+              "planetwin365",
+              3.9
+            ],
+            [
+              "betsson",
+              3.8
+            ],
+            [
+              "fastbet",
+              3.8
+            ],
+            [
+              "marathonbet",
+              3.8
+            ],
+            [
+              "netwin",
+              3.8
+            ],
+            [
+              "starcasino",
+              3.8
+            ],
+            [
+              "zonagioco",
+              3.8
+            ],
+            [
+              "betwin360",
+              3.75
+            ],
+            [
+              "casinosanremo",
+              3.75
+            ],
+            [
+              "eplay24",
+              3.75
+            ],
+            [
+              "gioca7",
+              3.75
+            ],
+            [
+              "netbet",
+              3.75
+            ],
+            [
+              "sportium",
+              3.75
+            ],
+            [
+              "stanleybet",
+              3.75
+            ],
+            [
+              "staryes",
+              3.75
+            ],
+            [
+              "vincitu",
+              3.75
+            ],
+            [
+              "williamhill",
+              3.75
+            ],
+            [
+              "admiralbet",
+              3.65
+            ],
+            [
+              "bgame",
+              3.65
+            ],
+            [
+              "codere",
+              3.65
+            ],
+            [
+              "daznbet",
+              3.65
+            ],
+            [
+              "perlaplay",
+              3.65
+            ],
+            [
+              "sportbet",
+              3.65
+            ],
+            [
+              "starvegas",
+              3.65
+            ],
+            [
+              "sunbet",
+              3.65
+            ],
+            [
+              "totosi",
+              3.65
+            ],
+            [
+              "domusbet",
+              3.55
+            ],
+            [
+              "eurobet",
+              3.5
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Halkbank Ankara",
+          "probModello": null,
+          "probModelloStudio": 0.8926305966449558,
+          "probPinnacle": 0.7677937605081263,
+          "quota": 1.22,
+          "fonteQuota": "mediana di 118 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Halkbank Ankara vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.24
+            ],
+            [
+              "marathonbet",
+              1.24
+            ],
+            [
+              "netwin",
+              1.24
+            ],
+            [
+              "starcasino",
+              1.24
+            ],
+            [
+              "admiralbet",
+              1.23
+            ],
+            [
+              "betwin360",
+              1.23
+            ],
+            [
+              "bgame",
+              1.23
+            ],
+            [
+              "casinosanremo",
+              1.23
+            ],
+            [
+              "codere",
+              1.23
+            ],
+            [
+              "daznbet",
+              1.23
+            ],
+            [
+              "eplay24",
+              1.23
+            ],
+            [
+              "gioca7",
+              1.23
+            ],
+            [
+              "netbet",
+              1.23
+            ],
+            [
+              "perlaplay",
+              1.23
+            ],
+            [
+              "sportbet",
+              1.23
+            ],
+            [
+              "sportium",
+              1.23
+            ],
+            [
+              "stanleybet",
+              1.23
+            ],
+            [
+              "starvegas",
+              1.23
+            ],
+            [
+              "staryes",
+              1.23
+            ],
+            [
+              "sunbet",
+              1.23
+            ],
+            [
+              "totosi",
+              1.23
+            ],
+            [
+              "vincitu",
+              1.23
+            ],
+            [
+              "williamhill",
+              1.23
+            ],
+            [
+              "fastbet",
+              1.222
+            ],
+            [
+              "zonagioco",
+              1.222
+            ],
+            [
+              "domusbet",
+              1.22
+            ],
+            [
+              "eurobet",
+              1.21
+            ],
+            [
+              "betflag",
+              1.2
+            ],
+            [
+              "goldbet",
+              1.2
+            ],
+            [
+              "lottomatica",
+              1.2
+            ],
+            [
+              "planetwin365",
+              1.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "4f419052503639d3",
+        "95aedbfb7f828ae3"
+      ],
+      "idPartita": "pallavolo-2026-12-19-ibb-spor-spor-toto-sk-ankara",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "Ibb Spor - Spor Toto SK Ankara",
+      "casa": "Ibb Spor",
+      "trasferta": "Spor Toto SK Ankara",
+      "inizio": "2026-12-19T14:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Ibb Spor": 1477,
+        "Spor Toto SK Ankara": 1603
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Ibb Spor 1477 – Spor Toto SK Ankara 1603, vantaggio campo compreso: vittoria della casa 41% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Ibb Spor",
+          "probModello": null,
+          "probModelloStudio": 0.4063106909224229,
+          "probPinnacle": 0.44445623384463656,
+          "quota": 2.04,
+          "fonteQuota": "mediana di 34 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Ibb Spor vince la partita.",
+          "bookmaker": [
+            [
+              "betwin360",
+              2.2
+            ],
+            [
+              "casinosanremo",
+              2.2
+            ],
+            [
+              "gioca7",
+              2.2
+            ],
+            [
+              "netbet",
+              2.2
+            ],
+            [
+              "sportium",
+              2.2
+            ],
+            [
+              "staryes",
+              2.2
+            ],
+            [
+              "betflag",
+              2.09
+            ],
+            [
+              "goldbet",
+              2.09
+            ],
+            [
+              "lottomatica",
+              2.09
+            ],
+            [
+              "planetwin365",
+              2.09
+            ],
+            [
+              "marathonbet",
+              2.07
+            ],
+            [
+              "eplay24",
+              2.05
+            ],
+            [
+              "stanleybet",
+              2.04
+            ],
+            [
+              "vincitu",
+              2.04
+            ],
+            [
+              "williamhill",
+              2.04
+            ],
+            [
+              "bgame",
+              2.02
+            ],
+            [
+              "codere",
+              2.02
+            ],
+            [
+              "daznbet",
+              2.02
+            ],
+            [
+              "perlaplay",
+              2.02
+            ],
+            [
+              "sportbet",
+              2.02
+            ],
+            [
+              "sunbet",
+              2.02
+            ],
+            [
+              "totosi",
+              2.02
+            ],
+            [
+              "quigioco",
+              2.01
+            ],
+            [
+              "admiralbet",
+              2
+            ],
+            [
+              "domusbet",
+              2
+            ],
+            [
+              "starvegas",
+              2
+            ],
+            [
+              "eurobet",
+              1.98
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Spor Toto SK Ankara",
+          "probModello": null,
+          "probModelloStudio": 0.5936893090775771,
+          "probPinnacle": 0.5555437661553632,
+          "quota": 1.65,
+          "fonteQuota": "mediana di 34 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Spor Toto SK Ankara vince la partita.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.71
+            ],
+            [
+              "eplay24",
+              1.7
+            ],
+            [
+              "stanleybet",
+              1.69
+            ],
+            [
+              "vincitu",
+              1.69
+            ],
+            [
+              "williamhill",
+              1.69
+            ],
+            [
+              "admiralbet",
+              1.68
+            ],
+            [
+              "bgame",
+              1.68
+            ],
+            [
+              "codere",
+              1.68
+            ],
+            [
+              "daznbet",
+              1.68
+            ],
+            [
+              "perlaplay",
+              1.68
+            ],
+            [
+              "sportbet",
+              1.68
+            ],
+            [
+              "starvegas",
+              1.68
+            ],
+            [
+              "sunbet",
+              1.68
+            ],
+            [
+              "totosi",
+              1.68
+            ],
+            [
+              "domusbet",
+              1.66
+            ],
+            [
+              "quigioco",
+              1.66
+            ],
+            [
+              "eurobet",
+              1.65
+            ],
+            [
+              "betflag",
+              1.64
+            ],
+            [
+              "goldbet",
+              1.64
+            ],
+            [
+              "lottomatica",
+              1.64
+            ],
+            [
+              "planetwin365",
+              1.64
+            ],
+            [
+              "betwin360",
+              1.6
+            ],
+            [
+              "casinosanremo",
+              1.6
+            ],
+            [
+              "gioca7",
+              1.6
+            ],
+            [
+              "netbet",
+              1.6
+            ],
+            [
+              "sportium",
+              1.6
+            ],
+            [
+              "staryes",
+              1.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "0a2b0c396d66e72c",
+        "9eb4706715432570"
+      ],
+      "idPartita": "pallavolo-2026-12-19-tfl-altekma-istanbul-genclik-spor",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "TFL Altekma - Istanbul Genclik Spor",
+      "casa": "TFL Altekma",
+      "trasferta": "Istanbul Genclik Spor",
+      "inizio": "2026-12-19T16:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "TFL Altekma": 1443,
+        "Istanbul Genclik Spor": 1406
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: TFL Altekma 1443 – Istanbul Genclik Spor 1406, vantaggio campo compreso: vittoria della casa 64% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "TFL Altekma",
+          "probModello": null,
+          "probModelloStudio": 0.636148394828739,
+          "probPinnacle": 0.6118401590013252,
+          "quota": 1.53,
+          "fonteQuota": "mediana di 150 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se TFL Altekma vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              1.538
+            ],
+            [
+              "zonagioco",
+              1.538
+            ],
+            [
+              "leovegas",
+              1.53
+            ],
+            [
+              "888sport",
+              1.5
+            ],
+            [
+              "888sport_it",
+              1.5
+            ],
+            [
+              "betsson",
+              1.46
+            ],
+            [
+              "marathonbet",
+              1.46
+            ],
+            [
+              "netwin",
+              1.46
+            ],
+            [
+              "starcasino",
+              1.46
+            ],
+            [
+              "admiralbet",
+              1.45
+            ],
+            [
+              "betwin360",
+              1.45
+            ],
+            [
+              "casinosanremo",
+              1.45
+            ],
+            [
+              "eplay24",
+              1.45
+            ],
+            [
+              "gioca7",
+              1.45
+            ],
+            [
+              "netbet",
+              1.45
+            ],
+            [
+              "sportium",
+              1.45
+            ],
+            [
+              "stanleybet",
+              1.45
+            ],
+            [
+              "starvegas",
+              1.45
+            ],
+            [
+              "staryes",
+              1.45
+            ],
+            [
+              "vincitu",
+              1.45
+            ],
+            [
+              "williamhill",
+              1.45
+            ],
+            [
+              "bgame",
+              1.44
+            ],
+            [
+              "codere",
+              1.44
+            ],
+            [
+              "daznbet",
+              1.44
+            ],
+            [
+              "perlaplay",
+              1.44
+            ],
+            [
+              "sportbet",
+              1.44
+            ],
+            [
+              "sunbet",
+              1.44
+            ],
+            [
+              "totosi",
+              1.44
+            ],
+            [
+              "domusbet",
+              1.43
+            ],
+            [
+              "eurobet",
+              1.42
+            ],
+            [
+              "betflag",
+              1.41
+            ],
+            [
+              "goldbet",
+              1.41
+            ],
+            [
+              "lottomatica",
+              1.41
+            ],
+            [
+              "planetwin365",
+              1.41
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Istanbul Genclik Spor",
+          "probModello": null,
+          "probModelloStudio": 0.363851605171261,
+          "probPinnacle": 0.38815984099867507,
+          "quota": 2.33,
+          "fonteQuota": "mediana di 150 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Istanbul Genclik Spor vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              2.65
+            ],
+            [
+              "goldbet",
+              2.65
+            ],
+            [
+              "lottomatica",
+              2.65
+            ],
+            [
+              "planetwin365",
+              2.65
+            ],
+            [
+              "betsson",
+              2.6
+            ],
+            [
+              "marathonbet",
+              2.6
+            ],
+            [
+              "netwin",
+              2.6
+            ],
+            [
+              "starcasino",
+              2.6
+            ],
+            [
+              "betwin360",
+              2.55
+            ],
+            [
+              "casinosanremo",
+              2.55
+            ],
+            [
+              "eplay24",
+              2.55
+            ],
+            [
+              "gioca7",
+              2.55
+            ],
+            [
+              "netbet",
+              2.55
+            ],
+            [
+              "sportium",
+              2.55
+            ],
+            [
+              "stanleybet",
+              2.55
+            ],
+            [
+              "staryes",
+              2.55
+            ],
+            [
+              "vincitu",
+              2.55
+            ],
+            [
+              "williamhill",
+              2.55
+            ],
+            [
+              "daznbet",
+              2.52
+            ],
+            [
+              "admiralbet",
+              2.5
+            ],
+            [
+              "bgame",
+              2.5
+            ],
+            [
+              "codere",
+              2.5
+            ],
+            [
+              "perlaplay",
+              2.5
+            ],
+            [
+              "sportbet",
+              2.5
+            ],
+            [
+              "starvegas",
+              2.5
+            ],
+            [
+              "sunbet",
+              2.5
+            ],
+            [
+              "totosi",
+              2.5
+            ],
+            [
+              "domusbet",
+              2.49
+            ],
+            [
+              "eurobet",
+              2.45
+            ],
+            [
+              "fastbet",
+              2.333
+            ],
+            [
+              "zonagioco",
+              2.333
+            ],
+            [
+              "leovegas",
+              2.3
+            ],
+            [
+              "888sport",
+              2.28
+            ],
+            [
+              "888sport_it",
+              2.28
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "2c14a9d107242cda",
+        "5ec70f779781539d"
+      ],
+      "idPartita": "pallavolo-2026-12-19-skra-belchatow-ks-norwid-czestochowa",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "Skra Belchatow - KS Norwid Czestochowa",
+      "casa": "Skra Belchatow",
+      "trasferta": "KS Norwid Czestochowa",
+      "inizio": "2026-12-19T18:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Skra Belchatow": 1500,
+        "KS Norwid Czestochowa": 1333
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Skra Belchatow 1500 – KS Norwid Czestochowa 1333, vantaggio campo compreso: vittoria della casa 79% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Skra Belchatow",
+          "probModello": null,
+          "probModelloStudio": 0.7865457535880379,
+          "probPinnacle": 0.7261774317718348,
+          "quota": 1.28,
+          "fonteQuota": "mediana di 23 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Skra Belchatow vince la partita.",
+          "bookmaker": [
+            [
+              "admiralbet",
+              1.28
+            ],
+            [
+              "betflag",
+              1.28
+            ],
+            [
+              "betsson",
+              1.28
+            ],
+            [
+              "bgame",
+              1.28
+            ],
+            [
+              "codere",
+              1.28
+            ],
+            [
+              "goldbet",
+              1.28
+            ],
+            [
+              "lottomatica",
+              1.28
+            ],
+            [
+              "marathonbet",
+              1.28
+            ],
+            [
+              "netwin",
+              1.28
+            ],
+            [
+              "perlaplay",
+              1.28
+            ],
+            [
+              "planetwin365",
+              1.28
+            ],
+            [
+              "sportbet",
+              1.28
+            ],
+            [
+              "stanleybet",
+              1.28
+            ],
+            [
+              "starcasino",
+              1.28
+            ],
+            [
+              "starvegas",
+              1.28
+            ],
+            [
+              "sunbet",
+              1.28
+            ],
+            [
+              "totosi",
+              1.28
+            ],
+            [
+              "vincitu",
+              1.28
+            ],
+            [
+              "williamhill",
+              1.28
+            ],
+            [
+              "daznbet",
+              1.27
+            ],
+            [
+              "domusbet",
+              1.27
+            ],
+            [
+              "eurobet",
+              1.27
+            ],
+            [
+              "quigioco",
+              1.25
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "KS Norwid Czestochowa",
+          "probModello": null,
+          "probModelloStudio": 0.2134542464119621,
+          "probPinnacle": 0.27382256822816553,
+          "quota": 3.37,
+          "fonteQuota": "mediana di 23 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se KS Norwid Czestochowa vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              3.45
+            ],
+            [
+              "bgame",
+              3.45
+            ],
+            [
+              "codere",
+              3.45
+            ],
+            [
+              "marathonbet",
+              3.45
+            ],
+            [
+              "netwin",
+              3.45
+            ],
+            [
+              "perlaplay",
+              3.45
+            ],
+            [
+              "sportbet",
+              3.45
+            ],
+            [
+              "starcasino",
+              3.45
+            ],
+            [
+              "sunbet",
+              3.45
+            ],
+            [
+              "totosi",
+              3.45
+            ],
+            [
+              "betflag",
+              3.37
+            ],
+            [
+              "goldbet",
+              3.37
+            ],
+            [
+              "lottomatica",
+              3.37
+            ],
+            [
+              "planetwin365",
+              3.37
+            ],
+            [
+              "admiralbet",
+              3.35
+            ],
+            [
+              "stanleybet",
+              3.35
+            ],
+            [
+              "starvegas",
+              3.35
+            ],
+            [
+              "vincitu",
+              3.35
+            ],
+            [
+              "williamhill",
+              3.35
+            ],
+            [
+              "daznbet",
+              3.3
+            ],
+            [
+              "domusbet",
+              3.3
+            ],
+            [
+              "eurobet",
+              3.3
+            ],
+            [
+              "quigioco",
+              3.3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "356564ab25f08da8"
+      ],
+      "idPartita": "pallavolo-2026-12-19-tv-rottenburg-svg-luneburg",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "TV Rottenburg - Svg Luneburg",
+      "casa": "TV Rottenburg",
+      "trasferta": "Svg Luneburg",
+      "inizio": "2026-12-19T19:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "TV Rottenburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.13188831061399714,
+          "quota": 6.66,
+          "fonteQuota": "mediana di 90 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se TV Rottenburg vince la partita.",
+          "bookmaker": [
+            [
+              "betwin360",
+              7.75
+            ],
+            [
+              "casinosanremo",
+              7.75
+            ],
+            [
+              "eplay24",
+              7.75
+            ],
+            [
+              "gioca7",
+              7.75
+            ],
+            [
+              "netbet",
+              7.75
+            ],
+            [
+              "sportium",
+              7.75
+            ],
+            [
+              "staryes",
+              7.75
+            ],
+            [
+              "fastbet",
+              7.5
+            ],
+            [
+              "zonagioco",
+              7.5
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Svg Luneburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.8681116893860027,
+          "quota": 1.05,
+          "fonteQuota": "mediana di 90 bookmaker (odss-api)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Svg Luneburg vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              1.056
+            ],
+            [
+              "zonagioco",
+              1.056
+            ],
+            [
+              "betwin360",
+              1.05
+            ],
+            [
+              "casinosanremo",
+              1.05
+            ],
+            [
+              "eplay24",
+              1.05
+            ],
+            [
+              "gioca7",
+              1.05
+            ],
+            [
+              "netbet",
+              1.05
+            ],
+            [
+              "sportium",
+              1.05
+            ],
+            [
+              "staryes",
+              1.05
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "pallavolo-2026-12-19-lkps-lublin-projekt-warsaw",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "LKPS Lublin - Projekt Warsaw",
+      "casa": "LKPS Lublin",
+      "trasferta": "Projekt Warsaw",
+      "inizio": "2026-12-19T15:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "LKPS Lublin": 1767,
+        "Projekt Warsaw": 1616
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: LKPS Lublin 1767 – Projekt Warsaw 1616, vantaggio campo compreso: vittoria della casa 77% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "LKPS Lublin",
+          "probModello": null,
+          "probModelloStudio": 0.7703842528865589,
+          "probPinnacle": 0.7099697885196374,
+          "quota": 1.39,
+          "fonteQuota": "mediana di 163 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 1.44,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se LKPS Lublin vince la partita.",
+          "bookmaker": [
+            [
+              "starcasino",
+              1.455
+            ],
+            [
+              "bet365",
+              1.44
+            ],
+            [
+              "admiralbet",
+              1.42
+            ],
+            [
+              "winbet",
+              1.41
+            ],
+            [
+              "888sport",
+              1.4
+            ],
+            [
+              "bwin",
+              1.4
+            ],
+            [
+              "netbet",
+              1.4
+            ],
+            [
+              "pokerstars",
+              1.4
+            ],
+            [
+              "sisal",
+              1.4
+            ],
+            [
+              "snai",
+              1.4
+            ],
+            [
+              "stake",
+              1.4
+            ],
+            [
+              "eurobet",
+              1.39
+            ],
+            [
+              "betsson",
+              1.38
+            ],
+            [
+              "winamax",
+              1.34
+            ],
+            [
+              "leovegas",
+              1.32
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Projekt Warsaw",
+          "probModello": null,
+          "probModelloStudio": 0.22961574711344113,
+          "probPinnacle": 0.29003021148036257,
+          "quota": 2.62,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 2,80 su 163 bookmaker",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 2.62,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Projekt Warsaw vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              3.1
+            ],
+            [
+              "winamax",
+              3.05
+            ],
+            [
+              "admiralbet",
+              2.8
+            ],
+            [
+              "888sport",
+              2.75
+            ],
+            [
+              "bwin",
+              2.75
+            ],
+            [
+              "pokerstars",
+              2.75
+            ],
+            [
+              "sisal",
+              2.75
+            ],
+            [
+              "snai",
+              2.75
+            ],
+            [
+              "stake",
+              2.75
+            ],
+            [
+              "winbet",
+              2.75
+            ],
+            [
+              "netbet",
+              2.72
+            ],
+            [
+              "betsson",
+              2.7
+            ],
+            [
+              "eurobet",
+              2.7
+            ],
+            [
+              "bet365",
+              2.62
+            ],
+            [
+              "starcasino",
+              2.546
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.5693610119938675,
+          "probPinnacle": 0.5530563641174914,
+          "quota": 1.8,
+          "fonteQuota": "mediana di 85 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 1.9,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: LKPS Lublin -1,5 vince se LKPS Lublin vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "bet365",
+              1.9
+            ],
+            [
+              "bwin",
+              1.87
+            ],
+            [
+              "netbet",
+              1.86
+            ],
+            [
+              "stake",
+              1.86
+            ],
+            [
+              "888sport",
+              1.85
+            ],
+            [
+              "winbet",
+              1.85
+            ],
+            [
+              "winamax",
+              1.76
+            ],
+            [
+              "leovegas",
+              1.71
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.43063898800613254,
+          "probPinnacle": 0.4469436358825086,
+          "quota": 1.8,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,87 su 85 bookmaker",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 1.8,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Projekt Warsaw +1,5 vince se Projekt Warsaw vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "leovegas",
+              2
+            ],
+            [
+              "888sport",
+              1.85
+            ],
+            [
+              "netbet",
+              1.85
+            ],
+            [
+              "stake",
+              1.84
+            ],
+            [
+              "bwin",
+              1.83
+            ],
+            [
+              "winbet",
+              1.83
+            ],
+            [
+              "bet365",
+              1.8
+            ],
+            [
+              "winamax",
+              1.8
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.8769269687010135,
+          "probPinnacle": 0.8131538302843775,
+          "quota": 1.11,
+          "fonteQuota": "mediana di 29 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: LKPS Lublin +1,5 vince se LKPS Lublin vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "netbet",
+              1.1
+            ],
+            [
+              "winamax",
+              1.1
+            ],
+            [
+              "winbet",
+              1.09
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.1230730312989865,
+          "probPinnacle": 0.1868461697156224,
+          "quota": 5.6,
+          "fonteQuota": "mediana di 29 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: Projekt Warsaw -1,5 vince se Projekt Warsaw vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "winbet",
+              6
+            ],
+            [
+              "netbet",
+              5.8
+            ],
+            [
+              "winamax",
+              5.5
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Over 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.679226718453212,
+          "probPinnacle": 0.667458432304038,
+          "quota": 1.38,
+          "fonteQuota": "mediana di 40 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Over 3.5 vince se si gioca il quarto set (la partita finisce 3-1, 1-3, 3-2 o 2-3).",
+          "bookmaker": [
+            [
+              "winamax",
+              1.36
+            ],
+            [
+              "netbet",
+              1.25
+            ],
+            [
+              "winbet",
+              1.25
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Under 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.32077328154678797,
+          "probPinnacle": 0.332541567695962,
+          "quota": 2.81,
+          "fonteQuota": "mediana di 40 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Under 3.5 vince se la partita finisce 3-0 o 0-3.",
+          "bookmaker": [
+            [
+              "winbet",
+              3.5
+            ],
+            [
+              "netbet",
+              3.45
+            ],
+            [
+              "winamax",
+              2.75
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "pallavolo-2026-12-19-gks-katowice-zaksa-kedzierzyn-kozle",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "GKS Katowice - ZAKSA Kedzierzyn-Kozle",
+      "casa": "GKS Katowice",
+      "trasferta": "ZAKSA Kedzierzyn-Kozle",
+      "inizio": "2026-12-19T20:30:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "GKS Katowice",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.4283517046911049,
+          "quota": 1.9,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,91 su 169 bookmaker",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 1.9,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se GKS Katowice vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              2.14
+            ],
+            [
+              "admiralbet",
+              2.03
+            ],
+            [
+              "winamax",
+              1.94
+            ],
+            [
+              "winbet",
+              1.91
+            ],
+            [
+              "888sport",
+              1.909
+            ],
+            [
+              "marathonbet",
+              1.909
+            ],
+            [
+              "bet365",
+              1.9
+            ],
+            [
+              "betflag",
+              1.9
+            ],
+            [
+              "bwin",
+              1.9
+            ],
+            [
+              "goldbet",
+              1.9
+            ],
+            [
+              "lottomatica",
+              1.9
+            ],
+            [
+              "netbet",
+              1.9
+            ],
+            [
+              "planetwin365",
+              1.9
+            ],
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "stake",
+              1.9
+            ],
+            [
+              "starcasino",
+              1.9
+            ],
+            [
+              "eurobet",
+              1.89
+            ],
+            [
+              "quigioco",
+              1.87
+            ],
+            [
+              "betsson",
+              1.85
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "ZAKSA Kedzierzyn-Kozle",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.5716482953088952,
+          "quota": 1.8,
+          "fonteQuota": "mediana di 169 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 1.8,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se ZAKSA Kedzierzyn-Kozle vince la partita.",
+          "bookmaker": [
+            [
+              "winamax",
+              1.82
+            ],
+            [
+              "winbet",
+              1.82
+            ],
+            [
+              "888sport",
+              1.8
+            ],
+            [
+              "bet365",
+              1.8
+            ],
+            [
+              "betflag",
+              1.8
+            ],
+            [
+              "bwin",
+              1.8
+            ],
+            [
+              "goldbet",
+              1.8
+            ],
+            [
+              "lottomatica",
+              1.8
+            ],
+            [
+              "netbet",
+              1.8
+            ],
+            [
+              "planetwin365",
+              1.8
+            ],
+            [
+              "pokerstars",
+              1.8
+            ],
+            [
+              "sisal",
+              1.8
+            ],
+            [
+              "snai",
+              1.8
+            ],
+            [
+              "stake",
+              1.8
+            ],
+            [
+              "starcasino",
+              1.8
+            ],
+            [
+              "eurobet",
+              1.79
+            ],
+            [
+              "marathonbet",
+              1.79
+            ],
+            [
+              "betsson",
+              1.78
+            ],
+            [
+              "quigioco",
+              1.77
+            ],
+            [
+              "admiralbet",
+              1.76
+            ],
+            [
+              "leovegas",
+              1.62
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.30448572723153605,
+          "quota": 3.07,
+          "fonteQuota": "mediana di 41 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: GKS Katowice -1,5 vince se GKS Katowice vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "winbet",
+              3.4
+            ],
+            [
+              "netbet",
+              3.35
+            ],
+            [
+              "winamax",
+              3.25
+            ],
+            [
+              "marathonbet",
+              2.76
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.6955142727684639,
+          "quota": 1.34,
+          "fonteQuota": "mediana di 41 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: ZAKSA Kedzierzyn-Kozle +1,5 vince se ZAKSA Kedzierzyn-Kozle vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.38
+            ],
+            [
+              "netbet",
+              1.28
+            ],
+            [
+              "winbet",
+              1.28
+            ],
+            [
+              "winamax",
+              1.27
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.609072375127421,
+          "quota": 1.44,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,45 su 86 bookmaker",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 1.44,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: GKS Katowice +1,5 vince se GKS Katowice vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.55
+            ],
+            [
+              "marathonbet",
+              1.444
+            ],
+            [
+              "bet365",
+              1.44
+            ],
+            [
+              "888sport",
+              1.4
+            ],
+            [
+              "bwin",
+              1.4
+            ],
+            [
+              "netbet",
+              1.4
+            ],
+            [
+              "stake",
+              1.4
+            ],
+            [
+              "winbet",
+              1.4
+            ],
+            [
+              "winamax",
+              1.39
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.3909276248725789,
+          "quota": 2.51,
+          "fonteQuota": "mediana di 86 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "quotaBet365": 2.62,
+          "oraQuotaBet365": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: ZAKSA Kedzierzyn-Kozle -1,5 vince se ZAKSA Kedzierzyn-Kozle vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "888sport",
+              2.75
+            ],
+            [
+              "bwin",
+              2.75
+            ],
+            [
+              "stake",
+              2.75
+            ],
+            [
+              "netbet",
+              2.72
+            ],
+            [
+              "winbet",
+              2.72
+            ],
+            [
+              "bet365",
+              2.62
+            ],
+            [
+              "winamax",
+              2.6
+            ],
+            [
+              "marathonbet",
+              2.53
+            ],
+            [
+              "leovegas",
+              2.28
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Over 3.5",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.7159956474428727,
+          "quota": 1.34,
+          "fonteQuota": "mediana di 24 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Over 3.5 vince se si gioca il quarto set (la partita finisce 3-1, 1-3, 3-2 o 2-3).",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.39
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Under 3.5",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.2840043525571273,
+          "quota": 2.98,
+          "fonteQuota": "mediana di 24 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-19T12:05:24+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Under 3.5 vince se la partita finisce 3-0 o 0-3.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              2.72
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
