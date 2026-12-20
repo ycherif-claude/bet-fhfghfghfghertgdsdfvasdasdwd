@@ -2014,9 +2014,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "formazioni ufficiali uscite (giocatori chiave non indicati dal giro del mattino); quota 2,75 · giocatori chiave non indicati dal giro del mattino; quota 1,92",
+      "oraUltimoControllo": "2026-12-20T20:37:03+01:00",
       "esito": null,
       "gambe": [
         {
@@ -2233,9 +2233,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 3,50 sotto la minima 3,55",
+      "oraUltimoControllo": "2026-12-20T20:37:03+01:00",
       "esito": null,
       "prova": true
     },
@@ -2313,9 +2313,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "formazioni ufficiali uscite (giocatori chiave non indicati dal giro del mattino); quota 2,75 ≥ minima 2,53",
+      "oraUltimoControllo": "2026-12-20T20:37:03+01:00",
       "esito": null,
       "prova": true
     },
@@ -2395,9 +2395,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,92 ≥ minima 1,76",
+      "oraUltimoControllo": "2026-12-20T20:37:03+01:00",
       "esito": null,
       "prova": true
     },
@@ -2436,9 +2436,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,83 ≥ minima 1,80",
+      "oraUltimoControllo": "2026-12-20T20:37:03+01:00",
       "esito": null,
       "prova": true
     },
@@ -2557,7 +2557,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2679,7 +2679,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2719,7 +2719,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2840,7 +2840,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2879,9 +2879,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "in_revisione",
+      "motivoStato": "in revisione: quota 1,65 sotto la minima 1,70",
+      "oraUltimoControllo": "2026-12-20T20:37:03+01:00",
       "esito": null,
       "prova": true
     },
@@ -2920,7 +2920,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2960,7 +2960,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -3000,7 +3000,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -3039,9 +3039,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 4,50 sotto la minima 4,89",
+      "oraUltimoControllo": "2026-12-20T20:37:03+01:00",
       "esito": null,
       "prova": true
     },
@@ -4169,7 +4169,13 @@
               "totosi",
               1.3
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7251828631138977,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -4358,7 +4364,13 @@
               "winamax",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.4,
+            "prob": 0.6891572684186833,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -6335,7 +6347,13 @@
               "totosi",
               1.3
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7251828631138977,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -6524,7 +6542,13 @@
               "winamax",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.4,
+            "prob": 0.6891572684186833,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -9523,7 +9547,14 @@
           "probMercato": 0.6627,
           "probModello": 0.5063289936786382,
           "esito": null,
-          "probModelloTarato": 0.6121
+          "probModelloTarato": 0.6121,
+          "chiusura": {
+            "quota": 1.4,
+            "prob": null,
+            "probMediana": 0.6626506024096386,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 8
+          }
         },
         {
           "sport": "calcio",
@@ -9700,7 +9731,13 @@
               "totosi",
               1.3
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7251828631138977,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -9889,7 +9926,13 @@
               "winamax",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.4,
+            "prob": 0.6891572684186833,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -12755,7 +12798,14 @@
           "probMercato": 0.6627,
           "probModello": 0.5063289936786382,
           "esito": null,
-          "probModelloTarato": 0.6121
+          "probModelloTarato": 0.6121,
+          "chiusura": {
+            "quota": 1.4,
+            "prob": null,
+            "probMediana": 0.6626506024096386,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 8
+          }
         },
         {
           "sport": "calcio",
@@ -12932,7 +12982,13 @@
               "totosi",
               1.3
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7251828631138977,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -13121,7 +13177,13 @@
               "winamax",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.4,
+            "prob": 0.6891572684186833,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "calcio",
@@ -15441,7 +15503,13 @@
               "totosi",
               1.3
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7251828631138977,
+            "alle": "2026-12-20T20:37:03+01:00",
+            "minutiPrima": 23
+          }
         },
         {
           "sport": "nba",
@@ -19027,7 +19095,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.95,
@@ -20220,7 +20294,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.95,
@@ -21764,7 +21844,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.95,
@@ -22458,7 +22544,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.95,
@@ -23565,7 +23657,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.93,
@@ -28140,7 +28238,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.95,
@@ -29188,7 +29292,13 @@
                 "totosi",
                 1.3
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7251828631138977,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           },
           {
             "sport": "nba",
@@ -29422,7 +29532,14 @@
             "probMercato": 0.6627,
             "probModello": 0.5063289936786382,
             "esito": null,
-            "probModelloTarato": 0.6121
+            "probModelloTarato": 0.6121,
+            "chiusura": {
+              "quota": 1.4,
+              "prob": null,
+              "probMediana": 0.6626506024096386,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 8
+            }
           }
         ],
         "quota": 1.92,
@@ -31137,7 +31254,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.93,
@@ -32543,7 +32666,13 @@
                 "totosi",
                 1.3
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7251828631138977,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.93,
@@ -32674,7 +32803,14 @@
             "probMercato": 0.6627,
             "probModello": 0.5063289936786382,
             "esito": null,
-            "probModelloTarato": 0.6121
+            "probModelloTarato": 0.6121,
+            "chiusura": {
+              "quota": 1.4,
+              "prob": null,
+              "probMediana": 0.6626506024096386,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 8
+            }
           }
         ],
         "quota": 1.93,
@@ -34623,7 +34759,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.93,
@@ -34684,7 +34826,14 @@
             "probMercato": 0.6627,
             "probModello": 0.5063289936786382,
             "esito": null,
-            "probModelloTarato": 0.6121
+            "probModelloTarato": 0.6121,
+            "chiusura": {
+              "quota": 1.4,
+              "prob": null,
+              "probMediana": 0.6626506024096386,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 8
+            }
           }
         ],
         "quota": 1.95,
@@ -35378,7 +35527,13 @@
                 "winamax",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6891572684186833,
+              "alle": "2026-12-20T20:37:03+01:00",
+              "minutiPrima": 23
+            }
           }
         ],
         "quota": 1.95,
