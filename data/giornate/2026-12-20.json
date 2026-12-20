@@ -2273,9 +2273,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 3,56 sotto la minima 3,57",
+      "oraUltimoControllo": "2026-12-20T16:44:44+01:00",
       "esito": null,
       "prova": true
     },
@@ -2477,7 +2477,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2516,9 +2516,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 3,40 sotto la minima 3,45",
+      "oraUltimoControllo": "2026-12-20T16:44:44+01:00",
       "esito": null,
       "prova": true
     },
@@ -2596,9 +2596,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 3,04 sotto la minima 3,30",
+      "oraUltimoControllo": "2026-12-20T16:44:44+01:00",
       "esito": null,
       "prova": true
     },
@@ -2758,9 +2758,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 3,90 sotto la minima 4,20",
+      "oraUltimoControllo": "2026-12-20T16:44:44+01:00",
       "esito": null,
       "prova": true
     },
@@ -3305,7 +3305,13 @@
               "leovegas",
               1.24
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7239182473131661,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -3438,7 +3444,13 @@
               "eurobet",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7021889107466003,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 30
+          }
         },
         {
           "sport": "calcio",
@@ -4919,7 +4931,13 @@
               "leovegas",
               1.29
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6912647254945543,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "calcio",
@@ -5092,7 +5110,13 @@
               "leovegas",
               1.24
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7239182473131661,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -5225,7 +5249,13 @@
               "eurobet",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7021889107466003,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 30
+          }
         },
         {
           "sport": "calcio",
@@ -7538,7 +7568,13 @@
               "leovegas",
               1.29
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6912647254945543,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "calcio",
@@ -7711,7 +7747,13 @@
               "leovegas",
               1.24
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7239182473131661,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -7808,7 +7850,13 @@
               "eurobet",
               1.33
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.37,
+            "prob": 0.6831728564878495,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -7941,7 +7989,13 @@
               "eurobet",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7021889107466003,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 30
+          }
         },
         {
           "sport": "calcio",
@@ -11041,7 +11095,13 @@
               "leovegas",
               1.29
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6912647254945543,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "calcio",
@@ -11214,7 +11274,13 @@
               "leovegas",
               1.24
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7239182473131661,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -11311,7 +11377,13 @@
               "eurobet",
               1.33
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.37,
+            "prob": 0.6831728564878495,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -11444,7 +11516,13 @@
               "eurobet",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7021889107466003,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 30
+          }
         },
         {
           "sport": "calcio",
@@ -13890,7 +13968,13 @@
               "leovegas",
               1.24
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7239182473131661,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -14619,7 +14703,13 @@
               "leovegas",
               1.29
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6912647254945543,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "calcio",
@@ -14792,7 +14882,13 @@
               "leovegas",
               1.24
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.33,
+            "prob": 0.7239182473131661,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -16020,7 +16116,13 @@
               "leovegas",
               1.29
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6912647254945543,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "calcio",
@@ -16637,7 +16739,13 @@
               "leovegas",
               1.29
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.6912647254945543,
+            "alle": "2026-12-20T16:44:44+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "calcio",
@@ -17749,7 +17857,15 @@
                 "totosi",
                 1.34
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.4,
+              "prob": 0.6672802577082374,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 75
+            }
           }
         ],
         "quota": 1.37,
@@ -17943,7 +18059,15 @@
                 "planetwin365",
                 1.23
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.26,
+              "prob": 0.7486839539871321,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 105
+            }
           }
         ],
         "quota": 1.26,
@@ -17971,7 +18095,15 @@
             "probMercato": 0.7111,
             "probModello": 0.7160305183676464,
             "esito": null,
-            "probModelloTarato": 0.7333
+            "probModelloTarato": 0.7333,
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.28,
+              "prob": 0.7056690524719154,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 105
+            }
           }
         ],
         "quota": 1.28,
@@ -18157,7 +18289,15 @@
                 "leovegas",
                 1.29
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.3,
+              "prob": 0.7053223712678494,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 105
+            }
           }
         ],
         "quota": 1.32,
@@ -18185,7 +18325,15 @@
             "probMercato": 0.7284,
             "probModello": 0.758424271840979,
             "esito": null,
-            "probModelloTarato": 0.7589
+            "probModelloTarato": 0.7589,
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.28,
+              "prob": 0.7322607260726072,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 135
+            }
           }
         ],
         "quota": 1.3,
@@ -18333,7 +18481,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -19059,7 +19213,13 @@
                 "leovegas",
                 1.24
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7239182473131661,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -19514,7 +19674,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -20443,7 +20609,13 @@
                 "leovegas",
                 1.24
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7239182473131661,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -20930,7 +21102,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -21734,7 +21912,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -22728,7 +22912,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -24880,7 +25070,13 @@
                 "leovegas",
                 1.29
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.6912647254945543,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -26152,7 +26348,13 @@
                 "leovegas",
                 1.29
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.6912647254945543,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -27392,7 +27594,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -28118,7 +28326,13 @@
                 "leovegas",
                 1.24
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7239182473131661,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -29880,7 +30094,13 @@
                 "eurobet",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.37,
+              "prob": 0.6831728564878495,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -30061,7 +30281,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -31097,7 +31323,13 @@
                 "leovegas",
                 1.24
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7239182473131661,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -32421,7 +32653,13 @@
                 "eurobet",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.37,
+              "prob": 0.6831728564878495,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -33411,7 +33649,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           }
         ],
         "quota": 1.96,
@@ -34095,7 +34339,13 @@
                 "eurobet",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.37,
+              "prob": 0.6831728564878495,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -34582,7 +34832,13 @@
                 "eurobet",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.33,
+              "prob": 0.7021889107466003,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 30
+            }
           },
           {
             "sport": "pallavolo",
@@ -36149,7 +36405,13 @@
                 "eurobet",
                 1.33
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.37,
+              "prob": 0.6831728564878495,
+              "alle": "2026-12-20T16:44:44+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
