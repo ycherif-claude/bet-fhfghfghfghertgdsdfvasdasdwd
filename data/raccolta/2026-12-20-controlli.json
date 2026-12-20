@@ -182,7 +182,7 @@
     },
     "calcio-2026-12-20-santa-clara-vitoria-sc-under-over-2-5-under-2-5": {
       "esito": "revisione",
-      "motivo": "in revisione: quota 1,65 sotto la minima 1,70",
+      "motivo": "in revisione: quota 1,65 sotto la minima 1,70 (controllo non eseguito prima dell'inizio)",
       "problemi": [
         {
           "tipo": "quota",
@@ -192,7 +192,9 @@
       "dettagli": [
         "formazioni ufficiali uscite (giocatori chiave non indicati dal giro del mattino)"
       ],
-      "alle": "2026-12-20T20:37:03+01:00"
+      "alle": "2026-12-20T23:45:33+01:00",
+      "regola": true,
+      "tardi": true
     },
     "calcio-2026-12-20-cd-castellon-granada-cf-1x2-x": {
       "esito": "annullata",
@@ -208,6 +210,51 @@
       ],
       "alle": "2026-12-20T20:37:03+01:00",
       "regola": true
+    },
+    "nba-2026-12-20-memphis-grizzlies-phoenix-suns-totale-punti-221-5-over-221-5": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-20T23:45:33+01:00"
+    },
+    "M-nba-2026-12-20-cleveland-cavaliers-utah-jazz-vincente-utah-jazz+nba-2026-12-20-toronto-raptors-houston-rockets-totale-punti-222-5-over-222-5#0": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 3,45",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 3,45"
+      ],
+      "alle": "2026-12-20T23:45:33+01:00"
+    },
+    "nba-2026-12-20-cleveland-cavaliers-utah-jazz-vincente-utah-jazz": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 3,45 ≥ minima 3,14",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 3,45 ≥ minima 3,14"
+      ],
+      "alle": "2026-12-20T23:45:33+01:00"
+    },
+    "nba-2026-12-20-atlanta-hawks-oklahoma-city-thunder-vincente-atlanta-hawks": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 1,97 ≥ minima 1,93",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 1,97 ≥ minima 1,93"
+      ],
+      "alle": "2026-12-20T23:45:33+01:00"
+    },
+    "nba-2026-12-20-new-orleans-pelicans-san-antonio-spurs-totale-punti-226-5-over-226-5": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 2,00 ≥ minima 1,99",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 2,00 ≥ minima 1,99"
+      ],
+      "alle": "2026-12-20T23:45:33+01:00"
     }
   },
   "claude": {
