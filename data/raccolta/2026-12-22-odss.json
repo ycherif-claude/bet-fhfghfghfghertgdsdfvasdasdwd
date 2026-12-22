@@ -1,0 +1,1973 @@
+{
+  "data": "2026-12-22",
+  "generataAlle": "2026-12-22T13:56:30+01:00",
+  "fonte": "odss-api.com",
+  "esito": "ok",
+  "richieste": 2,
+  "rimaste": 497,
+  "diagnostica": {
+    "righe": 1135,
+    "righeUsate": 635,
+    "senzaIntero": 3,
+    "doppie": 0,
+    "periodiVisti": {
+      "match|full_time": 635,
+      "match|1st_half": 352,
+      "match|2nd_half": 148
+    }
+  },
+  "erroriGiro": [
+    "odss-api alle 13:56: 3 partite senza righe a tempo intero (full_time), senza quote: Amman FC (Donne) - El Istiqlal (Donne), Amman FC (Women) - El Istiqlal (Women), Al Ahli Amman (W) - El Istiqlal (W)"
+  ],
+  "eventi": [
+    {
+      "id": "30e844fb0de20895,a65746baa4656291",
+      "campionato": "Liga Portugal",
+      "casa": "Braga",
+      "trasferta": "Academico Viseu",
+      "inizio": "2026-12-22T18:45:00.000Z",
+      "mercati": {
+        "1x2": {
+          "miei": {},
+          "prob": {
+            "HOME": 0.6634,
+            "DRAW": 0.2022,
+            "AWAY": 0.1344
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "HOME": {
+              "quota": 1.44,
+              "n": 111
+            },
+            "DRAW": {
+              "quota": 4.75,
+              "n": 111
+            },
+            "AWAY": {
+              "quota": 6,
+              "n": 111
+            }
+          },
+          "italiani": {
+            "HOME": [
+              [
+                "bwin",
+                1.46
+              ],
+              [
+                "fastbet",
+                1.46
+              ],
+              [
+                "giocodigitale",
+                1.46
+              ],
+              [
+                "zonagioco",
+                1.46
+              ],
+              [
+                "winamax",
+                1.42
+              ]
+            ],
+            "DRAW": [
+              [
+                "fastbet",
+                4.55
+              ],
+              [
+                "zonagioco",
+                4.55
+              ],
+              [
+                "bwin",
+                4.5
+              ],
+              [
+                "giocodigitale",
+                4.5
+              ],
+              [
+                "winamax",
+                4.5
+              ]
+            ],
+            "AWAY": [
+              [
+                "fastbet",
+                6.4
+              ],
+              [
+                "zonagioco",
+                6.4
+              ],
+              [
+                "winamax",
+                6.25
+              ],
+              [
+                "bwin",
+                5.75
+              ],
+              [
+                "giocodigitale",
+                5.75
+              ]
+            ]
+          }
+        },
+        "dc": {
+          "miei": {},
+          "prob": {
+            "12": 0.7859,
+            "1X": 0.8153,
+            "X2": 0.3988
+          },
+          "fonteProb": "mediana di 99 bookmaker",
+          "mediana": {
+            "12": {
+              "quota": 1.16,
+              "n": 99
+            },
+            "1X": {
+              "quota": 1.12,
+              "n": 99
+            },
+            "X2": {
+              "quota": 2.3,
+              "n": 99
+            }
+          },
+          "italiani": {
+            "12": [
+              [
+                "fastbet",
+                1.2
+              ],
+              [
+                "zonagioco",
+                1.2
+              ],
+              [
+                "bwin",
+                1.18
+              ],
+              [
+                "giocodigitale",
+                1.18
+              ]
+            ],
+            "1X": [
+              [
+                "fastbet",
+                1.133
+              ],
+              [
+                "zonagioco",
+                1.133
+              ],
+              [
+                "bwin",
+                1.12
+              ],
+              [
+                "giocodigitale",
+                1.12
+              ]
+            ],
+            "X2": [
+              [
+                "fastbet",
+                2.6
+              ],
+              [
+                "zonagioco",
+                2.6
+              ],
+              [
+                "bwin",
+                2.55
+              ],
+              [
+                "giocodigitale",
+                2.55
+              ]
+            ]
+          }
+        },
+        "ou|2.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.4041,
+            "OVER": 0.5959
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 2.25,
+              "n": 106
+            },
+            "OVER": {
+              "quota": 1.6,
+              "n": 106
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "giocodigitale",
+                2.25
+              ],
+              [
+                "fastbet",
+                2.222
+              ],
+              [
+                "zonagioco",
+                2.222
+              ],
+              [
+                "bwin",
+                2.2
+              ]
+            ],
+            "OVER": [
+              [
+                "fastbet",
+                1.583
+              ],
+              [
+                "zonagioco",
+                1.583
+              ],
+              [
+                "giocodigitale",
+                1.57
+              ],
+              [
+                "bwin",
+                1.55
+              ]
+            ]
+          }
+        },
+        "ou|3.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.6274,
+            "OVER": 0.3726
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 1.49,
+              "n": 20
+            },
+            "OVER": {
+              "quota": 2.42,
+              "n": 20
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "fastbet",
+                1.5
+              ],
+              [
+                "zonagioco",
+                1.5
+              ],
+              [
+                "giocodigitale",
+                1.49
+              ],
+              [
+                "bwin",
+                1.47
+              ]
+            ],
+            "OVER": [
+              [
+                "fastbet",
+                2.429
+              ],
+              [
+                "zonagioco",
+                2.429
+              ],
+              [
+                "bwin",
+                2.4
+              ],
+              [
+                "giocodigitale",
+                2.4
+              ]
+            ]
+          }
+        },
+        "ou|1.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.2003,
+            "OVER": 0.7997
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 4.6,
+              "n": 20
+            },
+            "OVER": {
+              "quota": 1.17,
+              "n": 20
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "giocodigitale",
+                4.6
+              ],
+              [
+                "bwin",
+                4.5
+              ],
+              [
+                "fastbet",
+                4.333
+              ],
+              [
+                "zonagioco",
+                4.333
+              ]
+            ],
+            "OVER": [
+              [
+                "fastbet",
+                1.177
+              ],
+              [
+                "zonagioco",
+                1.177
+              ],
+              [
+                "giocodigitale",
+                1.17
+              ],
+              [
+                "bwin",
+                1.16
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "id": "2a88b80ca762b9ec,8aa86b064fbbc31d,a38953e22222eb95",
+      "campionato": "Portugal. Primeira Liga",
+      "casa": "Sporting Clube de Portugal",
+      "trasferta": "Estoril",
+      "inizio": "2026-12-22T20:45:00Z",
+      "mercati": {
+        "1x2": {
+          "miei": {},
+          "prob": {
+            "HOME": 0.8053,
+            "DRAW": 0.1201,
+            "AWAY": 0.0746
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "HOME": {
+              "quota": 1.2,
+              "n": 113
+            },
+            "DRAW": {
+              "quota": 6.5,
+              "n": 113
+            },
+            "AWAY": {
+              "quota": 12,
+              "n": 113
+            }
+          }
+        },
+        "dc": {
+          "miei": {},
+          "prob": {
+            "12": 0.8416,
+            "1X": 0.8829,
+            "X2": 0.2755
+          },
+          "fonteProb": "mediana di 107 bookmaker",
+          "mediana": {
+            "12": {
+              "quota": 1.09,
+              "n": 107
+            },
+            "1X": {
+              "quota": 1.04,
+              "n": 107
+            },
+            "X2": {
+              "quota": 3.33,
+              "n": 108
+            }
+          }
+        },
+        "ou|1.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.1443,
+            "OVER": 0.8557
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 6.75,
+              "n": 33
+            },
+            "OVER": {
+              "quota": 1.07,
+              "n": 33
+            }
+          }
+        },
+        "ou|2.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.3029,
+            "OVER": 0.6971
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 3.1,
+              "n": 35
+            },
+            "OVER": {
+              "quota": 1.33,
+              "n": 35
+            }
+          }
+        },
+        "ou|3.5": {
+          "miei": {},
+          "prob": {
+            "UNDER": 0.5213,
+            "OVER": 0.4787
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 1.81,
+              "n": 111
+            },
+            "OVER": {
+              "quota": 1.92,
+              "n": 111
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "ac84831a60f15aea",
+      "campionato": "League One",
+      "casa": "Mansfield Town",
+      "trasferta": "Leyton Orient",
+      "inizio": "2026-12-22T19:45:00.000Z",
+      "mercati": {
+        "dc": {
+          "miei": {
+            "snai": {
+              "quote": {
+                "12": 1.28,
+                "1X": 1.28,
+                "X2": 1.72
+              },
+              "aggiornato": "2026-12-22T12:54:13.454743+00:00"
+            },
+            "goldbet": {
+              "quote": {
+                "12": 1.25,
+                "1X": 1.25,
+                "X2": 1.75
+              },
+              "aggiornato": "2026-12-22T12:54:17.065677+00:00"
+            }
+          },
+          "prob": {
+            "12": 0.7368,
+            "1X": 0.7194,
+            "X2": 0.5438
+          },
+          "fonteProb": "mediana di 56 bookmaker",
+          "mediana": {
+            "12": {
+              "quota": 1.24,
+              "n": 56
+            },
+            "1X": {
+              "quota": 1.27,
+              "n": 56
+            },
+            "X2": {
+              "quota": 1.68,
+              "n": 56
+            }
+          },
+          "italiani": {
+            "12": [
+              [
+                "giocodigitale",
+                1.28
+              ],
+              [
+                "pokerstars",
+                1.28
+              ],
+              [
+                "sisal",
+                1.28
+              ],
+              [
+                "snai",
+                1.28
+              ],
+              [
+                "bwin",
+                1.27
+              ],
+              [
+                "betflag",
+                1.25
+              ],
+              [
+                "goldbet",
+                1.25
+              ],
+              [
+                "lottomatica",
+                1.25
+              ],
+              [
+                "planetwin365",
+                1.25
+              ],
+              [
+                "codere",
+                1.24
+              ],
+              [
+                "888sport",
+                1.23
+              ],
+              [
+                "888sport_it",
+                1.23
+              ],
+              [
+                "leovegas",
+                1.22
+              ]
+            ],
+            "1X": [
+              [
+                "giocodigitale",
+                1.29
+              ],
+              [
+                "bwin",
+                1.28
+              ],
+              [
+                "pokerstars",
+                1.28
+              ],
+              [
+                "sisal",
+                1.28
+              ],
+              [
+                "snai",
+                1.28
+              ],
+              [
+                "codere",
+                1.26
+              ],
+              [
+                "888sport",
+                1.25
+              ],
+              [
+                "888sport_it",
+                1.25
+              ],
+              [
+                "betflag",
+                1.25
+              ],
+              [
+                "goldbet",
+                1.25
+              ],
+              [
+                "leovegas",
+                1.25
+              ],
+              [
+                "lottomatica",
+                1.25
+              ],
+              [
+                "planetwin365",
+                1.25
+              ]
+            ],
+            "X2": [
+              [
+                "betflag",
+                1.75
+              ],
+              [
+                "giocodigitale",
+                1.75
+              ],
+              [
+                "goldbet",
+                1.75
+              ],
+              [
+                "lottomatica",
+                1.75
+              ],
+              [
+                "planetwin365",
+                1.75
+              ],
+              [
+                "bwin",
+                1.73
+              ],
+              [
+                "pokerstars",
+                1.72
+              ],
+              [
+                "sisal",
+                1.72
+              ],
+              [
+                "snai",
+                1.72
+              ],
+              [
+                "codere",
+                1.69
+              ],
+              [
+                "888sport",
+                1.68
+              ],
+              [
+                "888sport_it",
+                1.68
+              ],
+              [
+                "leovegas",
+                1.68
+              ]
+            ]
+          }
+        },
+        "1x2": {
+          "miei": {
+            "snai": {
+              "quote": {
+                "HOME": 2,
+                "DRAW": 3.5,
+                "AWAY": 3.4
+              },
+              "aggiornato": "2026-12-22T12:54:13.454743+00:00"
+            },
+            "goldbet": {
+              "quote": {
+                "HOME": 1.95,
+                "DRAW": 3.5,
+                "AWAY": 3.5
+              },
+              "aggiornato": "2026-12-22T12:54:17.065677+00:00"
+            },
+            "daznbet": {
+              "quote": {
+                "HOME": 1.95,
+                "DRAW": 3.3,
+                "AWAY": 3.1
+              },
+              "aggiornato": "2026-12-22T12:54:24.082353+00:00"
+            }
+          },
+          "prob": {
+            "HOME": 0.4751,
+            "DRAW": 0.2642,
+            "AWAY": 0.2607
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "HOME": {
+              "quota": 1.98,
+              "n": 85
+            },
+            "DRAW": {
+              "quota": 3.5,
+              "n": 85
+            },
+            "AWAY": {
+              "quota": 3.35,
+              "n": 85
+            }
+          },
+          "italiani": {
+            "HOME": [
+              [
+                "admiralbet",
+                2
+              ],
+              [
+                "giocodigitale",
+                2
+              ],
+              [
+                "pokerstars",
+                2
+              ],
+              [
+                "sisal",
+                2
+              ],
+              [
+                "snai",
+                2
+              ],
+              [
+                "starvegas",
+                2
+              ],
+              [
+                "marathonbet",
+                1.99
+              ],
+              [
+                "sunbet",
+                1.99
+              ],
+              [
+                "vincitu",
+                1.99
+              ],
+              [
+                "betsson",
+                1.98
+              ],
+              [
+                "bgame",
+                1.98
+              ],
+              [
+                "bwin",
+                1.98
+              ],
+              [
+                "codere",
+                1.98
+              ],
+              [
+                "domusbet",
+                1.98
+              ],
+              [
+                "netwin",
+                1.98
+              ],
+              [
+                "perlaplay",
+                1.98
+              ],
+              [
+                "sportbet",
+                1.98
+              ],
+              [
+                "starcasino",
+                1.98
+              ],
+              [
+                "totosi",
+                1.98
+              ],
+              [
+                "williamhill",
+                1.98
+              ],
+              [
+                "888sport",
+                1.96
+              ],
+              [
+                "888sport_it",
+                1.96
+              ],
+              [
+                "betflag",
+                1.95
+              ],
+              [
+                "daznbet",
+                1.95
+              ],
+              [
+                "goldbet",
+                1.95
+              ],
+              [
+                "lottomatica",
+                1.95
+              ],
+              [
+                "planetwin365",
+                1.95
+              ],
+              [
+                "stanleybet",
+                1.95
+              ],
+              [
+                "eurobet",
+                1.92
+              ],
+              [
+                "leovegas",
+                1.91
+              ]
+            ],
+            "DRAW": [
+              [
+                "stanleybet",
+                3.55
+              ],
+              [
+                "admiralbet",
+                3.5
+              ],
+              [
+                "betflag",
+                3.5
+              ],
+              [
+                "giocodigitale",
+                3.5
+              ],
+              [
+                "goldbet",
+                3.5
+              ],
+              [
+                "lottomatica",
+                3.5
+              ],
+              [
+                "marathonbet",
+                3.5
+              ],
+              [
+                "planetwin365",
+                3.5
+              ],
+              [
+                "pokerstars",
+                3.5
+              ],
+              [
+                "sisal",
+                3.5
+              ],
+              [
+                "snai",
+                3.5
+              ],
+              [
+                "starvegas",
+                3.5
+              ],
+              [
+                "sunbet",
+                3.5
+              ],
+              [
+                "vincitu",
+                3.5
+              ],
+              [
+                "betsson",
+                3.45
+              ],
+              [
+                "bgame",
+                3.45
+              ],
+              [
+                "codere",
+                3.45
+              ],
+              [
+                "domusbet",
+                3.45
+              ],
+              [
+                "eurobet",
+                3.45
+              ],
+              [
+                "netwin",
+                3.45
+              ],
+              [
+                "perlaplay",
+                3.45
+              ],
+              [
+                "sportbet",
+                3.45
+              ],
+              [
+                "starcasino",
+                3.45
+              ],
+              [
+                "totosi",
+                3.45
+              ],
+              [
+                "williamhill",
+                3.45
+              ],
+              [
+                "888sport",
+                3.4
+              ],
+              [
+                "888sport_it",
+                3.4
+              ],
+              [
+                "bwin",
+                3.4
+              ],
+              [
+                "daznbet",
+                3.3
+              ],
+              [
+                "leovegas",
+                3.3
+              ]
+            ],
+            "AWAY": [
+              [
+                "betflag",
+                3.5
+              ],
+              [
+                "giocodigitale",
+                3.5
+              ],
+              [
+                "goldbet",
+                3.5
+              ],
+              [
+                "lottomatica",
+                3.5
+              ],
+              [
+                "planetwin365",
+                3.5
+              ],
+              [
+                "eurobet",
+                3.45
+              ],
+              [
+                "bwin",
+                3.4
+              ],
+              [
+                "pokerstars",
+                3.4
+              ],
+              [
+                "sisal",
+                3.4
+              ],
+              [
+                "snai",
+                3.4
+              ],
+              [
+                "stanleybet",
+                3.35
+              ],
+              [
+                "admiralbet",
+                3.3
+              ],
+              [
+                "betsson",
+                3.3
+              ],
+              [
+                "bgame",
+                3.3
+              ],
+              [
+                "codere",
+                3.3
+              ],
+              [
+                "domusbet",
+                3.3
+              ],
+              [
+                "marathonbet",
+                3.3
+              ],
+              [
+                "netwin",
+                3.3
+              ],
+              [
+                "perlaplay",
+                3.3
+              ],
+              [
+                "sportbet",
+                3.3
+              ],
+              [
+                "starcasino",
+                3.3
+              ],
+              [
+                "starvegas",
+                3.3
+              ],
+              [
+                "sunbet",
+                3.3
+              ],
+              [
+                "totosi",
+                3.3
+              ],
+              [
+                "vincitu",
+                3.3
+              ],
+              [
+                "williamhill",
+                3.3
+              ],
+              [
+                "888sport",
+                3.25
+              ],
+              [
+                "888sport_it",
+                3.25
+              ],
+              [
+                "leovegas",
+                3.15
+              ],
+              [
+                "daznbet",
+                3.1
+              ]
+            ]
+          }
+        },
+        "ou|1.5": {
+          "miei": {
+            "snai": {
+              "quote": {
+                "UNDER": 4,
+                "OVER": 1.18
+              },
+              "aggiornato": "2026-12-22T12:54:13.454743+00:00"
+            },
+            "goldbet": {
+              "quote": {
+                "UNDER": 4.4,
+                "OVER": 1.16
+              },
+              "aggiornato": "2026-12-22T12:54:17.065677+00:00"
+            },
+            "daznbet": {
+              "quote": {
+                "UNDER": 4.15,
+                "OVER": 1.18
+              },
+              "aggiornato": "2026-12-22T12:54:24.082353+00:00"
+            }
+          },
+          "prob": {
+            "UNDER": 0.2107,
+            "OVER": 0.7893
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 4.25,
+              "n": 79
+            },
+            "OVER": {
+              "quota": 1.18,
+              "n": 79
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "stanleybet",
+                4.6
+              ],
+              [
+                "betflag",
+                4.4
+              ],
+              [
+                "goldbet",
+                4.4
+              ],
+              [
+                "lottomatica",
+                4.4
+              ],
+              [
+                "planetwin365",
+                4.4
+              ],
+              [
+                "giocodigitale",
+                4.33
+              ],
+              [
+                "totosi",
+                4.3
+              ],
+              [
+                "888sport",
+                4.25
+              ],
+              [
+                "888sport_it",
+                4.25
+              ],
+              [
+                "betsson",
+                4.25
+              ],
+              [
+                "netwin",
+                4.25
+              ],
+              [
+                "starcasino",
+                4.25
+              ],
+              [
+                "bgame",
+                4.2
+              ],
+              [
+                "bwin",
+                4.2
+              ],
+              [
+                "codere",
+                4.2
+              ],
+              [
+                "eurobet",
+                4.2
+              ],
+              [
+                "leovegas",
+                4.2
+              ],
+              [
+                "marathonbet",
+                4.2
+              ],
+              [
+                "perlaplay",
+                4.2
+              ],
+              [
+                "sunbet",
+                4.2
+              ],
+              [
+                "williamhill",
+                4.2
+              ],
+              [
+                "admiralbet",
+                4.15
+              ],
+              [
+                "daznbet",
+                4.15
+              ],
+              [
+                "starvegas",
+                4.15
+              ],
+              [
+                "vincitu",
+                4.15
+              ],
+              [
+                "domusbet",
+                4.1
+              ],
+              [
+                "sportbet",
+                4.1
+              ],
+              [
+                "pokerstars",
+                4
+              ],
+              [
+                "sisal",
+                4
+              ],
+              [
+                "snai",
+                4
+              ]
+            ],
+            "OVER": [
+              [
+                "admiralbet",
+                1.18
+              ],
+              [
+                "betsson",
+                1.18
+              ],
+              [
+                "bgame",
+                1.18
+              ],
+              [
+                "bwin",
+                1.18
+              ],
+              [
+                "codere",
+                1.18
+              ],
+              [
+                "daznbet",
+                1.18
+              ],
+              [
+                "giocodigitale",
+                1.18
+              ],
+              [
+                "marathonbet",
+                1.18
+              ],
+              [
+                "netwin",
+                1.18
+              ],
+              [
+                "perlaplay",
+                1.18
+              ],
+              [
+                "pokerstars",
+                1.18
+              ],
+              [
+                "sisal",
+                1.18
+              ],
+              [
+                "snai",
+                1.18
+              ],
+              [
+                "starcasino",
+                1.18
+              ],
+              [
+                "starvegas",
+                1.18
+              ],
+              [
+                "sunbet",
+                1.18
+              ],
+              [
+                "totosi",
+                1.18
+              ],
+              [
+                "williamhill",
+                1.18
+              ],
+              [
+                "888sport",
+                1.17
+              ],
+              [
+                "888sport_it",
+                1.17
+              ],
+              [
+                "domusbet",
+                1.17
+              ],
+              [
+                "sportbet",
+                1.17
+              ],
+              [
+                "stanleybet",
+                1.17
+              ],
+              [
+                "vincitu",
+                1.17
+              ],
+              [
+                "betflag",
+                1.16
+              ],
+              [
+                "eurobet",
+                1.16
+              ],
+              [
+                "goldbet",
+                1.16
+              ],
+              [
+                "lottomatica",
+                1.16
+              ],
+              [
+                "planetwin365",
+                1.16
+              ],
+              [
+                "leovegas",
+                1.15
+              ]
+            ]
+          }
+        },
+        "ou|2.5": {
+          "miei": {
+            "snai": {
+              "quote": {
+                "UNDER": 2.2,
+                "OVER": 1.57
+              },
+              "aggiornato": "2026-12-22T12:54:13.454743+00:00"
+            },
+            "goldbet": {
+              "quote": {
+                "UNDER": 2.15,
+                "OVER": 1.6
+              },
+              "aggiornato": "2026-12-22T12:54:17.065677+00:00"
+            },
+            "daznbet": {
+              "quote": {
+                "UNDER": 2.15,
+                "OVER": 1.6
+              },
+              "aggiornato": "2026-12-22T12:54:24.082353+00:00"
+            }
+          },
+          "prob": {
+            "UNDER": 0.4317,
+            "OVER": 0.5683
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 2.14,
+              "n": 82
+            },
+            "OVER": {
+              "quota": 1.61,
+              "n": 82
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "stanleybet",
+                2.23
+              ],
+              [
+                "pokerstars",
+                2.2
+              ],
+              [
+                "sisal",
+                2.2
+              ],
+              [
+                "snai",
+                2.2
+              ],
+              [
+                "betsson",
+                2.18
+              ],
+              [
+                "netwin",
+                2.18
+              ],
+              [
+                "starcasino",
+                2.18
+              ],
+              [
+                "totosi",
+                2.18
+              ],
+              [
+                "bgame",
+                2.16
+              ],
+              [
+                "codere",
+                2.16
+              ],
+              [
+                "marathonbet",
+                2.16
+              ],
+              [
+                "perlaplay",
+                2.16
+              ],
+              [
+                "sunbet",
+                2.16
+              ],
+              [
+                "williamhill",
+                2.16
+              ],
+              [
+                "admiralbet",
+                2.15
+              ],
+              [
+                "betflag",
+                2.15
+              ],
+              [
+                "daznbet",
+                2.15
+              ],
+              [
+                "eurobet",
+                2.15
+              ],
+              [
+                "giocodigitale",
+                2.15
+              ],
+              [
+                "goldbet",
+                2.15
+              ],
+              [
+                "lottomatica",
+                2.15
+              ],
+              [
+                "planetwin365",
+                2.15
+              ],
+              [
+                "starvegas",
+                2.15
+              ],
+              [
+                "vincitu",
+                2.15
+              ],
+              [
+                "domusbet",
+                2.14
+              ],
+              [
+                "sportbet",
+                2.14
+              ],
+              [
+                "888sport",
+                2.1
+              ],
+              [
+                "888sport_it",
+                2.1
+              ],
+              [
+                "bwin",
+                2.1
+              ],
+              [
+                "leovegas",
+                2.07
+              ]
+            ],
+            "OVER": [
+              [
+                "888sport",
+                1.62
+              ],
+              [
+                "888sport_it",
+                1.62
+              ],
+              [
+                "betsson",
+                1.61
+              ],
+              [
+                "giocodigitale",
+                1.61
+              ],
+              [
+                "leovegas",
+                1.61
+              ],
+              [
+                "netwin",
+                1.61
+              ],
+              [
+                "starcasino",
+                1.61
+              ],
+              [
+                "totosi",
+                1.61
+              ],
+              [
+                "admiralbet",
+                1.6
+              ],
+              [
+                "betflag",
+                1.6
+              ],
+              [
+                "bwin",
+                1.6
+              ],
+              [
+                "daznbet",
+                1.6
+              ],
+              [
+                "goldbet",
+                1.6
+              ],
+              [
+                "lottomatica",
+                1.6
+              ],
+              [
+                "planetwin365",
+                1.6
+              ],
+              [
+                "starvegas",
+                1.6
+              ],
+              [
+                "bgame",
+                1.59
+              ],
+              [
+                "codere",
+                1.59
+              ],
+              [
+                "marathonbet",
+                1.59
+              ],
+              [
+                "perlaplay",
+                1.59
+              ],
+              [
+                "sunbet",
+                1.59
+              ],
+              [
+                "williamhill",
+                1.59
+              ],
+              [
+                "domusbet",
+                1.58
+              ],
+              [
+                "eurobet",
+                1.58
+              ],
+              [
+                "sportbet",
+                1.58
+              ],
+              [
+                "pokerstars",
+                1.57
+              ],
+              [
+                "sisal",
+                1.57
+              ],
+              [
+                "snai",
+                1.57
+              ],
+              [
+                "vincitu",
+                1.57
+              ],
+              [
+                "stanleybet",
+                1.56
+              ]
+            ]
+          }
+        },
+        "ou|3.5": {
+          "miei": {
+            "snai": {
+              "quote": {
+                "UNDER": 1.45,
+                "OVER": 2.4
+              },
+              "aggiornato": "2026-12-22T12:54:13.454743+00:00"
+            },
+            "goldbet": {
+              "quote": {
+                "UNDER": 1.43,
+                "OVER": 2.5
+              },
+              "aggiornato": "2026-12-22T12:54:17.065677+00:00"
+            },
+            "daznbet": {
+              "quote": {
+                "UNDER": 1.48,
+                "OVER": 2.4
+              },
+              "aggiornato": "2026-12-22T12:54:24.082353+00:00"
+            }
+          },
+          "prob": {
+            "UNDER": 0.6443,
+            "OVER": 0.3557
+          },
+          "fonteProb": "Pinnacle",
+          "mediana": {
+            "UNDER": {
+              "quota": 1.43,
+              "n": 79
+            },
+            "OVER": {
+              "quota": 2.55,
+              "n": 79
+            }
+          },
+          "italiani": {
+            "UNDER": [
+              [
+                "stanleybet",
+                1.52
+              ],
+              [
+                "betsson",
+                1.49
+              ],
+              [
+                "netwin",
+                1.49
+              ],
+              [
+                "starcasino",
+                1.49
+              ],
+              [
+                "totosi",
+                1.49
+              ],
+              [
+                "admiralbet",
+                1.48
+              ],
+              [
+                "bgame",
+                1.48
+              ],
+              [
+                "codere",
+                1.48
+              ],
+              [
+                "daznbet",
+                1.48
+              ],
+              [
+                "marathonbet",
+                1.48
+              ],
+              [
+                "perlaplay",
+                1.48
+              ],
+              [
+                "starvegas",
+                1.48
+              ],
+              [
+                "sunbet",
+                1.48
+              ],
+              [
+                "williamhill",
+                1.48
+              ],
+              [
+                "domusbet",
+                1.47
+              ],
+              [
+                "giocodigitale",
+                1.47
+              ],
+              [
+                "sportbet",
+                1.47
+              ],
+              [
+                "vincitu",
+                1.47
+              ],
+              [
+                "bwin",
+                1.46
+              ],
+              [
+                "eurobet",
+                1.45
+              ],
+              [
+                "pokerstars",
+                1.45
+              ],
+              [
+                "sisal",
+                1.45
+              ],
+              [
+                "snai",
+                1.45
+              ],
+              [
+                "betflag",
+                1.43
+              ],
+              [
+                "goldbet",
+                1.43
+              ],
+              [
+                "lottomatica",
+                1.43
+              ],
+              [
+                "planetwin365",
+                1.43
+              ],
+              [
+                "888sport",
+                1.42
+              ],
+              [
+                "888sport_it",
+                1.42
+              ],
+              [
+                "leovegas",
+                1.4
+              ]
+            ],
+            "OVER": [
+              [
+                "888sport",
+                2.6
+              ],
+              [
+                "888sport_it",
+                2.6
+              ],
+              [
+                "leovegas",
+                2.55
+              ],
+              [
+                "betflag",
+                2.5
+              ],
+              [
+                "giocodigitale",
+                2.5
+              ],
+              [
+                "goldbet",
+                2.5
+              ],
+              [
+                "lottomatica",
+                2.5
+              ],
+              [
+                "planetwin365",
+                2.5
+              ],
+              [
+                "betsson",
+                2.45
+              ],
+              [
+                "bwin",
+                2.45
+              ],
+              [
+                "eurobet",
+                2.45
+              ],
+              [
+                "netwin",
+                2.45
+              ],
+              [
+                "starcasino",
+                2.45
+              ],
+              [
+                "totosi",
+                2.45
+              ],
+              [
+                "bgame",
+                2.42
+              ],
+              [
+                "codere",
+                2.42
+              ],
+              [
+                "marathonbet",
+                2.42
+              ],
+              [
+                "perlaplay",
+                2.42
+              ],
+              [
+                "sunbet",
+                2.42
+              ],
+              [
+                "williamhill",
+                2.42
+              ],
+              [
+                "admiralbet",
+                2.4
+              ],
+              [
+                "daznbet",
+                2.4
+              ],
+              [
+                "pokerstars",
+                2.4
+              ],
+              [
+                "sisal",
+                2.4
+              ],
+              [
+                "snai",
+                2.4
+              ],
+              [
+                "starvegas",
+                2.4
+              ],
+              [
+                "domusbet",
+                2.39
+              ],
+              [
+                "sportbet",
+                2.39
+              ],
+              [
+                "vincitu",
+                2.37
+              ],
+              [
+                "stanleybet",
+                2.33
+              ]
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "completamento": {
+    "alle": "2026-12-22T13:56:31+01:00",
+    "partite": 3,
+    "completate": 3,
+    "richieste": 1
+  }
+}
