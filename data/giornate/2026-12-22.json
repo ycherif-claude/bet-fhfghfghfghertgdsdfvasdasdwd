@@ -929,9 +929,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "in_revisione",
+      "motivoStato": "in revisione: quota 1,81 sotto la minima 1,83",
+      "oraUltimoControllo": "2026-12-22T19:05:33+01:00",
       "esito": null,
       "prova": true
     },
@@ -1010,9 +1010,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "formazioni non uscite: valutata sui dati del mattino; quote non controllate (mercato senza quote nella fonte gratuita)",
+      "oraUltimoControllo": "2026-12-22T19:05:33+01:00",
       "esito": null,
       "prova": true
     },
@@ -1051,9 +1051,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,83 sotto la minima 1,89",
+      "oraUltimoControllo": "2026-12-22T19:05:33+01:00",
       "esito": null,
       "prova": true
     },
@@ -1175,9 +1175,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "in_revisione",
+      "motivoStato": "in revisione: quota 2,00 sotto la minima 2,11",
+      "oraUltimoControllo": "2026-12-22T19:05:33+01:00",
       "esito": null,
       "prova": true
     }
@@ -1367,7 +1367,13 @@
               1.34
             ]
           ],
-          "probModelloTarato": null
+          "probModelloTarato": null,
+          "chiusura": {
+            "quota": 1.47,
+            "prob": 0.6447775398524863,
+            "alle": "2026-12-22T19:05:33+01:00",
+            "minutiPrima": 39
+          }
         },
         {
           "sport": "calcio",
@@ -1404,7 +1410,13 @@
               "winamax",
               1.42
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.47,
+            "prob": 0.6604624299986004,
+            "alle": "2026-12-22T19:05:33+01:00",
+            "minutiPrima": 39
+          }
         },
         {
           "sport": "basket",
@@ -1859,7 +1871,13 @@
                 1.34
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6447775398524863,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "calcio",
@@ -1896,7 +1914,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           }
         ],
         "quota": 2.04,
@@ -2323,7 +2347,13 @@
                 1.34
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6447775398524863,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "basket",
@@ -2414,7 +2444,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "basket",
@@ -2643,7 +2679,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "basket",
@@ -2878,7 +2920,13 @@
                 1.34
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6447775398524863,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "pallavolo",
@@ -2967,7 +3015,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "pallavolo",
@@ -3056,7 +3110,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "pallavolo",
@@ -3293,7 +3353,13 @@
                 1.34
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6447775398524863,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "calcio",
@@ -3330,7 +3396,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           }
         ],
         "quota": 2.04,
@@ -3757,7 +3829,13 @@
                 1.34
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6447775398524863,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "basket",
@@ -3848,7 +3926,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "basket",
@@ -4077,7 +4161,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "basket",
@@ -4312,7 +4402,13 @@
                 1.34
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6447775398524863,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "pallavolo",
@@ -4401,7 +4497,13 @@
                 "winamax",
                 1.42
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.47,
+              "prob": 0.6604624299986004,
+              "alle": "2026-12-22T19:05:33+01:00",
+              "minutiPrima": 39
+            }
           },
           {
             "sport": "pallavolo",
