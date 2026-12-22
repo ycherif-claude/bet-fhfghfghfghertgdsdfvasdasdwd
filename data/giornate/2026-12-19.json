@@ -1222,7 +1222,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": false
         },
         {
@@ -1237,7 +1237,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         }
       ]
@@ -1261,7 +1261,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         }
       ]
@@ -1285,7 +1285,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         }
       ]
@@ -2076,8 +2076,9 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
-      "prova": true
+      "esito": "persa",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-12-19-burgos-cf-girona-fc-1x2-1",
@@ -2197,8 +2198,9 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
-      "prova": true
+      "esito": "vinta",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-12-19-empoli-sampdoria-1x2-1",
@@ -2477,8 +2479,9 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
-      "prova": true
+      "esito": "persa",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-12-19-charleroi-genk-under-over-2-5-under-2-5",
@@ -2517,8 +2520,9 @@
       "stato": "in_revisione",
       "motivoStato": "in revisione: quota 2,12 sotto la minima 2,27 (controllo non eseguito prima dell'inizio)",
       "oraUltimoControllo": "2026-12-19T22:43:44+01:00",
-      "esito": null,
-      "prova": true
+      "esito": "persa",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-12-19-lommel-sk-raal-la-louviere-1x2-1",
@@ -2557,8 +2561,9 @@
       "stato": "in_revisione",
       "motivoStato": "in revisione: quota 2,50 sotto la minima 2,66 (controllo non eseguito prima dell'inizio)",
       "oraUltimoControllo": "2026-12-19T22:43:44+01:00",
-      "esito": null,
-      "prova": true
+      "esito": "persa",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "nba-2026-12-19-dallas-mavericks-chicago-bulls-totale-punti-228-5-over-228-5",
@@ -2762,8 +2767,9 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
-      "prova": true
+      "esito": "vinta",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-12-19-arouca-casa-pia-1x2-1",
@@ -2904,7 +2910,7 @@
           "quotaBet365": null,
           "probMercato": 0.6821,
           "probModello": 0.7303930337345564,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.7423
         },
         {
@@ -2919,7 +2925,7 @@
           "quotaBet365": null,
           "probMercato": 0.64,
           "probModello": 0.6115518558150036,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6739
         },
         {
@@ -4095,7 +4101,7 @@
           "quotaBet365": null,
           "probMercato": 0.6821,
           "probModello": 0.7303930337345564,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.7423
         },
         {
@@ -4307,7 +4313,7 @@
           "quotaBet365": null,
           "probMercato": 0.64,
           "probModello": 0.6115518558150036,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6739
         },
         {
@@ -5109,7 +5115,7 @@
           "quotaBet365": null,
           "probMercato": 0.6428,
           "probModello": 0.7181275299206853,
-          "esito": null,
+          "esito": "persa",
           "probModelloTarato": 0.735,
           "bookmaker": [
             [
@@ -5339,7 +5345,7 @@
           "quotaBet365": null,
           "probMercato": 0.6901,
           "probModello": 0.7205164150875746,
-          "esito": null,
+          "esito": "persa",
           "probModelloTarato": 0.7364,
           "bookmaker": [
             [
@@ -6502,7 +6508,7 @@
           "quotaBet365": null,
           "probMercato": 0.6821,
           "probModello": 0.7303930337345564,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.7423
         },
         {
@@ -6714,7 +6720,7 @@
           "quotaBet365": null,
           "probMercato": 0.6228,
           "probModello": 0.6902047897767727,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.7187,
           "bookmaker": [
             [
@@ -6787,7 +6793,7 @@
           "quotaBet365": null,
           "probMercato": 0.64,
           "probModello": 0.6115518558150036,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6739
         },
         {
@@ -8427,7 +8433,7 @@
           "quotaBet365": null,
           "probMercato": 0.6428,
           "probModello": 0.7181275299206853,
-          "esito": null,
+          "esito": "persa",
           "probModelloTarato": 0.735,
           "bookmaker": [
             [
@@ -8657,7 +8663,7 @@
           "quotaBet365": null,
           "probMercato": 0.6901,
           "probModello": 0.7205164150875746,
-          "esito": null,
+          "esito": "persa",
           "probModelloTarato": 0.7364,
           "bookmaker": [
             [
@@ -10244,7 +10250,7 @@
           "quotaBet365": null,
           "probMercato": 0.6821,
           "probModello": 0.7303930337345564,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.7423
         },
         {
@@ -10259,7 +10265,7 @@
           "quotaBet365": null,
           "probMercato": 0.64,
           "probModello": 0.6115518558150036,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6739
         },
         {
@@ -16626,7 +16632,7 @@
             "quotaBet365": null,
             "probMercato": 0.6821,
             "probModello": 0.7303930337345564,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.7423
           },
           {
@@ -16835,8 +16841,8 @@
         "prob": 0.46280485000000005,
         "probModello": 0.52443495,
         "valueAtteso": -0.09290249400000006,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.96
       },
       {
         "id": "Q2M4-2026-12-19",
@@ -16855,7 +16861,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           },
           {
@@ -16892,8 +16898,8 @@
         "prob": 0.46144,
         "probModello": 0.5286071600000001,
         "valueAtteso": -0.09853081600000002,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.95
       },
       {
         "id": "Q2M5-2026-12-19",
@@ -17518,7 +17524,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -17693,8 +17699,8 @@
         "prob": 0.44639476102941184,
         "probModello": 0.46369052000000005,
         "valueAtteso": -0.1250662683823529,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       },
       {
         "id": "Q2M8-2026-12-19",
@@ -18288,7 +18294,7 @@
             "quotaBet365": null,
             "probMercato": 0.6821,
             "probModello": 0.7303930337345564,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.7423
           },
           {
@@ -18497,8 +18503,8 @@
         "prob": 0.46280485000000005,
         "probModello": 0.52443495,
         "valueAtteso": -0.09290249400000006,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.96
       },
       {
         "id": "Q2P4-2026-12-19",
@@ -18517,7 +18523,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           },
           {
@@ -18634,8 +18640,8 @@
         "prob": 0.45990400000000003,
         "probModello": 0.50090987,
         "valueAtteso": -0.11514470399999999,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.92
       },
       {
         "id": "Q2P5-2026-12-19",
@@ -19191,7 +19197,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -19366,8 +19372,8 @@
         "prob": 0.44639476102941184,
         "probModello": 0.46369052000000005,
         "valueAtteso": -0.1250662683823529,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "modello": [
@@ -19686,7 +19692,7 @@
             "quotaBet365": null,
             "probMercato": 0.6821,
             "probModello": 0.7303930337345564,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.7423
           },
           {
@@ -19701,7 +19707,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -19727,8 +19733,8 @@
         "prob": 0.45693879000000004,
         "probModello": 0.52807222,
         "valueAtteso": -0.10439997160000003,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       },
       {
         "id": "Q2O4-2026-12-19",
@@ -19747,7 +19753,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           },
           {
@@ -19864,8 +19870,8 @@
         "prob": 0.45990400000000003,
         "probModello": 0.50090987,
         "valueAtteso": -0.11514470399999999,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.92
       },
       {
         "id": "Q2O5-2026-12-19",
@@ -20946,7 +20952,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           },
           {
@@ -21585,7 +21591,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -21760,8 +21766,8 @@
         "prob": 0.44639476102941184,
         "probModello": 0.46369052000000005,
         "valueAtteso": -0.1250662683823529,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "probabilitaConfermate": [
@@ -22294,7 +22300,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           }
         ],
@@ -22953,7 +22959,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -23516,7 +23522,7 @@
             "quotaBet365": null,
             "probMercato": 0.6543,
             "probModello": 0.5600600671347178,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6447,
             "bookmaker": [
               [
@@ -23574,8 +23580,8 @@
         "prob": 0.42882822,
         "probModello": 0.42066675000000003,
         "valueAtteso": -0.15949668880000012,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.96
       }
     ],
     "doppie": [
@@ -27184,7 +27190,7 @@
             "quotaBet365": null,
             "probMercato": 0.6821,
             "probModello": 0.7303930337345564,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.7423
           },
           {
@@ -27393,8 +27399,8 @@
         "prob": 0.46280485000000005,
         "probModello": 0.52443495,
         "valueAtteso": -0.09290249400000006,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.96
       },
       {
         "id": "Q2T4-2026-12-19",
@@ -27413,7 +27419,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           },
           {
@@ -27450,8 +27456,8 @@
         "prob": 0.46144,
         "probModello": 0.5286071600000001,
         "valueAtteso": -0.09853081600000002,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.95
       },
       {
         "id": "Q2T5-2026-12-19",
@@ -28076,7 +28082,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -28251,8 +28257,8 @@
         "prob": 0.44639476102941184,
         "probModello": 0.46369052000000005,
         "valueAtteso": -0.1250662683823529,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       },
       {
         "id": "Q2T8-2026-12-19",
@@ -29629,7 +29635,7 @@
             "quotaBet365": null,
             "probMercato": 0.6543,
             "probModello": 0.5600600671347178,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6447,
             "bookmaker": [
               [
@@ -30059,7 +30065,7 @@
             "quotaBet365": null,
             "probMercato": 0.6821,
             "probModello": 0.7303930337345564,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.7423
           },
           {
@@ -30276,7 +30282,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           },
           {
@@ -30393,8 +30399,8 @@
         "prob": 0.45990400000000003,
         "probModello": 0.50090987,
         "valueAtteso": -0.11514470399999999,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.92
       },
       {
         "id": "Q2PT5-2026-12-19",
@@ -31170,7 +31176,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -31297,8 +31303,8 @@
         "prob": 0.45017280000000004,
         "probModello": 0.49926052,
         "valueAtteso": -0.14287098879999993,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       },
       {
         "id": "Q2PT9-2026-12-19",
@@ -32782,7 +32788,7 @@
             "quotaBet365": null,
             "probMercato": 0.6821,
             "probModello": 0.7303930337345564,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.7423
           },
           {
@@ -32797,7 +32803,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -32823,8 +32829,8 @@
         "prob": 0.45693879000000004,
         "probModello": 0.52807222,
         "valueAtteso": -0.10439997160000003,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       },
       {
         "id": "Q2OT4-2026-12-19",
@@ -33821,7 +33827,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           }
         ],
@@ -33829,8 +33835,8 @@
         "prob": 0.45657600000000004,
         "probModello": 0.49457521000000004,
         "valueAtteso": -0.10803312639999996,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.95
       },
       {
         "id": "Q2OT8-2026-12-19",
@@ -35235,7 +35241,7 @@
             "quotaBet365": null,
             "probMercato": 0.64,
             "probModello": 0.6115518558150036,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6739
           },
           {
@@ -35874,7 +35880,7 @@
             "quotaBet365": null,
             "probMercato": 0.6699,
             "probModello": 0.6774627291119208,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.7114,
             "bookmaker": [
               [
@@ -36049,8 +36055,8 @@
         "prob": 0.44639476102941184,
         "probModello": 0.46369052000000005,
         "valueAtteso": -0.1250662683823529,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       },
       {
         "id": "Q2CT5-2026-12-19",
@@ -36782,7 +36788,7 @@
             "quotaBet365": null,
             "probMercato": 0.6543,
             "probModello": 0.5600600671347178,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6447,
             "bookmaker": [
               [
@@ -37056,7 +37062,7 @@
           "prob": 0.8196,
           "limite": 0.8036,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "idPartita": "calcio-2026-12-19-cercle-brugge-waregem",
@@ -37072,7 +37078,7 @@
           "prob": 0.8207,
           "limite": 0.8105,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         }
       ],
       "quota": 1.5,
@@ -37080,8 +37086,8 @@
       "quotaDaVerificare": true,
       "prova": true,
       "etichetta": "PROVA – non giocare",
-      "esito": null,
-      "quotaFinale": null
+      "esito": "vinta",
+      "quotaFinale": 1.5
     },
     {
       "id": "sp-2026-12-19-1fisgfp",

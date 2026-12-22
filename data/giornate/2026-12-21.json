@@ -822,7 +822,7 @@
           "fonteConsenso": "mediana di 104 bookmaker",
           "probMercato": 0.8128,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         },
         {
@@ -837,7 +837,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "persa",
           "migliore": false
         }
       ]
@@ -861,7 +861,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         }
       ]
@@ -1647,7 +1647,7 @@
           "quotaBet365": null,
           "probMercato": 0.7151,
           "probModello": 0.6761693793966925,
-          "esito": null,
+          "esito": "persa",
           "probModelloTarato": 0.711,
           "bookmaker": [
             [
@@ -1756,7 +1756,7 @@
           "quotaBet365": null,
           "probMercato": 0.7131,
           "probModello": 0.5226708066045039,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6239,
           "bookmaker": [
             [
@@ -1945,7 +1945,7 @@
           "quotaBet365": null,
           "probMercato": 0.7062086622573075,
           "probModello": 0.6344552948988464,
-          "esito": null,
+          "esito": "vinta",
           "bookmaker": [
             [
               "winamax",
@@ -2106,7 +2106,7 @@
           "quotaBet365": null,
           "probMercato": 0.677659814772984,
           "probModello": 0.6561596697647936,
-          "esito": null,
+          "esito": "persa",
           "bookmaker": [
             [
               "stanleybet",
@@ -2261,8 +2261,8 @@
       "quotaConBonus": 4.96,
       "prob": 0.16023702231991857,
       "valueAtteso": -0.20548005822782367,
-      "esito": null,
-      "ritorno": null,
+      "esito": "persa",
+      "ritorno": 0,
       "criterio": "probabilita"
     },
     {
@@ -2331,7 +2331,7 @@
           "quotaBet365": null,
           "probMercato": 0.7151,
           "probModello": 0.6761693793966925,
-          "esito": null,
+          "esito": "persa",
           "probModelloTarato": 0.711,
           "bookmaker": [
             [
@@ -2434,8 +2434,8 @@
       "quotaConBonus": 1.88,
       "prob": 0.46953465999999994,
       "valueAtteso": -0.11782654242550017,
-      "esito": null,
-      "ritorno": null,
+      "esito": "persa",
+      "ritorno": 0,
       "criterio": "probabilitaConfermate"
     }
   ],
@@ -2508,7 +2508,7 @@
             "quotaBet365": null,
             "probMercato": 0.7131,
             "probModello": 0.5226708066045039,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6239,
             "bookmaker": [
               [
@@ -2761,7 +2761,7 @@
             "quotaBet365": null,
             "probMercato": 0.7131,
             "probModello": 0.5226708066045039,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6239,
             "bookmaker": [
               [
@@ -3014,7 +3014,7 @@
             "quotaBet365": null,
             "probMercato": 0.677659814772984,
             "probModello": 0.6561596697647936,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "stanleybet",
@@ -3168,8 +3168,8 @@
         "prob": 0.4449514343799413,
         "probModello": 0.42969324,
         "valueAtteso": -0.13421349898351032,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "confermate": [
@@ -3239,7 +3239,7 @@
             "quotaBet365": null,
             "probMercato": 0.677659814772984,
             "probModello": 0.6561596697647936,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "stanleybet",
@@ -3393,8 +3393,8 @@
         "prob": 0.4449514343799413,
         "probModello": 0.42969324,
         "valueAtteso": -0.13421349898351032,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "probabilitaConfermate": [
@@ -3464,7 +3464,7 @@
             "quotaBet365": null,
             "probMercato": 0.677659814772984,
             "probModello": 0.6561596697647936,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "stanleybet",
@@ -3618,8 +3618,8 @@
         "prob": 0.4449514343799413,
         "probModello": 0.42969324,
         "valueAtteso": -0.13421349898351032,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "doppie": [
@@ -3689,7 +3689,7 @@
             "quotaBet365": null,
             "probMercato": 0.7151,
             "probModello": 0.6761693793966925,
-            "esito": null,
+            "esito": "persa",
             "probModelloTarato": 0.711,
             "bookmaker": [
               [
@@ -3793,8 +3793,8 @@
         "prob": 0.46953465999999994,
         "probModello": 0.4712507999999999,
         "valueAtteso": -0.11782654242550017,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "triple": [],
@@ -3867,7 +3867,7 @@
             "quotaBet365": null,
             "probMercato": 0.7131,
             "probModello": 0.5226708066045039,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6239,
             "bookmaker": [
               [
@@ -4120,7 +4120,7 @@
             "quotaBet365": null,
             "probMercato": 0.7131,
             "probModello": 0.5226708066045039,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6239,
             "bookmaker": [
               [
@@ -4373,7 +4373,7 @@
             "quotaBet365": null,
             "probMercato": 0.677659814772984,
             "probModello": 0.6561596697647936,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "stanleybet",
@@ -4527,8 +4527,8 @@
         "prob": 0.4449514343799413,
         "probModello": 0.42969324,
         "valueAtteso": -0.13421349898351032,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "confermateTutte": [
@@ -4598,7 +4598,7 @@
             "quotaBet365": null,
             "probMercato": 0.677659814772984,
             "probModello": 0.6561596697647936,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "stanleybet",
@@ -4752,8 +4752,8 @@
         "prob": 0.4449514343799413,
         "probModello": 0.42969324,
         "valueAtteso": -0.13421349898351032,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ]
   },
