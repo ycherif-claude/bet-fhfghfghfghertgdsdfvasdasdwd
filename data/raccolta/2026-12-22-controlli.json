@@ -12,7 +12,7 @@
     },
     "basket-2026-12-22-fc-bayern-munchen-olympiacos-handicap-piu-6-5-trasferta": {
       "esito": "revisione",
-      "motivo": "in revisione: quota 1,81 sotto la minima 1,83",
+      "motivo": "in revisione: quota 1,81 sotto la minima 1,83 (controllo non eseguito prima dell'inizio)",
       "problemi": [
         {
           "tipo": "quota",
@@ -20,7 +20,9 @@
         }
       ],
       "dettagli": [],
-      "alle": "2026-12-22T19:05:33+01:00"
+      "alle": "2026-12-22T23:56:58+01:00",
+      "regola": true,
+      "tardi": true
     },
     "calcio-2026-12-22-braga-academico-de-viseu-cartellini-under-over-5-5-over-5-5": {
       "esito": "confermata",
@@ -47,7 +49,7 @@
     },
     "pallavolo-2026-12-22-chks-chelm-mks-slepsk-suwalki-handicap-set-piu-1-5-trasferta": {
       "esito": "revisione",
-      "motivo": "in revisione: quota 2,00 sotto la minima 2,11",
+      "motivo": "in revisione: quota 2,00 sotto la minima 2,11 (controllo non eseguito prima dell'inizio)",
       "problemi": [
         {
           "tipo": "quota",
@@ -55,7 +57,44 @@
         }
       ],
       "dettagli": [],
-      "alle": "2026-12-22T19:05:33+01:00"
+      "alle": "2026-12-22T23:56:58+01:00",
+      "regola": true,
+      "tardi": true
+    },
+    "M-basket-2026-12-22-fc-bayern-munchen-olympiacos-handicap-piu-6-5-trasferta+basket-2026-12-22-virtus-segafredo-bologna-real-madrid-vincente-virtus-segafredo-bologna#1": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-22T23:56:58+01:00"
+    },
+    "basket-2026-12-22-virtus-segafredo-bologna-real-madrid-vincente-virtus-segafredo-bologna": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-22T23:56:58+01:00"
+    },
+    "calcio-2026-12-22-mansfield-town-leyton-orient-under-over-2-5-under-2-5": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-22T23:56:58+01:00"
+    },
+    "M-nba-2026-12-22-golden-state-warriors-dallas-mavericks-vincente-dallas-mavericks+nba-2026-12-22-washington-wizards-toronto-raptors-totale-punti-220-5-over-220-5#1": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 1,83",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 1,83"
+      ],
+      "alle": "2026-12-22T23:56:58+01:00"
+    },
+    "nba-2026-12-22-washington-wizards-toronto-raptors-totale-punti-220-5-over-220-5": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 1,83 ≥ minima 1,81",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 1,83 ≥ minima 1,81"
+      ],
+      "alle": "2026-12-22T23:56:58+01:00"
     }
   },
   "claude": {
