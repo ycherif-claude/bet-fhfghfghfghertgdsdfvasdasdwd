@@ -571,7 +571,7 @@
           "quota": null,
           "probMercato": null,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": false
         },
         {
@@ -593,7 +593,7 @@
           "fonteConsenso": "mediana di 99 bookmaker",
           "probMercato": 0.8153,
           "giocabile": false,
-          "esito": null,
+          "esito": "vinta",
           "migliore": true
         }
       ]
@@ -629,7 +629,7 @@
       "stato": "confermata",
       "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,63 · giocatori chiave non indicati dal giro del mattino; quota 1,83",
       "oraUltimoControllo": "2026-12-23T04:01:42+01:00",
-      "esito": null,
+      "esito": "persa",
       "gambe": [
         {
           "id": "nba-2026-12-22-golden-state-warriors-dallas-mavericks-vincente-dallas-mavericks",
@@ -665,7 +665,7 @@
           "stato": "in_attesa",
           "motivoStato": null,
           "oraUltimoControllo": null,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "id": "nba-2026-12-22-washington-wizards-toronto-raptors-totale-punti-220-5-over-220-5",
@@ -701,7 +701,7 @@
           "stato": "in_attesa",
           "motivoStato": null,
           "oraUltimoControllo": null,
-          "esito": null
+          "esito": "persa"
         }
       ],
       "prova": true
@@ -735,7 +735,7 @@
       "stato": "confermata",
       "motivoStato": "quota 1,81",
       "oraUltimoControllo": "2026-12-22T23:56:58+01:00",
-      "esito": null,
+      "esito": "vinta",
       "gambe": [
         {
           "id": "basket-2026-12-22-fc-bayern-munchen-olympiacos-handicap-piu-6-5-trasferta",
@@ -771,7 +771,7 @@
           "stato": "in_attesa",
           "motivoStato": null,
           "oraUltimoControllo": null,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "id": "basket-2026-12-22-virtus-segafredo-bologna-real-madrid-vincente-virtus-segafredo-bologna",
@@ -807,7 +807,7 @@
           "stato": "in_attesa",
           "motivoStato": null,
           "oraUltimoControllo": null,
-          "esito": null
+          "esito": "vinta"
         }
       ],
       "prova": true
@@ -850,7 +850,7 @@
       "stato": "annullata",
       "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,63 sotto la minima 2,10",
       "oraUltimoControllo": "2026-12-23T04:01:42+01:00",
-      "esito": null,
+      "esito": "vinta",
       "prova": true
     },
     {
@@ -891,7 +891,7 @@
       "stato": "confermata",
       "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,83 ≥ minima 1,81",
       "oraUltimoControllo": "2026-12-23T04:01:42+01:00",
-      "esito": null,
+      "esito": "persa",
       "prova": true
     },
     {
@@ -932,7 +932,7 @@
       "stato": "in_revisione",
       "motivoStato": "in revisione: quota 1,81 sotto la minima 1,83 (controllo non eseguito prima dell'inizio)",
       "oraUltimoControllo": "2026-12-22T23:56:58+01:00",
-      "esito": null,
+      "esito": "vinta",
       "prova": true
     },
     {
@@ -973,7 +973,7 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
+      "esito": "vinta",
       "prova": true
     },
     {
@@ -1054,7 +1054,7 @@
       "stato": "annullata",
       "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,83 sotto la minima 1,89",
       "oraUltimoControllo": "2026-12-22T19:05:33+01:00",
-      "esito": null,
+      "esito": "persa",
       "prova": true
     },
     {
@@ -1095,7 +1095,7 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
+      "esito": "vinta",
       "prova": true
     },
     {
@@ -1135,7 +1135,7 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
+      "esito": "vinta",
       "prova": true
     },
     {
@@ -1178,7 +1178,7 @@
       "stato": "in_revisione",
       "motivoStato": "in revisione: quota 2,00 sotto la minima 2,11 (controllo non eseguito prima dell'inizio)",
       "oraUltimoControllo": "2026-12-22T23:56:58+01:00",
-      "esito": null,
+      "esito": "persa",
       "prova": true
     }
   ],
@@ -1200,7 +1200,7 @@
           "quotaBet365": null,
           "probMercato": 0.6824324324324323,
           "probModello": 0.5923164461265525,
-          "esito": null,
+          "esito": "vinta",
           "bookmaker": [
             [
               "bwin",
@@ -1387,7 +1387,7 @@
           "quotaBet365": null,
           "probMercato": 0.6634,
           "probModello": 0.5711115474847528,
-          "esito": null,
+          "esito": "vinta",
           "probModelloTarato": 0.6505,
           "bookmaker": [
             [
@@ -1430,7 +1430,7 @@
           "quotaBet365": null,
           "probMercato": 0.6903440621531631,
           "probModello": 0.8510208020732545,
-          "esito": null,
+          "esito": "vinta",
           "bookmaker": [
             [
               "fastbet",
@@ -1471,7 +1471,7 @@
           "quotaBet365": null,
           "probMercato": 0.6507899080405565,
           "probModello": 0.5490545557552111,
-          "esito": null,
+          "esito": "persa",
           "bookmaker": [
             [
               "bwin",
@@ -1648,7 +1648,7 @@
           "quotaBet365": null,
           "probMercato": 0.647605083088954,
           "probModello": 0.6869314276434617,
-          "esito": null,
+          "esito": "vinta",
           "bookmaker": [
             [
               "marathonbet",
@@ -1679,8 +1679,8 @@
       "quotaConBonus": 6.16,
       "prob": 0.13172001690733395,
       "valueAtteso": -0.18829779832752613,
-      "esito": null,
-      "ritorno": null,
+      "esito": "persa",
+      "ritorno": 0,
       "criterio": "probabilita"
     }
   ],
@@ -1704,7 +1704,7 @@
             "quotaBet365": null,
             "probMercato": 0.6824324324324323,
             "probModello": 0.5923164461265525,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "bwin",
@@ -1891,7 +1891,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -1927,8 +1927,8 @@
         "prob": 0.4527256756756756,
         "probModello": 0.38530184820532243,
         "valueAtteso": -0.07426653837837849,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2.04
       },
       {
         "id": "Q2M2-2026-12-22",
@@ -1947,7 +1947,7 @@
             "quotaBet365": null,
             "probMercato": 0.6903440621531631,
             "probModello": 0.8510208020732545,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "fastbet",
@@ -1988,7 +1988,7 @@
             "quotaBet365": null,
             "probMercato": 0.6507899080405565,
             "probModello": 0.5490545557552111,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "bwin",
@@ -2158,8 +2158,8 @@
         "prob": 0.4492689487250012,
         "probModello": 0.4672568484207742,
         "valueAtteso": -0.11449090206302259,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "probabilita": [
@@ -2180,7 +2180,7 @@
             "quotaBet365": null,
             "probMercato": 0.6824324324324323,
             "probModello": 0.5923164461265525,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "bwin",
@@ -2367,7 +2367,7 @@
             "quotaBet365": null,
             "probMercato": 0.6903440621531631,
             "probModello": 0.8510208020732545,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "fastbet",
@@ -2401,8 +2401,8 @@
         "prob": 0.4711131775504694,
         "probModello": 0.5040736170637984,
         "valueAtteso": -0.09687603863575012,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.92
       },
       {
         "id": "Q2P2-2026-12-22",
@@ -2421,7 +2421,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -2464,7 +2464,7 @@
             "quotaBet365": null,
             "probMercato": 0.6507899080405565,
             "probModello": 0.5490545557552111,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "bwin",
@@ -2634,8 +2634,8 @@
         "prob": 0.4317340249941052,
         "probModello": 0.3571599885187648,
         "valueAtteso": -0.09232238585239338,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "modello": [
@@ -2656,7 +2656,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -2699,7 +2699,7 @@
             "quotaBet365": null,
             "probMercato": 0.6903440621531631,
             "probModello": 0.8510208020732545,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "fastbet",
@@ -2733,8 +2733,8 @@
         "prob": 0.4579742508324084,
         "probModello": 0.553589031748652,
         "valueAtteso": -0.10969805638179808,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.94
       },
       {
         "id": "Q2O2-2026-12-22",
@@ -2753,7 +2753,7 @@
             "quotaBet365": null,
             "probMercato": 0.6824324324324323,
             "probModello": 0.5923164461265525,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "bwin",
@@ -2940,7 +2940,7 @@
             "quotaBet365": null,
             "probMercato": 0.647605083088954,
             "probModello": 0.6869314276434617,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "marathonbet",
@@ -2970,8 +2970,8 @@
         "prob": 0.44194671210800235,
         "probModello": 0.4068807819544143,
         "valueAtteso": -0.12768557964122507,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.97
       }
     ],
     "confermate": [
@@ -2992,7 +2992,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -3035,7 +3035,7 @@
             "quotaBet365": null,
             "probMercato": 0.647605083088954,
             "probModello": 0.6869314276434617,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "marathonbet",
@@ -3065,8 +3065,8 @@
         "prob": 0.4296212121212121,
         "probModello": 0.4468488936820718,
         "valueAtteso": -0.14007018181818187,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2
       }
     ],
     "probabilitaConfermate": [
@@ -3087,7 +3087,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -3130,7 +3130,7 @@
             "quotaBet365": null,
             "probMercato": 0.647605083088954,
             "probModello": 0.6869314276434617,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "marathonbet",
@@ -3160,8 +3160,8 @@
         "prob": 0.4296212121212121,
         "probModello": 0.4468488936820718,
         "valueAtteso": -0.14007018181818187,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2
       }
     ],
     "doppie": [],
@@ -3186,7 +3186,7 @@
             "quotaBet365": null,
             "probMercato": 0.6824324324324323,
             "probModello": 0.5923164461265525,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "bwin",
@@ -3373,7 +3373,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -3409,8 +3409,8 @@
         "prob": 0.4527256756756756,
         "probModello": 0.38530184820532243,
         "valueAtteso": -0.07426653837837849,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2.04
       },
       {
         "id": "Q2T2-2026-12-22",
@@ -3429,7 +3429,7 @@
             "quotaBet365": null,
             "probMercato": 0.6903440621531631,
             "probModello": 0.8510208020732545,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "fastbet",
@@ -3470,7 +3470,7 @@
             "quotaBet365": null,
             "probMercato": 0.6507899080405565,
             "probModello": 0.5490545557552111,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "bwin",
@@ -3640,8 +3640,8 @@
         "prob": 0.4492689487250012,
         "probModello": 0.4672568484207742,
         "valueAtteso": -0.11449090206302259,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "probabilitaTutte": [
@@ -3662,7 +3662,7 @@
             "quotaBet365": null,
             "probMercato": 0.6824324324324323,
             "probModello": 0.5923164461265525,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "bwin",
@@ -3849,7 +3849,7 @@
             "quotaBet365": null,
             "probMercato": 0.6903440621531631,
             "probModello": 0.8510208020732545,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "fastbet",
@@ -3883,8 +3883,8 @@
         "prob": 0.4711131775504694,
         "probModello": 0.5040736170637984,
         "valueAtteso": -0.09687603863575012,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.92
       },
       {
         "id": "Q2PT2-2026-12-22",
@@ -3903,7 +3903,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -3946,7 +3946,7 @@
             "quotaBet365": null,
             "probMercato": 0.6507899080405565,
             "probModello": 0.5490545557552111,
-            "esito": null,
+            "esito": "persa",
             "bookmaker": [
               [
                 "bwin",
@@ -4116,8 +4116,8 @@
         "prob": 0.4317340249941052,
         "probModello": 0.3571599885187648,
         "valueAtteso": -0.09232238585239338,
-        "esito": null,
-        "ritorno": null
+        "esito": "persa",
+        "ritorno": 0
       }
     ],
     "modelloTutte": [
@@ -4138,7 +4138,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -4181,7 +4181,7 @@
             "quotaBet365": null,
             "probMercato": 0.6903440621531631,
             "probModello": 0.8510208020732545,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "fastbet",
@@ -4215,8 +4215,8 @@
         "prob": 0.4579742508324084,
         "probModello": 0.553589031748652,
         "valueAtteso": -0.10969805638179808,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.94
       },
       {
         "id": "Q2OT2-2026-12-22",
@@ -4235,7 +4235,7 @@
             "quotaBet365": null,
             "probMercato": 0.6824324324324323,
             "probModello": 0.5923164461265525,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "bwin",
@@ -4422,7 +4422,7 @@
             "quotaBet365": null,
             "probMercato": 0.647605083088954,
             "probModello": 0.6869314276434617,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "marathonbet",
@@ -4452,8 +4452,8 @@
         "prob": 0.44194671210800235,
         "probModello": 0.4068807819544143,
         "valueAtteso": -0.12768557964122507,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 1.97
       }
     ],
     "confermateTutte": [
@@ -4474,7 +4474,7 @@
             "quotaBet365": null,
             "probMercato": 0.6634,
             "probModello": 0.5711115474847528,
-            "esito": null,
+            "esito": "vinta",
             "probModelloTarato": 0.6505,
             "bookmaker": [
               [
@@ -4517,7 +4517,7 @@
             "quotaBet365": null,
             "probMercato": 0.647605083088954,
             "probModello": 0.6869314276434617,
-            "esito": null,
+            "esito": "vinta",
             "bookmaker": [
               [
                 "marathonbet",
@@ -4547,8 +4547,8 @@
         "prob": 0.4296212121212121,
         "probModello": 0.4468488936820718,
         "valueAtteso": -0.14007018181818187,
-        "esito": null,
-        "ritorno": null
+        "esito": "vinta",
+        "ritorno": 2
       }
     ]
   },
