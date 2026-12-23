@@ -95,6 +95,36 @@
         "quota 1,83 ≥ minima 1,81"
       ],
       "alle": "2026-12-22T23:56:58+01:00"
+    },
+    "nba-2026-12-22-oklahoma-city-thunder-detroit-pistons-totale-punti-218-5-over-218-5": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-23T04:01:42+01:00"
+    },
+    "M-nba-2026-12-22-golden-state-warriors-dallas-mavericks-vincente-dallas-mavericks+nba-2026-12-22-washington-wizards-toronto-raptors-totale-punti-220-5-over-220-5#0": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 1,63",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 1,63"
+      ],
+      "alle": "2026-12-23T04:01:42+01:00"
+    },
+    "nba-2026-12-22-golden-state-warriors-dallas-mavericks-vincente-dallas-mavericks": {
+      "esito": "annullata",
+      "motivo": "regola automatica (troppo tardi per Claude): quota 1,63 sotto la minima 2,10",
+      "problemi": [
+        {
+          "tipo": "quota",
+          "testo": "quota 1,63 sotto la minima 2,10"
+        }
+      ],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino"
+      ],
+      "alle": "2026-12-23T04:01:42+01:00",
+      "regola": true
     }
   },
   "claude": {

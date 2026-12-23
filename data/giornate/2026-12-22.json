@@ -626,9 +626,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,63 · giocatori chiave non indicati dal giro del mattino; quota 1,83",
+      "oraUltimoControllo": "2026-12-23T04:01:42+01:00",
       "esito": null,
       "gambe": [
         {
@@ -847,9 +847,9 @@
           "motivo": "tetto giornaliero"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,63 sotto la minima 2,10",
+      "oraUltimoControllo": "2026-12-23T04:01:42+01:00",
       "esito": null,
       "prova": true
     },
@@ -889,8 +889,8 @@
         }
       },
       "stato": "confermata",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": "2026-12-22T23:56:58+01:00",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,83 ≥ minima 1,81",
+      "oraUltimoControllo": "2026-12-23T04:01:42+01:00",
       "esito": null,
       "prova": true
     },
@@ -1093,7 +1093,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
