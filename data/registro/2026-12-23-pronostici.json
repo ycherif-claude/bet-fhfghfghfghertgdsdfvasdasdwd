@@ -16,7 +16,7 @@
       "n": 5679,
       "limite": 0.8105,
       "quotaMinima": 1.22,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true
     },
     {
@@ -33,7 +33,7 @@
       "n": 85,
       "limite": 0.9183,
       "quotaMinima": 1.04,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true,
       "quota": 1.01,
       "bookmaker": "sportium"
@@ -52,7 +52,7 @@
       "n": 134,
       "limite": 0.9257,
       "quotaMinima": 1.04,
-      "esito": null,
+      "esito": "persa",
       "migliore": false
     },
     {
@@ -69,7 +69,7 @@
       "n": 135,
       "limite": 0.8335,
       "quotaMinima": 1.12,
-      "esito": null,
+      "esito": "persa",
       "migliore": false,
       "quota": 1.09,
       "bookmaker": "daznbet"
@@ -88,7 +88,7 @@
       "n": 288,
       "limite": 0.8318,
       "quotaMinima": 1.15,
-      "esito": null,
+      "esito": "persa",
       "migliore": false,
       "quota": 1.04,
       "bookmaker": "sportium"
@@ -107,7 +107,7 @@
       "n": 446,
       "limite": 0.8018,
       "quotaMinima": 1.2,
-      "esito": null,
+      "esito": "persa",
       "migliore": false,
       "quota": 1.07,
       "bookmaker": "daznbet"
@@ -126,7 +126,7 @@
       "n": 5679,
       "limite": 0.8105,
       "quotaMinima": 1.22,
-      "esito": null,
+      "esito": "persa",
       "migliore": true
     },
     {
@@ -143,7 +143,7 @@
       "n": 1840,
       "limite": 0.8603,
       "quotaMinima": 1.15,
-      "esito": null,
+      "esito": "persa",
       "migliore": true,
       "quota": 1.11,
       "bookmaker": "snai"
@@ -162,7 +162,7 @@
       "n": 5679,
       "limite": 0.8105,
       "quotaMinima": 1.22,
-      "esito": null,
+      "esito": "vinta",
       "migliore": false
     }
   ],
@@ -185,7 +185,7 @@
           "prob": 0.8207,
           "limite": 0.8105,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "idPartita": "calcio-2026-12-23-ross-county-montrose",
@@ -202,7 +202,7 @@
           "prob": 0.97,
           "limite": 0.9183,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "idPartita": "calcio-2026-12-23-elgin-forfar",
@@ -218,7 +218,7 @@
           "prob": 0.8207,
           "limite": 0.8105,
           "giocabile": false,
-          "esito": null
+          "esito": "persa"
         }
       ],
       "quota": 1.5,
@@ -226,8 +226,9 @@
       "quotaDaVerificare": true,
       "prova": true,
       "etichetta": "PROVA – non giocare",
-      "esito": null,
-      "quotaFinale": null
+      "esito": "persa",
+      "quotaFinale": 0
     }
-  ]
+  ],
+  "aggiornataAlle": "2026-12-24T13:54:21+01:00"
 }
