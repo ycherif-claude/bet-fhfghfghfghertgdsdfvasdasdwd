@@ -1,0 +1,3820 @@
+{
+  "data": "2026-12-26",
+  "generataAlle": "2026-12-26T13:00:48+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 3,
+      "rimaste": 208
+    }
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "Squadre Efeler Ligi non riconosciute: Sultanbeyli Bld",
+    "Squadre Serie A1 femminile non riconosciute: Polisportiva SG Marignano, Cda Talmassons",
+    "Quote pallavolo: 13 partite di odss-api nei campionati ammessi non abbinate (squadre o orario)",
+    "Quote PlusLiga: 2 partite su 3 non trovate su odss-api, quote da OddsPapi"
+  ],
+  "partite": [
+    {
+      "idOdss": [
+        "1e39b1f11d66a6f0",
+        "7c28288d104dd0a7",
+        "fdb8113068a1eb77"
+      ],
+      "idPartita": "pallavolo-2026-12-26-alanya-belediye-corum-sungurlu-bld",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "Alanya Belediye - Corum Sungurlu Bld",
+      "casa": "Alanya Belediye",
+      "trasferta": "Corum Sungurlu Bld",
+      "inizio": "2026-12-26T14:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Alanya Belediye",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.7386431283760946,
+          "quota": 1.25,
+          "fonteQuota": "mediana di 114 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Alanya Belediye vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.27
+            ],
+            [
+              "betwin360",
+              1.27
+            ],
+            [
+              "casinosanremo",
+              1.27
+            ],
+            [
+              "eplay24",
+              1.27
+            ],
+            [
+              "gioca7",
+              1.27
+            ],
+            [
+              "marathonbet",
+              1.27
+            ],
+            [
+              "netbet",
+              1.27
+            ],
+            [
+              "netwin",
+              1.27
+            ],
+            [
+              "sportium",
+              1.27
+            ],
+            [
+              "stanleybet",
+              1.27
+            ],
+            [
+              "starcasino",
+              1.27
+            ],
+            [
+              "staryes",
+              1.27
+            ],
+            [
+              "vincitu",
+              1.27
+            ],
+            [
+              "williamhill",
+              1.27
+            ],
+            [
+              "bgame",
+              1.26
+            ],
+            [
+              "codere",
+              1.26
+            ],
+            [
+              "daznbet",
+              1.26
+            ],
+            [
+              "perlaplay",
+              1.26
+            ],
+            [
+              "sportbet",
+              1.26
+            ],
+            [
+              "sunbet",
+              1.26
+            ],
+            [
+              "totosi",
+              1.26
+            ],
+            [
+              "admiralbet",
+              1.25
+            ],
+            [
+              "domusbet",
+              1.25
+            ],
+            [
+              "eurobet",
+              1.25
+            ],
+            [
+              "fastbet",
+              1.25
+            ],
+            [
+              "starvegas",
+              1.25
+            ],
+            [
+              "zonagioco",
+              1.25
+            ],
+            [
+              "quigioco",
+              1.24
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Corum Sungurlu Bld",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.26135687162390453,
+          "quota": 3.6,
+          "fonteQuota": "mediana di 114 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Corum Sungurlu Bld vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              3.6
+            ],
+            [
+              "zonagioco",
+              3.6
+            ],
+            [
+              "betsson",
+              3.5
+            ],
+            [
+              "marathonbet",
+              3.5
+            ],
+            [
+              "netwin",
+              3.5
+            ],
+            [
+              "starcasino",
+              3.5
+            ],
+            [
+              "betwin360",
+              3.45
+            ],
+            [
+              "casinosanremo",
+              3.45
+            ],
+            [
+              "eplay24",
+              3.45
+            ],
+            [
+              "gioca7",
+              3.45
+            ],
+            [
+              "netbet",
+              3.45
+            ],
+            [
+              "sportium",
+              3.45
+            ],
+            [
+              "stanleybet",
+              3.45
+            ],
+            [
+              "staryes",
+              3.45
+            ],
+            [
+              "vincitu",
+              3.45
+            ],
+            [
+              "williamhill",
+              3.45
+            ],
+            [
+              "admiralbet",
+              3.4
+            ],
+            [
+              "bgame",
+              3.4
+            ],
+            [
+              "codere",
+              3.4
+            ],
+            [
+              "daznbet",
+              3.4
+            ],
+            [
+              "perlaplay",
+              3.4
+            ],
+            [
+              "sportbet",
+              3.4
+            ],
+            [
+              "starvegas",
+              3.4
+            ],
+            [
+              "sunbet",
+              3.4
+            ],
+            [
+              "totosi",
+              3.4
+            ],
+            [
+              "quigioco",
+              3.35
+            ],
+            [
+              "domusbet",
+              3.3
+            ],
+            [
+              "eurobet",
+              3.25
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "6f343cc210c67af1",
+        "734fb1d0588b6d65"
+      ],
+      "idPartita": "pallavolo-2026-12-26-tfl-altekma-fenerbahce-sk-istanbul",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "TFL Altekma - Fenerbahce SK Istanbul",
+      "casa": "TFL Altekma",
+      "trasferta": "Fenerbahce SK Istanbul",
+      "inizio": "2026-12-26T14:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "TFL Altekma": 1385,
+        "Fenerbahce SK Istanbul": 1685
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: TFL Altekma 1385 – Fenerbahce SK Istanbul 1685, vantaggio campo compreso: vittoria della casa 20% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "TFL Altekma",
+          "probModello": null,
+          "probModelloStudio": 0.20084159790882314,
+          "probPinnacle": 0.1520982307697573,
+          "quota": 6,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se TFL Altekma vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              7
+            ],
+            [
+              "888sport",
+              6.75
+            ],
+            [
+              "888sport_it",
+              6.75
+            ],
+            [
+              "fastbet",
+              6
+            ],
+            [
+              "zonagioco",
+              6
+            ],
+            [
+              "betsson",
+              5.85
+            ],
+            [
+              "netwin",
+              5.85
+            ],
+            [
+              "starcasino",
+              5.85
+            ],
+            [
+              "marathonbet",
+              5.8
+            ],
+            [
+              "betwin360",
+              5.7
+            ],
+            [
+              "casinosanremo",
+              5.7
+            ],
+            [
+              "eplay24",
+              5.7
+            ],
+            [
+              "gioca7",
+              5.7
+            ],
+            [
+              "netbet",
+              5.7
+            ],
+            [
+              "sportium",
+              5.7
+            ],
+            [
+              "staryes",
+              5.7
+            ],
+            [
+              "stanleybet",
+              5.6
+            ],
+            [
+              "vincitu",
+              5.6
+            ],
+            [
+              "williamhill",
+              5.6
+            ],
+            [
+              "admiralbet",
+              5.5
+            ],
+            [
+              "starvegas",
+              5.5
+            ],
+            [
+              "daznbet",
+              5.45
+            ],
+            [
+              "bgame",
+              5.4
+            ],
+            [
+              "codere",
+              5.4
+            ],
+            [
+              "perlaplay",
+              5.4
+            ],
+            [
+              "sportbet",
+              5.4
+            ],
+            [
+              "sunbet",
+              5.4
+            ],
+            [
+              "totosi",
+              5.4
+            ],
+            [
+              "domusbet",
+              5.2
+            ],
+            [
+              "eurobet",
+              5.2
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Fenerbahce SK Istanbul",
+          "probModello": null,
+          "probModelloStudio": 0.7991584020911768,
+          "probPinnacle": 0.8479017692302413,
+          "quota": 1.09,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Fenerbahce SK Istanbul vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.11
+            ],
+            [
+              "betwin360",
+              1.11
+            ],
+            [
+              "casinosanremo",
+              1.11
+            ],
+            [
+              "eplay24",
+              1.11
+            ],
+            [
+              "gioca7",
+              1.11
+            ],
+            [
+              "marathonbet",
+              1.11
+            ],
+            [
+              "netbet",
+              1.11
+            ],
+            [
+              "netwin",
+              1.11
+            ],
+            [
+              "sportium",
+              1.11
+            ],
+            [
+              "stanleybet",
+              1.11
+            ],
+            [
+              "starcasino",
+              1.11
+            ],
+            [
+              "staryes",
+              1.11
+            ],
+            [
+              "vincitu",
+              1.11
+            ],
+            [
+              "williamhill",
+              1.11
+            ],
+            [
+              "admiralbet",
+              1.1
+            ],
+            [
+              "bgame",
+              1.1
+            ],
+            [
+              "codere",
+              1.1
+            ],
+            [
+              "daznbet",
+              1.1
+            ],
+            [
+              "domusbet",
+              1.1
+            ],
+            [
+              "perlaplay",
+              1.1
+            ],
+            [
+              "sportbet",
+              1.1
+            ],
+            [
+              "starvegas",
+              1.1
+            ],
+            [
+              "sunbet",
+              1.1
+            ],
+            [
+              "totosi",
+              1.1
+            ],
+            [
+              "fastbet",
+              1.091
+            ],
+            [
+              "zonagioco",
+              1.091
+            ],
+            [
+              "eurobet",
+              1.09
+            ],
+            [
+              "leovegas",
+              1.06
+            ],
+            [
+              "888sport",
+              1.04
+            ],
+            [
+              "888sport_it",
+              1.04
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "348b535cb46c3cd8",
+        "c567d727e73bc7c6"
+      ],
+      "idPartita": "pallavolo-2026-12-26-ibb-spor-onikisubat-bld",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "Ibb Spor - Onikisubat Bld",
+      "casa": "Ibb Spor",
+      "trasferta": "Onikisubat Bld",
+      "inizio": "2026-12-26T14:30:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Ibb Spor",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.5833621370227952,
+          "quota": 1.57,
+          "fonteQuota": "mediana di 39 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Ibb Spor vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.6
+            ],
+            [
+              "marathonbet",
+              1.6
+            ],
+            [
+              "netwin",
+              1.6
+            ],
+            [
+              "starcasino",
+              1.6
+            ],
+            [
+              "stanleybet",
+              1.59
+            ],
+            [
+              "vincitu",
+              1.59
+            ],
+            [
+              "williamhill",
+              1.59
+            ],
+            [
+              "betwin360",
+              1.58
+            ],
+            [
+              "casinosanremo",
+              1.58
+            ],
+            [
+              "eplay24",
+              1.58
+            ],
+            [
+              "gioca7",
+              1.58
+            ],
+            [
+              "netbet",
+              1.58
+            ],
+            [
+              "sportium",
+              1.58
+            ],
+            [
+              "staryes",
+              1.58
+            ],
+            [
+              "admiralbet",
+              1.57
+            ],
+            [
+              "bgame",
+              1.57
+            ],
+            [
+              "codere",
+              1.57
+            ],
+            [
+              "perlaplay",
+              1.57
+            ],
+            [
+              "sportbet",
+              1.57
+            ],
+            [
+              "starvegas",
+              1.57
+            ],
+            [
+              "sunbet",
+              1.57
+            ],
+            [
+              "totosi",
+              1.57
+            ],
+            [
+              "domusbet",
+              1.56
+            ],
+            [
+              "quigioco",
+              1.56
+            ],
+            [
+              "eurobet",
+              1.55
+            ],
+            [
+              "betflag",
+              1.54
+            ],
+            [
+              "goldbet",
+              1.54
+            ],
+            [
+              "lottomatica",
+              1.54
+            ],
+            [
+              "planetwin365",
+              1.54
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Onikisubat Bld",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.4166378629772049,
+          "quota": 2.22,
+          "fonteQuota": "mediana di 39 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Onikisubat Bld vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              2.28
+            ],
+            [
+              "goldbet",
+              2.28
+            ],
+            [
+              "lottomatica",
+              2.28
+            ],
+            [
+              "planetwin365",
+              2.28
+            ],
+            [
+              "betsson",
+              2.25
+            ],
+            [
+              "marathonbet",
+              2.25
+            ],
+            [
+              "netwin",
+              2.25
+            ],
+            [
+              "starcasino",
+              2.25
+            ],
+            [
+              "betwin360",
+              2.22
+            ],
+            [
+              "casinosanremo",
+              2.22
+            ],
+            [
+              "eplay24",
+              2.22
+            ],
+            [
+              "gioca7",
+              2.22
+            ],
+            [
+              "netbet",
+              2.22
+            ],
+            [
+              "sportium",
+              2.22
+            ],
+            [
+              "stanleybet",
+              2.22
+            ],
+            [
+              "staryes",
+              2.22
+            ],
+            [
+              "vincitu",
+              2.22
+            ],
+            [
+              "williamhill",
+              2.22
+            ],
+            [
+              "admiralbet",
+              2.2
+            ],
+            [
+              "bgame",
+              2.2
+            ],
+            [
+              "codere",
+              2.2
+            ],
+            [
+              "perlaplay",
+              2.2
+            ],
+            [
+              "sportbet",
+              2.2
+            ],
+            [
+              "starvegas",
+              2.2
+            ],
+            [
+              "sunbet",
+              2.2
+            ],
+            [
+              "totosi",
+              2.2
+            ],
+            [
+              "quigioco",
+              2.18
+            ],
+            [
+              "domusbet",
+              2.17
+            ],
+            [
+              "eurobet",
+              2.15
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "5b722434531307bd",
+        "397af69a9e9e77cf",
+        "658c09f3d4173ede",
+        "aadd1c41ad5b2b4b",
+        "f53f0a6f511f70d3"
+      ],
+      "idPartita": "pallavolo-2026-12-26-tinet-prata-di-pordenone-pallavolo-padova",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Tinet Prata Di Pordenone - Pallavolo Padova",
+      "casa": "Tinet Prata Di Pordenone",
+      "trasferta": "Pallavolo Padova",
+      "inizio": "2026-12-26T17:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Tinet Prata Di Pordenone",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.5620005155968033,
+          "quota": 1.75,
+          "fonteQuota": "mediana di 153 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Tinet Prata Di Pordenone vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.76
+            ],
+            [
+              "netwin",
+              1.76
+            ],
+            [
+              "starcasino",
+              1.76
+            ],
+            [
+              "fastbet",
+              1.75
+            ],
+            [
+              "zonagioco",
+              1.75
+            ],
+            [
+              "betflag",
+              1.74
+            ],
+            [
+              "bgame",
+              1.74
+            ],
+            [
+              "codere",
+              1.74
+            ],
+            [
+              "goldbet",
+              1.74
+            ],
+            [
+              "lottomatica",
+              1.74
+            ],
+            [
+              "marathonbet",
+              1.74
+            ],
+            [
+              "perlaplay",
+              1.74
+            ],
+            [
+              "planetwin365",
+              1.74
+            ],
+            [
+              "sportbet",
+              1.74
+            ],
+            [
+              "sunbet",
+              1.74
+            ],
+            [
+              "totosi",
+              1.74
+            ],
+            [
+              "williamhill",
+              1.74
+            ],
+            [
+              "admiralbet",
+              1.73
+            ],
+            [
+              "betwin360",
+              1.73
+            ],
+            [
+              "casinosanremo",
+              1.73
+            ],
+            [
+              "eplay24",
+              1.73
+            ],
+            [
+              "eurobet",
+              1.73
+            ],
+            [
+              "gioca7",
+              1.73
+            ],
+            [
+              "netbet",
+              1.73
+            ],
+            [
+              "sportium",
+              1.73
+            ],
+            [
+              "stanleybet",
+              1.73
+            ],
+            [
+              "starvegas",
+              1.73
+            ],
+            [
+              "staryes",
+              1.73
+            ],
+            [
+              "vincitu",
+              1.73
+            ],
+            [
+              "leovegas",
+              1.72
+            ],
+            [
+              "daznbet",
+              1.71
+            ],
+            [
+              "domusbet",
+              1.71
+            ],
+            [
+              "888sport",
+              1.7
+            ],
+            [
+              "888sport_it",
+              1.7
+            ],
+            [
+              "quigioco",
+              1.7
+            ],
+            [
+              "winamax",
+              1.62
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Pallavolo Padova",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.4379994844031967,
+          "quota": 2,
+          "fonteQuota": "mediana di 153 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Pallavolo Padova vince la partita.",
+          "bookmaker": [
+            [
+              "winamax",
+              2.25
+            ],
+            [
+              "betsson",
+              2.04
+            ],
+            [
+              "netwin",
+              2.04
+            ],
+            [
+              "starcasino",
+              2.04
+            ],
+            [
+              "betflag",
+              2.02
+            ],
+            [
+              "bgame",
+              2.02
+            ],
+            [
+              "codere",
+              2.02
+            ],
+            [
+              "goldbet",
+              2.02
+            ],
+            [
+              "lottomatica",
+              2.02
+            ],
+            [
+              "marathonbet",
+              2.02
+            ],
+            [
+              "perlaplay",
+              2.02
+            ],
+            [
+              "planetwin365",
+              2.02
+            ],
+            [
+              "sportbet",
+              2.02
+            ],
+            [
+              "sunbet",
+              2.02
+            ],
+            [
+              "totosi",
+              2.02
+            ],
+            [
+              "williamhill",
+              2.02
+            ],
+            [
+              "admiralbet",
+              2
+            ],
+            [
+              "betwin360",
+              2
+            ],
+            [
+              "casinosanremo",
+              2
+            ],
+            [
+              "eplay24",
+              2
+            ],
+            [
+              "eurobet",
+              2
+            ],
+            [
+              "fastbet",
+              2
+            ],
+            [
+              "gioca7",
+              2
+            ],
+            [
+              "netbet",
+              2
+            ],
+            [
+              "sportium",
+              2
+            ],
+            [
+              "stanleybet",
+              2
+            ],
+            [
+              "starvegas",
+              2
+            ],
+            [
+              "staryes",
+              2
+            ],
+            [
+              "vincitu",
+              2
+            ],
+            [
+              "zonagioco",
+              2
+            ],
+            [
+              "daznbet",
+              1.98
+            ],
+            [
+              "domusbet",
+              1.98
+            ],
+            [
+              "leovegas",
+              1.97
+            ],
+            [
+              "quigioco",
+              1.96
+            ],
+            [
+              "888sport",
+              1.94
+            ],
+            [
+              "888sport_it",
+              1.94
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "1154737bd902694c",
+        "bc49cee693957f77"
+      ],
+      "idPartita": "pallavolo-2026-12-26-galatasaray-sk-spor-toto-sk-ankara",
+      "sport": "pallavolo",
+      "competizione": "Efeler Ligi",
+      "partita": "Galatasaray SK - Spor Toto SK Ankara",
+      "casa": "Galatasaray SK",
+      "trasferta": "Spor Toto SK Ankara",
+      "inizio": "2026-12-26T17:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Galatasaray SK": 1670,
+        "Spor Toto SK Ankara": 1568
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Galatasaray SK 1670 – Spor Toto SK Ankara 1568, vantaggio campo compreso: vittoria della casa 72% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Galatasaray SK",
+          "probModello": null,
+          "probModelloStudio": 0.7172018536390233,
+          "probPinnacle": 0.7132914846518353,
+          "quota": 1.3,
+          "fonteQuota": "mediana di 22 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Galatasaray SK vince la partita.",
+          "bookmaker": [
+            [
+              "casinosanremo",
+              1.3
+            ],
+            [
+              "gioca7",
+              1.3
+            ],
+            [
+              "netbet",
+              1.3
+            ],
+            [
+              "staryes",
+              1.3
+            ],
+            [
+              "betwin360",
+              1.27
+            ],
+            [
+              "eplay24",
+              1.27
+            ],
+            [
+              "sportium",
+              1.27
+            ],
+            [
+              "quigioco",
+              1.25
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Spor Toto SK Ankara",
+          "probModello": null,
+          "probModelloStudio": 0.28279814636097667,
+          "probPinnacle": 0.2867085153481648,
+          "quota": 3.2,
+          "fonteQuota": "mediana di 22 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Spor Toto SK Ankara vince la partita.",
+          "bookmaker": [
+            [
+              "betwin360",
+              3.45
+            ],
+            [
+              "eplay24",
+              3.45
+            ],
+            [
+              "sportium",
+              3.45
+            ],
+            [
+              "quigioco",
+              3.35
+            ],
+            [
+              "casinosanremo",
+              3.2
+            ],
+            [
+              "gioca7",
+              3.2
+            ],
+            [
+              "netbet",
+              3.2
+            ],
+            [
+              "staryes",
+              3.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "091f16ef4e7ae30a",
+        "3b4d67f8ca554556",
+        "76ac69f8783d5ef3",
+        "d9305136b49da886",
+        "ef099d0e39375334"
+      ],
+      "idPartita": "pallavolo-2026-12-26-cuneo-volley-modena-volley",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Cuneo Volley - Modena Volley",
+      "casa": "Cuneo Volley",
+      "trasferta": "Modena Volley",
+      "inizio": "2026-12-26T18:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Cuneo Volley",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.2890995260663507,
+          "quota": 3.1,
+          "fonteQuota": "mediana di 71 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Cuneo Volley vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              3.2
+            ],
+            [
+              "888sport",
+              3.15
+            ],
+            [
+              "888sport_it",
+              3.15
+            ],
+            [
+              "betflag",
+              3.15
+            ],
+            [
+              "goldbet",
+              3.15
+            ],
+            [
+              "lottomatica",
+              3.15
+            ],
+            [
+              "planetwin365",
+              3.15
+            ],
+            [
+              "betsson",
+              3.05
+            ],
+            [
+              "netwin",
+              3.05
+            ],
+            [
+              "starcasino",
+              3.05
+            ],
+            [
+              "winamax",
+              3.05
+            ],
+            [
+              "bgame",
+              3
+            ],
+            [
+              "codere",
+              3
+            ],
+            [
+              "marathonbet",
+              3
+            ],
+            [
+              "perlaplay",
+              3
+            ],
+            [
+              "sportbet",
+              3
+            ],
+            [
+              "sunbet",
+              3
+            ],
+            [
+              "totosi",
+              3
+            ],
+            [
+              "williamhill",
+              3
+            ],
+            [
+              "betwin360",
+              2.97
+            ],
+            [
+              "casinosanremo",
+              2.97
+            ],
+            [
+              "eplay24",
+              2.97
+            ],
+            [
+              "gioca7",
+              2.97
+            ],
+            [
+              "netbet",
+              2.97
+            ],
+            [
+              "sportium",
+              2.97
+            ],
+            [
+              "staryes",
+              2.97
+            ],
+            [
+              "admiralbet",
+              2.95
+            ],
+            [
+              "eurobet",
+              2.95
+            ],
+            [
+              "stanleybet",
+              2.95
+            ],
+            [
+              "starvegas",
+              2.95
+            ],
+            [
+              "vincitu",
+              2.95
+            ],
+            [
+              "daznbet",
+              2.9
+            ],
+            [
+              "domusbet",
+              2.9
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Modena Volley",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.7109004739336493,
+          "quota": 1.33,
+          "fonteQuota": "mediana di 71 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Modena Volley vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.36
+            ],
+            [
+              "netwin",
+              1.36
+            ],
+            [
+              "starcasino",
+              1.36
+            ],
+            [
+              "winamax",
+              1.36
+            ],
+            [
+              "admiralbet",
+              1.35
+            ],
+            [
+              "betwin360",
+              1.35
+            ],
+            [
+              "bgame",
+              1.35
+            ],
+            [
+              "casinosanremo",
+              1.35
+            ],
+            [
+              "codere",
+              1.35
+            ],
+            [
+              "eplay24",
+              1.35
+            ],
+            [
+              "eurobet",
+              1.35
+            ],
+            [
+              "gioca7",
+              1.35
+            ],
+            [
+              "marathonbet",
+              1.35
+            ],
+            [
+              "netbet",
+              1.35
+            ],
+            [
+              "perlaplay",
+              1.35
+            ],
+            [
+              "sportbet",
+              1.35
+            ],
+            [
+              "sportium",
+              1.35
+            ],
+            [
+              "stanleybet",
+              1.35
+            ],
+            [
+              "starvegas",
+              1.35
+            ],
+            [
+              "staryes",
+              1.35
+            ],
+            [
+              "sunbet",
+              1.35
+            ],
+            [
+              "totosi",
+              1.35
+            ],
+            [
+              "vincitu",
+              1.35
+            ],
+            [
+              "williamhill",
+              1.35
+            ],
+            [
+              "daznbet",
+              1.34
+            ],
+            [
+              "domusbet",
+              1.34
+            ],
+            [
+              "betflag",
+              1.33
+            ],
+            [
+              "goldbet",
+              1.33
+            ],
+            [
+              "lottomatica",
+              1.33
+            ],
+            [
+              "planetwin365",
+              1.33
+            ],
+            [
+              "leovegas",
+              1.29
+            ],
+            [
+              "888sport",
+              1.27
+            ],
+            [
+              "888sport_it",
+              1.27
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "09302dc9267c8379"
+      ],
+      "idPartita": "pallavolo-2026-12-26-lkps-lublin-warta-zawiercie",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "LKPS Lublin - Warta Zawiercie",
+      "casa": "LKPS Lublin",
+      "trasferta": "Warta Zawiercie",
+      "inizio": "2026-12-26T18:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "LKPS Lublin": 1787,
+        "Warta Zawiercie": 1735
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: LKPS Lublin 1787 – Warta Zawiercie 1735, vantaggio campo compreso: vittoria della casa 66% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "LKPS Lublin",
+          "probModello": null,
+          "probModelloStudio": 0.655990293374992,
+          "probPinnacle": 0.6297229219143576,
+          "quota": 1.47,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se LKPS Lublin vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              1.47
+            ],
+            [
+              "goldbet",
+              1.47
+            ],
+            [
+              "lottomatica",
+              1.47
+            ],
+            [
+              "planetwin365",
+              1.47
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Warta Zawiercie",
+          "probModello": null,
+          "probModelloStudio": 0.34400970662500796,
+          "probPinnacle": 0.37027707808564236,
+          "quota": 2.5,
+          "fonteQuota": "mediana di 4 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Warta Zawiercie vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              2.5
+            ],
+            [
+              "goldbet",
+              2.5
+            ],
+            [
+              "lottomatica",
+              2.5
+            ],
+            [
+              "planetwin365",
+              2.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "10809ccbd39e8bb4",
+        "2bf8c42b311daab2",
+        "480312e67440d600",
+        "487cbddba4bcd9cc",
+        "757387598c7b9c0f",
+        "b7a35fd574664719",
+        "e074fb4532285bea"
+      ],
+      "idPartita": "pallavolo-2026-12-26-cisterna-volley-perugia-volley",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Cisterna Volley - Perugia Volley",
+      "casa": "Cisterna Volley",
+      "trasferta": "Perugia Volley",
+      "inizio": "2026-12-26T18:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Cisterna Volley": 1312,
+        "Perugia Volley": 1879
+      },
+      "pesoModello": 0.25,
+      "ragionamentoBase": [
+        "Elo: Cisterna Volley 1312 – Perugia Volley 1879, vantaggio campo compreso: vittoria della casa 5% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Cisterna Volley",
+          "probModello": null,
+          "probModelloStudio": 0.051240048176040665,
+          "probPinnacle": 0.1269548313907028,
+          "quota": 7,
+          "fonteQuota": "mediana di 58 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Cisterna Volley vince la partita.",
+          "bookmaker": [
+            [
+              "winamax",
+              8
+            ],
+            [
+              "betflag",
+              7.6
+            ],
+            [
+              "goldbet",
+              7.6
+            ],
+            [
+              "lottomatica",
+              7.6
+            ],
+            [
+              "planetwin365",
+              7.6
+            ],
+            [
+              "betwin360",
+              7.25
+            ],
+            [
+              "casinosanremo",
+              7.25
+            ],
+            [
+              "eplay24",
+              7.25
+            ],
+            [
+              "gioca7",
+              7.25
+            ],
+            [
+              "netbet",
+              7.25
+            ],
+            [
+              "sportium",
+              7.25
+            ],
+            [
+              "staryes",
+              7.25
+            ],
+            [
+              "eurobet",
+              7.2
+            ],
+            [
+              "quigioco",
+              7.1
+            ],
+            [
+              "888sport",
+              7
+            ],
+            [
+              "888sport_it",
+              7
+            ],
+            [
+              "leovegas",
+              7
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Perugia Volley",
+          "probModello": null,
+          "probModelloStudio": 0.9487599518239593,
+          "probPinnacle": 0.8730451686092974,
+          "quota": 1.05,
+          "fonteQuota": "mediana di 58 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Perugia Volley vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              1.06
+            ],
+            [
+              "betwin360",
+              1.06
+            ],
+            [
+              "casinosanremo",
+              1.06
+            ],
+            [
+              "eplay24",
+              1.06
+            ],
+            [
+              "eurobet",
+              1.06
+            ],
+            [
+              "gioca7",
+              1.06
+            ],
+            [
+              "goldbet",
+              1.06
+            ],
+            [
+              "lottomatica",
+              1.06
+            ],
+            [
+              "netbet",
+              1.06
+            ],
+            [
+              "planetwin365",
+              1.06
+            ],
+            [
+              "sportium",
+              1.06
+            ],
+            [
+              "staryes",
+              1.06
+            ],
+            [
+              "winamax",
+              1.06
+            ],
+            [
+              "leovegas",
+              1.05
+            ],
+            [
+              "888sport",
+              1.04
+            ],
+            [
+              "888sport_it",
+              1.04
+            ],
+            [
+              "quigioco",
+              1.04
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "610a1843b56c3acb",
+        "915660698994a6f3",
+        "f389f7de77722650"
+      ],
+      "idPartita": "pallavolo-2026-12-26-agil-volley-novara-vero-volley-milano",
+      "sport": "pallavolo",
+      "competizione": "Serie A1 femminile",
+      "partita": "Agil Volley Novara - Vero Volley Milano",
+      "casa": "Agil Volley Novara",
+      "trasferta": "Vero Volley Milano",
+      "inizio": "2026-12-26T18:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Agil Volley Novara": 1544,
+        "Vero Volley Milano": 1782
+      },
+      "pesoModello": 0.25,
+      "ragionamentoBase": [
+        "Elo: Agil Volley Novara 1544 – Vero Volley Milano 1782, vantaggio campo compreso: vittoria della casa 26% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Agil Volley Novara",
+          "probModello": null,
+          "probModelloStudio": 0.26488776863146746,
+          "probPinnacle": 0.2962088698552541,
+          "quota": 3.15,
+          "fonteQuota": "mediana di 27 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Agil Volley Novara vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              3.3
+            ],
+            [
+              "netwin",
+              3.3
+            ],
+            [
+              "starcasino",
+              3.3
+            ],
+            [
+              "winamax",
+              3.25
+            ],
+            [
+              "bgame",
+              3.2
+            ],
+            [
+              "codere",
+              3.2
+            ],
+            [
+              "marathonbet",
+              3.2
+            ],
+            [
+              "perlaplay",
+              3.2
+            ],
+            [
+              "sportbet",
+              3.2
+            ],
+            [
+              "sunbet",
+              3.2
+            ],
+            [
+              "totosi",
+              3.2
+            ],
+            [
+              "eurobet",
+              3.15
+            ],
+            [
+              "stanleybet",
+              3.15
+            ],
+            [
+              "vincitu",
+              3.15
+            ],
+            [
+              "williamhill",
+              3.15
+            ],
+            [
+              "admiralbet",
+              3.1
+            ],
+            [
+              "daznbet",
+              3.1
+            ],
+            [
+              "domusbet",
+              3.1
+            ],
+            [
+              "starvegas",
+              3.1
+            ],
+            [
+              "leovegas",
+              3
+            ],
+            [
+              "888sport",
+              2.95
+            ],
+            [
+              "888sport_it",
+              2.95
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Vero Volley Milano",
+          "probModello": null,
+          "probModelloStudio": 0.7351122313685325,
+          "probPinnacle": 0.7037911301447459,
+          "quota": 1.32,
+          "fonteQuota": "mediana di 27 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Vero Volley Milano vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.33
+            ],
+            [
+              "betsson",
+              1.32
+            ],
+            [
+              "bgame",
+              1.32
+            ],
+            [
+              "codere",
+              1.32
+            ],
+            [
+              "marathonbet",
+              1.32
+            ],
+            [
+              "netwin",
+              1.32
+            ],
+            [
+              "perlaplay",
+              1.32
+            ],
+            [
+              "sportbet",
+              1.32
+            ],
+            [
+              "starcasino",
+              1.32
+            ],
+            [
+              "sunbet",
+              1.32
+            ],
+            [
+              "totosi",
+              1.32
+            ],
+            [
+              "winamax",
+              1.32
+            ],
+            [
+              "eurobet",
+              1.31
+            ],
+            [
+              "stanleybet",
+              1.31
+            ],
+            [
+              "vincitu",
+              1.31
+            ],
+            [
+              "williamhill",
+              1.31
+            ],
+            [
+              "888sport",
+              1.3
+            ],
+            [
+              "888sport_it",
+              1.3
+            ],
+            [
+              "admiralbet",
+              1.3
+            ],
+            [
+              "daznbet",
+              1.3
+            ],
+            [
+              "domusbet",
+              1.3
+            ],
+            [
+              "starvegas",
+              1.3
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "23f103cdfcd4bd26",
+        "6143e4144de164fd",
+        "7325463fd744c379",
+        "b6a02e42ad8c9628",
+        "bac6efc7ff56a7a1",
+        "f645877571308622"
+      ],
+      "idPartita": "pallavolo-2026-12-26-volley-lube-volley-verona",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Volley Lube - Volley Verona",
+      "casa": "Volley Lube",
+      "trasferta": "Volley Verona",
+      "inizio": "2026-12-26T18:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Volley Lube": 1767,
+        "Volley Verona": 1487
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Volley Lube 1767 – Volley Verona 1487, vantaggio campo compreso: vittoria della casa 88% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Volley Lube",
+          "probModello": null,
+          "probModelloStudio": 0.8763505491240225,
+          "probPinnacle": 0.776440454199877,
+          "quota": 1.2,
+          "fonteQuota": "mediana di 137 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Volley Lube vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.22
+            ],
+            [
+              "netwin",
+              1.22
+            ],
+            [
+              "starcasino",
+              1.22
+            ],
+            [
+              "betflag",
+              1.21
+            ],
+            [
+              "bgame",
+              1.21
+            ],
+            [
+              "codere",
+              1.21
+            ],
+            [
+              "goldbet",
+              1.21
+            ],
+            [
+              "lottomatica",
+              1.21
+            ],
+            [
+              "marathonbet",
+              1.21
+            ],
+            [
+              "perlaplay",
+              1.21
+            ],
+            [
+              "planetwin365",
+              1.21
+            ],
+            [
+              "sportbet",
+              1.21
+            ],
+            [
+              "sunbet",
+              1.21
+            ],
+            [
+              "totosi",
+              1.21
+            ],
+            [
+              "williamhill",
+              1.21
+            ],
+            [
+              "winamax",
+              1.21
+            ],
+            [
+              "admiralbet",
+              1.2
+            ],
+            [
+              "betwin360",
+              1.2
+            ],
+            [
+              "casinosanremo",
+              1.2
+            ],
+            [
+              "daznbet",
+              1.2
+            ],
+            [
+              "domusbet",
+              1.2
+            ],
+            [
+              "eplay24",
+              1.2
+            ],
+            [
+              "eurobet",
+              1.2
+            ],
+            [
+              "fastbet",
+              1.2
+            ],
+            [
+              "gioca7",
+              1.2
+            ],
+            [
+              "netbet",
+              1.2
+            ],
+            [
+              "sportium",
+              1.2
+            ],
+            [
+              "stanleybet",
+              1.2
+            ],
+            [
+              "starvegas",
+              1.2
+            ],
+            [
+              "staryes",
+              1.2
+            ],
+            [
+              "vincitu",
+              1.2
+            ],
+            [
+              "zonagioco",
+              1.2
+            ],
+            [
+              "leovegas",
+              1.19
+            ],
+            [
+              "888sport",
+              1.17
+            ],
+            [
+              "888sport_it",
+              1.17
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Volley Verona",
+          "probModello": null,
+          "probModelloStudio": 0.12364945087597745,
+          "probPinnacle": 0.22355954580012202,
+          "quota": 4.25,
+          "fonteQuota": "mediana di 137 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Volley Verona vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              4.25
+            ],
+            [
+              "zonagioco",
+              4.25
+            ],
+            [
+              "betsson",
+              4.2
+            ],
+            [
+              "netwin",
+              4.2
+            ],
+            [
+              "starcasino",
+              4.2
+            ],
+            [
+              "winamax",
+              4.2
+            ],
+            [
+              "betflag",
+              4.1
+            ],
+            [
+              "bgame",
+              4.1
+            ],
+            [
+              "codere",
+              4.1
+            ],
+            [
+              "goldbet",
+              4.1
+            ],
+            [
+              "leovegas",
+              4.1
+            ],
+            [
+              "lottomatica",
+              4.1
+            ],
+            [
+              "marathonbet",
+              4.1
+            ],
+            [
+              "perlaplay",
+              4.1
+            ],
+            [
+              "planetwin365",
+              4.1
+            ],
+            [
+              "sportbet",
+              4.1
+            ],
+            [
+              "sunbet",
+              4.1
+            ],
+            [
+              "totosi",
+              4.1
+            ],
+            [
+              "williamhill",
+              4.1
+            ],
+            [
+              "admiralbet",
+              4
+            ],
+            [
+              "betwin360",
+              4
+            ],
+            [
+              "casinosanremo",
+              4
+            ],
+            [
+              "eplay24",
+              4
+            ],
+            [
+              "eurobet",
+              4
+            ],
+            [
+              "gioca7",
+              4
+            ],
+            [
+              "netbet",
+              4
+            ],
+            [
+              "sportium",
+              4
+            ],
+            [
+              "stanleybet",
+              4
+            ],
+            [
+              "starvegas",
+              4
+            ],
+            [
+              "staryes",
+              4
+            ],
+            [
+              "vincitu",
+              4
+            ],
+            [
+              "888sport",
+              3.95
+            ],
+            [
+              "888sport_it",
+              3.95
+            ],
+            [
+              "daznbet",
+              3.9
+            ],
+            [
+              "domusbet",
+              3.9
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "1a3208551272ef6b",
+        "3d58bdae97005147",
+        "5f71a3a1363fa3d4",
+        "9088082cae8aafbb",
+        "b9c55620b7d8929b"
+      ],
+      "idPartita": "pallavolo-2026-12-26-gas-sales-piacenza-trentino-volley",
+      "sport": "pallavolo",
+      "competizione": "SuperLega",
+      "partita": "Gas Sales Piacenza - Trentino Volley",
+      "casa": "Gas Sales Piacenza",
+      "trasferta": "Trentino Volley",
+      "inizio": "2026-12-26T19:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Gas Sales Piacenza": 1655,
+        "Trentino Volley": 1699
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Gas Sales Piacenza 1655 – Trentino Volley 1699, vantaggio campo compreso: vittoria della casa 52% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Gas Sales Piacenza",
+          "probModello": null,
+          "probModelloStudio": 0.5237530923286287,
+          "probPinnacle": 0.4318766066838046,
+          "quota": 2.15,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Gas Sales Piacenza vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              2.15
+            ],
+            [
+              "netwin",
+              2.15
+            ],
+            [
+              "starcasino",
+              2.15
+            ],
+            [
+              "bgame",
+              2.13
+            ],
+            [
+              "codere",
+              2.13
+            ],
+            [
+              "marathonbet",
+              2.13
+            ],
+            [
+              "perlaplay",
+              2.13
+            ],
+            [
+              "sportbet",
+              2.13
+            ],
+            [
+              "sunbet",
+              2.13
+            ],
+            [
+              "totosi",
+              2.13
+            ],
+            [
+              "williamhill",
+              2.13
+            ],
+            [
+              "fastbet",
+              2.125
+            ],
+            [
+              "zonagioco",
+              2.125
+            ],
+            [
+              "leovegas",
+              2.12
+            ],
+            [
+              "888sport",
+              2.1
+            ],
+            [
+              "888sport_it",
+              2.1
+            ],
+            [
+              "admiralbet",
+              2.1
+            ],
+            [
+              "betwin360",
+              2.1
+            ],
+            [
+              "casinosanremo",
+              2.1
+            ],
+            [
+              "eplay24",
+              2.1
+            ],
+            [
+              "eurobet",
+              2.1
+            ],
+            [
+              "gioca7",
+              2.1
+            ],
+            [
+              "netbet",
+              2.1
+            ],
+            [
+              "sportium",
+              2.1
+            ],
+            [
+              "stanleybet",
+              2.1
+            ],
+            [
+              "starvegas",
+              2.1
+            ],
+            [
+              "staryes",
+              2.1
+            ],
+            [
+              "vincitu",
+              2.1
+            ],
+            [
+              "daznbet",
+              2.08
+            ],
+            [
+              "domusbet",
+              2.08
+            ],
+            [
+              "quigioco",
+              2.07
+            ],
+            [
+              "winamax",
+              2
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Trentino Volley",
+          "probModello": null,
+          "probModelloStudio": 0.47624690767137134,
+          "probPinnacle": 0.5681233933161953,
+          "quota": 1.64,
+          "fonteQuota": "mediana di 144 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Trentino Volley vince la partita.",
+          "bookmaker": [
+            [
+              "winamax",
+              1.74
+            ],
+            [
+              "betsson",
+              1.68
+            ],
+            [
+              "netwin",
+              1.68
+            ],
+            [
+              "starcasino",
+              1.68
+            ],
+            [
+              "bgame",
+              1.67
+            ],
+            [
+              "codere",
+              1.67
+            ],
+            [
+              "marathonbet",
+              1.67
+            ],
+            [
+              "perlaplay",
+              1.67
+            ],
+            [
+              "sportbet",
+              1.67
+            ],
+            [
+              "sunbet",
+              1.67
+            ],
+            [
+              "totosi",
+              1.67
+            ],
+            [
+              "williamhill",
+              1.67
+            ],
+            [
+              "fastbet",
+              1.667
+            ],
+            [
+              "zonagioco",
+              1.667
+            ],
+            [
+              "admiralbet",
+              1.65
+            ],
+            [
+              "betwin360",
+              1.65
+            ],
+            [
+              "casinosanremo",
+              1.65
+            ],
+            [
+              "eplay24",
+              1.65
+            ],
+            [
+              "eurobet",
+              1.65
+            ],
+            [
+              "gioca7",
+              1.65
+            ],
+            [
+              "netbet",
+              1.65
+            ],
+            [
+              "sportium",
+              1.65
+            ],
+            [
+              "stanleybet",
+              1.65
+            ],
+            [
+              "starvegas",
+              1.65
+            ],
+            [
+              "staryes",
+              1.65
+            ],
+            [
+              "vincitu",
+              1.65
+            ],
+            [
+              "daznbet",
+              1.64
+            ],
+            [
+              "domusbet",
+              1.64
+            ],
+            [
+              "leovegas",
+              1.62
+            ],
+            [
+              "quigioco",
+              1.62
+            ],
+            [
+              "888sport",
+              1.6
+            ],
+            [
+              "888sport_it",
+              1.6
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "2d058b861a58e501",
+        "7bdaf5b6391a2f79"
+      ],
+      "idPartita": "pallavolo-2026-12-26-volley-bergamo-busto-arsizio-volley",
+      "sport": "pallavolo",
+      "competizione": "Serie A1 femminile",
+      "partita": "Volley Bergamo - Busto Arsizio Volley",
+      "casa": "Volley Bergamo",
+      "trasferta": "Busto Arsizio Volley",
+      "inizio": "2026-12-26T20:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Volley Bergamo": 1450,
+        "Busto Arsizio Volley": 1364
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Volley Bergamo 1450 – Busto Arsizio Volley 1364, vantaggio campo compreso: vittoria della casa 70% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Volley Bergamo",
+          "probModello": null,
+          "probModelloStudio": 0.6988222179392763,
+          "probPinnacle": 0.7118823549539369,
+          "quota": 1.28,
+          "fonteQuota": "mediana di 10 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Volley Bergamo vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.3
+            ],
+            [
+              "winamax",
+              1.29
+            ],
+            [
+              "888sport",
+              1.28
+            ],
+            [
+              "888sport_it",
+              1.28
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Busto Arsizio Volley",
+          "probModello": null,
+          "probModelloStudio": 0.30117778206072365,
+          "probPinnacle": 0.2881176450460629,
+          "quota": 3.15,
+          "fonteQuota": "mediana di 10 bookmaker (odss-api)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Busto Arsizio Volley vince la partita.",
+          "bookmaker": [
+            [
+              "winamax",
+              3.5
+            ],
+            [
+              "leovegas",
+              3.15
+            ],
+            [
+              "888sport",
+              3.05
+            ],
+            [
+              "888sport_it",
+              3.05
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "pallavolo-2026-12-26-trefl-gdansk-azs-olsztyn",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "Trefl Gdansk - AZS Olsztyn",
+      "casa": "Trefl Gdansk",
+      "trasferta": "AZS Olsztyn",
+      "inizio": "2026-12-26T15:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Trefl Gdansk": 1461,
+        "AZS Olsztyn": 1412
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Trefl Gdansk 1461 – AZS Olsztyn 1412, vantaggio campo compreso: vittoria della casa 65% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Trefl Gdansk",
+          "probModello": null,
+          "probModelloStudio": 0.6512508649947222,
+          "probPinnacle": 0.4435817805383023,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 93 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 2,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Trefl Gdansk vince la partita.",
+          "bookmaker": [
+            [
+              "bet365",
+              2
+            ],
+            [
+              "betsson",
+              2
+            ],
+            [
+              "winamax",
+              1.96
+            ],
+            [
+              "marathonbet",
+              1.93
+            ],
+            [
+              "admiralbet",
+              1.92
+            ],
+            [
+              "888sport",
+              1.909
+            ],
+            [
+              "pokerstars",
+              1.9
+            ],
+            [
+              "sisal",
+              1.9
+            ],
+            [
+              "snai",
+              1.9
+            ],
+            [
+              "stake",
+              1.9
+            ],
+            [
+              "betflag",
+              1.88
+            ],
+            [
+              "bwin",
+              1.88
+            ],
+            [
+              "goldbet",
+              1.88
+            ],
+            [
+              "lottomatica",
+              1.88
+            ],
+            [
+              "netbet",
+              1.88
+            ],
+            [
+              "planetwin365",
+              1.88
+            ],
+            [
+              "winbet",
+              1.88
+            ],
+            [
+              "eurobet",
+              1.86
+            ],
+            [
+              "codere",
+              1.85
+            ],
+            [
+              "quigioco",
+              1.85
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "AZS Olsztyn",
+          "probModello": null,
+          "probModelloStudio": 0.3487491350052778,
+          "probPinnacle": 0.5564182194616978,
+          "quota": 1.72,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,80 su 93 bookmaker",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 1.72,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se AZS Olsztyn vince la partita.",
+          "bookmaker": [
+            [
+              "admiralbet",
+              1.86
+            ],
+            [
+              "stake",
+              1.84
+            ],
+            [
+              "winbet",
+              1.83
+            ],
+            [
+              "betflag",
+              1.82
+            ],
+            [
+              "bwin",
+              1.82
+            ],
+            [
+              "goldbet",
+              1.82
+            ],
+            [
+              "lottomatica",
+              1.82
+            ],
+            [
+              "netbet",
+              1.82
+            ],
+            [
+              "planetwin365",
+              1.82
+            ],
+            [
+              "eurobet",
+              1.81
+            ],
+            [
+              "888sport",
+              1.8
+            ],
+            [
+              "codere",
+              1.8
+            ],
+            [
+              "pokerstars",
+              1.8
+            ],
+            [
+              "sisal",
+              1.8
+            ],
+            [
+              "snai",
+              1.8
+            ],
+            [
+              "winamax",
+              1.8
+            ],
+            [
+              "quigioco",
+              1.79
+            ],
+            [
+              "marathonbet",
+              1.77
+            ],
+            [
+              "bet365",
+              1.72
+            ],
+            [
+              "betsson",
+              1.68
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.4445729843772312,
+          "probPinnacle": 0.3289224952741021,
+          "quota": 2.84,
+          "fonteQuota": "mediana di 41 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Trefl Gdansk -1,5 vince se Trefl Gdansk vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "bwin",
+              2.85
+            ],
+            [
+              "winamax",
+              2.85
+            ],
+            [
+              "netbet",
+              2.82
+            ],
+            [
+              "marathonbet",
+              2.8
+            ],
+            [
+              "winbet",
+              2.8
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.5554270156227687,
+          "probPinnacle": 0.671077504725898,
+          "quota": 1.38,
+          "fonteQuota": "mediana di 41 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: AZS Olsztyn +1,5 vince se AZS Olsztyn vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "bwin",
+              1.38
+            ],
+            [
+              "netbet",
+              1.38
+            ],
+            [
+              "marathonbet",
+              1.37
+            ],
+            [
+              "winbet",
+              1.36
+            ],
+            [
+              "winamax",
+              1.34
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.7996087106861597,
+          "probPinnacle": 0.6076078631605821,
+          "quota": 1.45,
+          "fonteQuota": "mediana di 54 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 1.5,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Trefl Gdansk +1,5 vince se Trefl Gdansk vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "bet365",
+              1.5
+            ],
+            [
+              "marathonbet",
+              1.45
+            ],
+            [
+              "winamax",
+              1.43
+            ],
+            [
+              "bwin",
+              1.41
+            ],
+            [
+              "netbet",
+              1.41
+            ],
+            [
+              "888sport",
+              1.4
+            ],
+            [
+              "stake",
+              1.4
+            ],
+            [
+              "winbet",
+              1.4
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.20039128931384032,
+          "probPinnacle": 0.39239213683941787,
+          "quota": 2.5,
+          "fonteQuota": "mediana di 54 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 2.5,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: AZS Olsztyn -1,5 vince se AZS Olsztyn vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "888sport",
+              2.75
+            ],
+            [
+              "bwin",
+              2.7
+            ],
+            [
+              "netbet",
+              2.7
+            ],
+            [
+              "winbet",
+              2.7
+            ],
+            [
+              "stake",
+              2.65
+            ],
+            [
+              "marathonbet",
+              2.51
+            ],
+            [
+              "bet365",
+              2.5
+            ],
+            [
+              "winamax",
+              2.5
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Over 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.7297626939378258,
+          "probPinnacle": 0.6601056168987037,
+          "quota": 1.37,
+          "fonteQuota": "mediana di 47 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Over 3.5 vince se si gioca il quarto set (la partita finisce 3-1, 1-3, 3-2 o 2-3).",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.38
+            ],
+            [
+              "bwin",
+              1.3
+            ],
+            [
+              "stake",
+              1.29
+            ],
+            [
+              "winamax",
+              1.29
+            ],
+            [
+              "betsson",
+              1.28
+            ],
+            [
+              "netbet",
+              1.28
+            ],
+            [
+              "winbet",
+              1.28
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Under 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.2702373060621742,
+          "probPinnacle": 0.33989438310129616,
+          "quota": 2.85,
+          "fonteQuota": "mediana di 47 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Under 3.5 vince se la partita finisce 3-0 o 0-3.",
+          "bookmaker": [
+            [
+              "bwin",
+              3.3
+            ],
+            [
+              "winbet",
+              3.25
+            ],
+            [
+              "stake",
+              3.2
+            ],
+            [
+              "netbet",
+              3.15
+            ],
+            [
+              "betsson",
+              3.14
+            ],
+            [
+              "winamax",
+              3.1
+            ],
+            [
+              "marathonbet",
+              2.76
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "pallavolo-2026-12-26-projekt-warsaw-resovia-rzeszow",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "Projekt Warsaw - Resovia Rzeszow",
+      "casa": "Projekt Warsaw",
+      "trasferta": "Resovia Rzeszow",
+      "inizio": "2026-12-26T20:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Projekt Warsaw": 1596,
+        "Resovia Rzeszow": 1580
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Projekt Warsaw 1596 – Resovia Rzeszow 1580, vantaggio campo compreso: vittoria della casa 61% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Projekt Warsaw",
+          "probModello": null,
+          "probModelloStudio": 0.606968484203749,
+          "probPinnacle": 0.6164892300074276,
+          "quota": 1.55,
+          "fonteQuota": "mediana di 164 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 1.57,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Projekt Warsaw vince la partita.",
+          "bookmaker": [
+            [
+              "winamax",
+              1.6
+            ],
+            [
+              "admiralbet",
+              1.58
+            ],
+            [
+              "888sport",
+              1.571
+            ],
+            [
+              "bet365",
+              1.57
+            ],
+            [
+              "pokerstars",
+              1.57
+            ],
+            [
+              "sisal",
+              1.57
+            ],
+            [
+              "snai",
+              1.57
+            ],
+            [
+              "winbet",
+              1.56
+            ],
+            [
+              "starcasino",
+              1.556
+            ],
+            [
+              "betflag",
+              1.55
+            ],
+            [
+              "bwin",
+              1.55
+            ],
+            [
+              "goldbet",
+              1.55
+            ],
+            [
+              "lottomatica",
+              1.55
+            ],
+            [
+              "marathonbet",
+              1.55
+            ],
+            [
+              "netbet",
+              1.55
+            ],
+            [
+              "planetwin365",
+              1.55
+            ],
+            [
+              "stake",
+              1.55
+            ],
+            [
+              "eurobet",
+              1.54
+            ],
+            [
+              "betsson",
+              1.52
+            ],
+            [
+              "quigioco",
+              1.52
+            ],
+            [
+              "leovegas",
+              1.46
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Resovia Rzeszow",
+          "probModello": null,
+          "probModelloStudio": 0.39303151579625095,
+          "probPinnacle": 0.3835107699925724,
+          "quota": 2.25,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 2,32 su 164 bookmaker",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 2.25,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Resovia Rzeszow vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              2.48
+            ],
+            [
+              "admiralbet",
+              2.35
+            ],
+            [
+              "888sport",
+              2.3
+            ],
+            [
+              "bwin",
+              2.3
+            ],
+            [
+              "netbet",
+              2.3
+            ],
+            [
+              "winbet",
+              2.3
+            ],
+            [
+              "betflag",
+              2.29
+            ],
+            [
+              "goldbet",
+              2.29
+            ],
+            [
+              "lottomatica",
+              2.29
+            ],
+            [
+              "marathonbet",
+              2.29
+            ],
+            [
+              "planetwin365",
+              2.29
+            ],
+            [
+              "stake",
+              2.29
+            ],
+            [
+              "starcasino",
+              2.286
+            ],
+            [
+              "eurobet",
+              2.26
+            ],
+            [
+              "bet365",
+              2.25
+            ],
+            [
+              "betsson",
+              2.25
+            ],
+            [
+              "pokerstars",
+              2.25
+            ],
+            [
+              "quigioco",
+              2.25
+            ],
+            [
+              "sisal",
+              2.25
+            ],
+            [
+              "snai",
+              2.25
+            ],
+            [
+              "winamax",
+              2.2
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.40338925849127916,
+          "probPinnacle": 0.4620505992010653,
+          "quota": 2.06,
+          "fonteQuota": "mediana di 100 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 2.2,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Projekt Warsaw -1,5 vince se Projekt Warsaw vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "888sport",
+              2.2
+            ],
+            [
+              "bet365",
+              2.2
+            ],
+            [
+              "netbet",
+              2.17
+            ],
+            [
+              "bwin",
+              2.15
+            ],
+            [
+              "winbet",
+              2.15
+            ],
+            [
+              "stake",
+              2.14
+            ],
+            [
+              "marathonbet",
+              2.11
+            ],
+            [
+              "winamax",
+              2.1
+            ],
+            [
+              "leovegas",
+              2
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.5966107415087208,
+          "probPinnacle": 0.5379494007989348,
+          "quota": 1.61,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,66 su 100 bookmaker",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "quotaBet365": 1.61,
+          "oraQuotaBet365": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Resovia Rzeszow +1,5 vince se Resovia Rzeszow vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.71
+            ],
+            [
+              "marathonbet",
+              1.63
+            ],
+            [
+              "bwin",
+              1.62
+            ],
+            [
+              "netbet",
+              1.62
+            ],
+            [
+              "888sport",
+              1.615
+            ],
+            [
+              "bet365",
+              1.61
+            ],
+            [
+              "stake",
+              1.61
+            ],
+            [
+              "winbet",
+              1.6
+            ],
+            [
+              "winamax",
+              1.58
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.7685169253886274,
+          "probPinnacle": 0.7370684697129088,
+          "quota": 1.24,
+          "fonteQuota": "mediana di 46 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: Projekt Warsaw +1,5 vince se Projekt Warsaw vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "winamax",
+              1.27
+            ],
+            [
+              "marathonbet",
+              1.26
+            ],
+            [
+              "netbet",
+              1.26
+            ],
+            [
+              "winbet",
+              1.25
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.23148307461137263,
+          "probPinnacle": 0.2629315302870909,
+          "quota": 3.55,
+          "fonteQuota": "mediana di 46 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: Resovia Rzeszow -1,5 vince se Resovia Rzeszow vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "netbet",
+              3.5
+            ],
+            [
+              "winbet",
+              3.5
+            ],
+            [
+              "marathonbet",
+              3.4
+            ],
+            [
+              "winamax",
+              3.2
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Over 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.74006182197572,
+          "probPinnacle": 0.6304510341390481,
+          "quota": 1.39,
+          "fonteQuota": "mediana di 62 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Over 3.5 vince se si gioca il quarto set (la partita finisce 3-1, 1-3, 3-2 o 2-3).",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.4
+            ],
+            [
+              "winbet",
+              1.36
+            ],
+            [
+              "winamax",
+              1.34
+            ],
+            [
+              "betsson",
+              1.33
+            ],
+            [
+              "netbet",
+              1.33
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Under 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.25993817802428,
+          "probPinnacle": 0.369548965860952,
+          "quota": 2.72,
+          "fonteQuota": "mediana di 62 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-26T13:00:48+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Under 3.5 vince se la partita finisce 3-0 o 0-3.",
+          "bookmaker": [
+            [
+              "winbet",
+              2.95
+            ],
+            [
+              "betsson",
+              2.89
+            ],
+            [
+              "netbet",
+              2.85
+            ],
+            [
+              "winamax",
+              2.75
+            ],
+            [
+              "marathonbet",
+              2.68
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
