@@ -870,7 +870,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1173,7 +1173,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1213,7 +1213,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1500,9 +1500,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "in_revisione",
+      "motivoStato": "in revisione: quota 2,72 sotto la minima 2,85",
+      "oraUltimoControllo": "2026-12-26T19:00:31+01:00",
       "esito": null,
       "prova": true
     },
@@ -1541,7 +1541,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2463,7 +2463,13 @@
               1.35
             ]
           ],
-          "probModelloTarato": 0.6334
+          "probModelloTarato": 0.6334,
+          "chiusura": {
+            "quota": 1.31,
+            "prob": 0.7184506455643482,
+            "alle": "2026-12-26T19:00:31+01:00",
+            "minutiPrima": 9
+          }
         },
         {
           "sport": "calcio",
@@ -3607,7 +3613,13 @@
               1.35
             ]
           ],
-          "probModelloTarato": 0.6334
+          "probModelloTarato": 0.6334,
+          "chiusura": {
+            "quota": 1.31,
+            "prob": 0.7184506455643482,
+            "alle": "2026-12-26T19:00:31+01:00",
+            "minutiPrima": 9
+          }
         },
         {
           "sport": "pallavolo",
@@ -4592,7 +4604,13 @@
               1.35
             ]
           ],
-          "probModelloTarato": 0.6334
+          "probModelloTarato": 0.6334,
+          "chiusura": {
+            "quota": 1.31,
+            "prob": 0.7184506455643482,
+            "alle": "2026-12-26T19:00:31+01:00",
+            "minutiPrima": 9
+          }
         },
         {
           "sport": "pallavolo",
@@ -6029,7 +6047,13 @@
               1.35
             ]
           ],
-          "probModelloTarato": 0.6334
+          "probModelloTarato": 0.6334,
+          "chiusura": {
+            "quota": 1.31,
+            "prob": 0.7184506455643482,
+            "alle": "2026-12-26T19:00:31+01:00",
+            "minutiPrima": 9
+          }
         },
         {
           "sport": "pallavolo",
@@ -7005,7 +7029,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 2.1,
@@ -7453,7 +7483,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 1.9,
@@ -8697,7 +8733,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 1.9,
@@ -9368,7 +9410,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 2.1,
@@ -9621,7 +9669,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 1.9,
@@ -10669,7 +10723,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 2.1,
@@ -11117,7 +11177,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 1.9,
@@ -12361,7 +12427,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 1.9,
@@ -13032,7 +13104,13 @@
                 1.35
               ]
             ],
-            "probModelloTarato": 0.6334
+            "probModelloTarato": 0.6334,
+            "chiusura": {
+              "quota": 1.31,
+              "prob": 0.7184506455643482,
+              "alle": "2026-12-26T19:00:31+01:00",
+              "minutiPrima": 9
+            }
           }
         ],
         "quota": 2.1,
