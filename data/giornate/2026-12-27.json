@@ -936,9 +936,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 4,10 ≥ minima 3,26",
+      "oraUltimoControllo": "2026-12-27T23:47:36+01:00",
       "esito": null,
       "prova": true
     },
@@ -1010,9 +1010,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,70",
+      "oraUltimoControllo": "2026-12-27T23:47:36+01:00",
       "esito": null,
       "gambe": [
         {
@@ -1117,9 +1117,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,77",
+      "oraUltimoControllo": "2026-12-27T23:47:36+01:00",
       "esito": null,
       "gambe": [
         {
@@ -1233,7 +1233,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -1274,9 +1274,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,70 sotto la minima 1,79",
+      "oraUltimoControllo": "2026-12-27T23:47:36+01:00",
       "esito": null,
       "prova": true
     },
@@ -1316,9 +1316,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 1,77 ≥ minima 1,74",
+      "oraUltimoControllo": "2026-12-27T23:47:36+01:00",
       "esito": null,
       "prova": true
     },
@@ -1520,9 +1520,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,75 sotto la minima 1,91",
+      "oraUltimoControllo": "2026-12-27T23:47:36+01:00",
       "esito": null,
       "prova": true
     },
@@ -1562,9 +1562,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,65 sotto la minima 1,80",
+      "oraUltimoControllo": "2026-12-27T23:47:36+01:00",
       "esito": null,
       "prova": true
     },
@@ -2203,7 +2203,13 @@
               1.26
             ]
           ],
-          "probModelloTarato": 0.7463
+          "probModelloTarato": 0.7463,
+          "chiusura": {
+            "quota": 1.29,
+            "prob": 0.7430582714118108,
+            "alle": "2026-12-27T23:47:36+01:00",
+            "minutiPrima": 22
+          }
         },
         {
           "sport": "nba",
@@ -3380,7 +3386,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.7463
+            "probModelloTarato": 0.7463,
+            "chiusura": {
+              "quota": 1.29,
+              "prob": 0.7430582714118108,
+              "alle": "2026-12-27T23:47:36+01:00",
+              "minutiPrima": 22
+            }
           }
         ],
         "quota": 1.94,
@@ -3968,7 +3980,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.7463
+            "probModelloTarato": 0.7463,
+            "chiusura": {
+              "quota": 1.29,
+              "prob": 0.7430582714118108,
+              "alle": "2026-12-27T23:47:36+01:00",
+              "minutiPrima": 22
+            }
           }
         ],
         "quota": 1.94,
@@ -5981,7 +5999,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.7463
+            "probModelloTarato": 0.7463,
+            "chiusura": {
+              "quota": 1.29,
+              "prob": 0.7430582714118108,
+              "alle": "2026-12-27T23:47:36+01:00",
+              "minutiPrima": 22
+            }
           }
         ],
         "quota": 1.94,
@@ -6569,7 +6593,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.7463
+            "probModelloTarato": 0.7463,
+            "chiusura": {
+              "quota": 1.29,
+              "prob": 0.7430582714118108,
+              "alle": "2026-12-27T23:47:36+01:00",
+              "minutiPrima": 22
+            }
           }
         ],
         "quota": 1.94,
