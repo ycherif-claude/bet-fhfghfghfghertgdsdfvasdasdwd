@@ -1,0 +1,1272 @@
+{
+  "data": "2026-12-27",
+  "generataAlle": "2026-12-27T13:07:02+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 3,
+      "rimaste": 203
+    }
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "Squadre Serie A1 femminile non riconosciute: Millenium Brescia",
+    "Squadre Bundesliga non riconosciute: VC Bitterfeld-Wolfen",
+    "Squadre SuperLega non riconosciute: Power Volley Milano, VV Monza",
+    "Quote pallavolo: 10 partite di odss-api nei campionati ammessi non abbinate (squadre o orario)",
+    "Quote PlusLiga: nessuna partita su odss-api, quote da OddsPapi"
+  ],
+  "partite": [
+    {
+      "idOdss": [
+        "044aefe56ab7b3f2",
+        "873ac5479366bc3e"
+      ],
+      "idPartita": "pallavolo-2026-12-27-azzurra-volley-firenze-pallavolo-scandicci",
+      "sport": "pallavolo",
+      "competizione": "Serie A1 femminile",
+      "partita": "Azzurra Volley Firenze - Pallavolo Scandicci",
+      "casa": "Azzurra Volley Firenze",
+      "trasferta": "Pallavolo Scandicci",
+      "inizio": "2026-12-27T15:30:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Azzurra Volley Firenze": 1288,
+        "Pallavolo Scandicci": 1620
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Azzurra Volley Firenze 1288 – Pallavolo Scandicci 1620, vantaggio campo compreso: vittoria della casa 17% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Azzurra Volley Firenze",
+          "probModello": null,
+          "probModelloStudio": 0.17340261478166846,
+          "probPinnacle": 0.18905310480378307,
+          "quota": 4.82,
+          "fonteQuota": "mediana di 8 bookmaker (odss-api)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Azzurra Volley Firenze vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              4.9
+            ],
+            [
+              "888sport",
+              4.75
+            ],
+            [
+              "888sport_it",
+              4.75
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Pallavolo Scandicci",
+          "probModello": null,
+          "probModelloStudio": 0.8265973852183315,
+          "probPinnacle": 0.8109468951962168,
+          "quota": 1.12,
+          "fonteQuota": "mediana di 8 bookmaker (odss-api)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Pallavolo Scandicci vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.13
+            ],
+            [
+              "888sport",
+              1.12
+            ],
+            [
+              "888sport_it",
+              1.12
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "22ff0aa665f703d5",
+        "82de75d5703077f8",
+        "c2aa32cf70a04f46"
+      ],
+      "idPartita": "pallavolo-2026-12-27-swd-powervolleys-duren-barock-volleys-mtv-ludwigsburg",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "SWD Powervolleys Duren - Barock Volleys MTV Ludwigsburg",
+      "casa": "SWD Powervolleys Duren",
+      "trasferta": "Barock Volleys MTV Ludwigsburg",
+      "inizio": "2026-12-27T17:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "SWD Powervolleys Duren",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.7703331627905426,
+          "quota": 1.2,
+          "fonteQuota": "mediana di 87 bookmaker (odss-api)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se SWD Powervolleys Duren vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              1.2
+            ],
+            [
+              "zonagioco",
+              1.2
+            ],
+            [
+              "betwin360",
+              1.19
+            ],
+            [
+              "casinosanremo",
+              1.19
+            ],
+            [
+              "eplay24",
+              1.19
+            ],
+            [
+              "gioca7",
+              1.19
+            ],
+            [
+              "netbet",
+              1.19
+            ],
+            [
+              "sportium",
+              1.19
+            ],
+            [
+              "staryes",
+              1.19
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Barock Volleys MTV Ludwigsburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.22966683720945588,
+          "quota": 4,
+          "fonteQuota": "mediana di 87 bookmaker (odss-api)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Barock Volleys MTV Ludwigsburg vince la partita.",
+          "bookmaker": [
+            [
+              "betwin360",
+              4.15
+            ],
+            [
+              "casinosanremo",
+              4.15
+            ],
+            [
+              "eplay24",
+              4.15
+            ],
+            [
+              "gioca7",
+              4.15
+            ],
+            [
+              "netbet",
+              4.15
+            ],
+            [
+              "sportium",
+              4.15
+            ],
+            [
+              "staryes",
+              4.15
+            ],
+            [
+              "fastbet",
+              4
+            ],
+            [
+              "zonagioco",
+              4
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "91c937b83ae4afd5",
+        "df05b27e9e754a73"
+      ],
+      "idPartita": "pallavolo-2026-12-27-chieri-76-volleyball-cuneo-granda-volley",
+      "sport": "pallavolo",
+      "competizione": "Serie A1 femminile",
+      "partita": "Chieri 76 Volleyball - Cuneo Granda Volley",
+      "casa": "Chieri 76 Volleyball",
+      "trasferta": "Cuneo Granda Volley",
+      "inizio": "2026-12-27T18:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Chieri 76 Volleyball": 1663,
+        "Cuneo Granda Volley": 1307
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Chieri 76 Volleyball 1663 – Cuneo Granda Volley 1307, vantaggio campo compreso: vittoria della casa 92% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Chieri 76 Volleyball",
+          "probModello": null,
+          "probModelloStudio": 0.9164501518391017,
+          "probPinnacle": 0.8515413716656537,
+          "quota": 1.07,
+          "fonteQuota": "mediana di 8 bookmaker (odss-api)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Chieri 76 Volleyball vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.08
+            ],
+            [
+              "888sport",
+              1.06
+            ],
+            [
+              "888sport_it",
+              1.06
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Cuneo Granda Volley",
+          "probModello": null,
+          "probModelloStudio": 0.08354984816089828,
+          "probPinnacle": 0.1484586283343463,
+          "quota": 6.17,
+          "fonteQuota": "mediana di 8 bookmaker (odss-api)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Cuneo Granda Volley vince la partita.",
+          "bookmaker": [
+            [
+              "leovegas",
+              6.25
+            ],
+            [
+              "888sport",
+              6.1
+            ],
+            [
+              "888sport_it",
+              6.1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "pallavolo-2026-12-27-ks-norwid-czestochowa-cuprum-stilon-gorzow",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "KS Norwid Czestochowa - Cuprum Stilon Gorzow",
+      "casa": "KS Norwid Czestochowa",
+      "trasferta": "Cuprum Stilon Gorzow",
+      "inizio": "2026-12-27T15:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "KS Norwid Czestochowa": 1317,
+        "Cuprum Stilon Gorzow": 1270
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: KS Norwid Czestochowa 1317 – Cuprum Stilon Gorzow 1270, vantaggio campo compreso: vittoria della casa 65% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "KS Norwid Czestochowa",
+          "probModello": null,
+          "probModelloStudio": 0.6494863523847345,
+          "probPinnacle": 0.615079365079365,
+          "quota": 1.44,
+          "fonteQuota": "mediana di 164 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 1.53,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se KS Norwid Czestochowa vince la partita.",
+          "bookmaker": [
+            [
+              "bet365",
+              1.53
+            ],
+            [
+              "admiralbet",
+              1.5
+            ],
+            [
+              "starcasino",
+              1.455
+            ],
+            [
+              "888sport",
+              1.444
+            ],
+            [
+              "marathonbet",
+              1.44
+            ],
+            [
+              "pokerstars",
+              1.44
+            ],
+            [
+              "sisal",
+              1.44
+            ],
+            [
+              "snai",
+              1.44
+            ],
+            [
+              "leovegas",
+              1.43
+            ],
+            [
+              "stake",
+              1.43
+            ],
+            [
+              "betflag",
+              1.42
+            ],
+            [
+              "betsson",
+              1.42
+            ],
+            [
+              "bwin",
+              1.42
+            ],
+            [
+              "goldbet",
+              1.42
+            ],
+            [
+              "lottomatica",
+              1.42
+            ],
+            [
+              "netbet",
+              1.42
+            ],
+            [
+              "planetwin365",
+              1.42
+            ],
+            [
+              "winamax",
+              1.42
+            ],
+            [
+              "eurobet",
+              1.41
+            ],
+            [
+              "winbet",
+              1.41
+            ],
+            [
+              "codere",
+              1.4
+            ],
+            [
+              "quigioco",
+              1.39
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Cuprum Stilon Gorzow",
+          "probModello": null,
+          "probModelloStudio": 0.3505136476152655,
+          "probPinnacle": 0.38492063492063494,
+          "quota": 2.37,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 2,55 su 164 bookmaker",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 2.37,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Cuprum Stilon Gorzow vince la partita.",
+          "bookmaker": [
+            [
+              "bwin",
+              2.7
+            ],
+            [
+              "stake",
+              2.7
+            ],
+            [
+              "winbet",
+              2.69
+            ],
+            [
+              "netbet",
+              2.67
+            ],
+            [
+              "betflag",
+              2.66
+            ],
+            [
+              "goldbet",
+              2.66
+            ],
+            [
+              "lottomatica",
+              2.66
+            ],
+            [
+              "planetwin365",
+              2.66
+            ],
+            [
+              "winamax",
+              2.65
+            ],
+            [
+              "888sport",
+              2.625
+            ],
+            [
+              "quigioco",
+              2.61
+            ],
+            [
+              "codere",
+              2.6
+            ],
+            [
+              "eurobet",
+              2.6
+            ],
+            [
+              "leovegas",
+              2.6
+            ],
+            [
+              "pokerstars",
+              2.6
+            ],
+            [
+              "sisal",
+              2.6
+            ],
+            [
+              "snai",
+              2.6
+            ],
+            [
+              "marathonbet",
+              2.58
+            ],
+            [
+              "admiralbet",
+              2.55
+            ],
+            [
+              "starcasino",
+              2.546
+            ],
+            [
+              "betsson",
+              2.5
+            ],
+            [
+              "bet365",
+              2.37
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.4428859244726574,
+          "probPinnacle": 0.44327176781002636,
+          "quota": 2.02,
+          "fonteQuota": "mediana di 79 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 2.1,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: KS Norwid Czestochowa -1,5 vince se KS Norwid Czestochowa vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "888sport",
+              2.1
+            ],
+            [
+              "bet365",
+              2.1
+            ],
+            [
+              "bwin",
+              2.1
+            ],
+            [
+              "netbet",
+              2.08
+            ],
+            [
+              "stake",
+              2.06
+            ],
+            [
+              "winbet",
+              2.05
+            ],
+            [
+              "winamax",
+              2
+            ],
+            [
+              "leovegas",
+              1.94
+            ],
+            [
+              "marathonbet",
+              1.92
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.5571140755273426,
+          "probPinnacle": 0.5567282321899736,
+          "quota": 1.66,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,70 su 79 bookmaker",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 1.66,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Cuprum Stilon Gorzow +1,5 vince se Cuprum Stilon Gorzow vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.77
+            ],
+            [
+              "leovegas",
+              1.75
+            ],
+            [
+              "netbet",
+              1.67
+            ],
+            [
+              "winbet",
+              1.67
+            ],
+            [
+              "888sport",
+              1.667
+            ],
+            [
+              "bet365",
+              1.66
+            ],
+            [
+              "bwin",
+              1.66
+            ],
+            [
+              "stake",
+              1.66
+            ],
+            [
+              "winamax",
+              1.66
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": 0.7983952276963904,
+          "probPinnacle": 0.7313997477931904,
+          "quota": 1.27,
+          "fonteQuota": "mediana di 37 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: KS Norwid Czestochowa +1,5 vince se KS Norwid Czestochowa vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "bwin",
+              1.28
+            ],
+            [
+              "netbet",
+              1.28
+            ],
+            [
+              "winbet",
+              1.28
+            ],
+            [
+              "winamax",
+              1.26
+            ],
+            [
+              "marathonbet",
+              1.195
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": 0.20160477230360963,
+          "probPinnacle": 0.26860025220680955,
+          "quota": 3.48,
+          "fonteQuota": "mediana di 37 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Cuprum Stilon Gorzow -1,5 vince se Cuprum Stilon Gorzow vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              3.98
+            ],
+            [
+              "bwin",
+              3.4
+            ],
+            [
+              "winbet",
+              3.4
+            ],
+            [
+              "netbet",
+              3.35
+            ],
+            [
+              "winamax",
+              3.25
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Over 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.7302492415850902,
+          "probPinnacle": 0.6553808948004838,
+          "quota": 1.4,
+          "fonteQuota": "mediana di 52 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Over 3.5 vince se si gioca il quarto set (la partita finisce 3-1, 1-3, 3-2 o 2-3).",
+          "bookmaker": [
+            [
+              "bwin",
+              1.42
+            ],
+            [
+              "marathonbet",
+              1.42
+            ],
+            [
+              "netbet",
+              1.41
+            ],
+            [
+              "stake",
+              1.41
+            ],
+            [
+              "888sport",
+              1.4
+            ],
+            [
+              "betsson",
+              1.4
+            ],
+            [
+              "winamax",
+              1.4
+            ],
+            [
+              "winbet",
+              1.4
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Under 3.5",
+          "probModello": null,
+          "probModelloStudio": 0.2697507584149098,
+          "probPinnacle": 0.3446191051995164,
+          "quota": 2.7,
+          "fonteQuota": "mediana di 52 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Under 3.5 vince se la partita finisce 3-0 o 0-3.",
+          "bookmaker": [
+            [
+              "888sport",
+              2.75
+            ],
+            [
+              "bwin",
+              2.7
+            ],
+            [
+              "netbet",
+              2.65
+            ],
+            [
+              "stake",
+              2.65
+            ],
+            [
+              "winbet",
+              2.65
+            ],
+            [
+              "marathonbet",
+              2.61
+            ],
+            [
+              "betsson",
+              2.6
+            ],
+            [
+              "winamax",
+              2.5
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idPartita": "pallavolo-2026-12-27-gks-katowice-jastrzebie-barkom",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "GKS Katowice - Jastrzebie Barkom",
+      "casa": "GKS Katowice",
+      "trasferta": "Jastrzebie Barkom",
+      "inizio": "2026-12-27T18:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "GKS Katowice",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.673121254034117,
+          "quota": 1.33,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,34 su 163 bookmaker",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 1.33,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se GKS Katowice vince la partita.",
+          "bookmaker": [
+            [
+              "starcasino",
+              1.364
+            ],
+            [
+              "admiralbet",
+              1.35
+            ],
+            [
+              "leovegas",
+              1.34
+            ],
+            [
+              "marathonbet",
+              1.34
+            ],
+            [
+              "888sport",
+              1.333
+            ],
+            [
+              "bet365",
+              1.33
+            ],
+            [
+              "betflag",
+              1.33
+            ],
+            [
+              "bwin",
+              1.33
+            ],
+            [
+              "goldbet",
+              1.33
+            ],
+            [
+              "lottomatica",
+              1.33
+            ],
+            [
+              "netbet",
+              1.33
+            ],
+            [
+              "planetwin365",
+              1.33
+            ],
+            [
+              "stake",
+              1.33
+            ],
+            [
+              "winamax",
+              1.33
+            ],
+            [
+              "eurobet",
+              1.32
+            ],
+            [
+              "quigioco",
+              1.31
+            ],
+            [
+              "betsson",
+              1.3
+            ],
+            [
+              "pokerstars",
+              1.3
+            ],
+            [
+              "sisal",
+              1.3
+            ],
+            [
+              "snai",
+              1.3
+            ],
+            [
+              "winbet",
+              1.3
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Jastrzebie Barkom",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.32687874596588284,
+          "quota": 2.92,
+          "fonteQuota": "mediana di 163 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 3.25,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Vincente: vince se Jastrzebie Barkom vince la partita.",
+          "bookmaker": [
+            [
+              "winbet",
+              3.3
+            ],
+            [
+              "888sport",
+              3.25
+            ],
+            [
+              "bet365",
+              3.25
+            ],
+            [
+              "pokerstars",
+              3.2
+            ],
+            [
+              "sisal",
+              3.2
+            ],
+            [
+              "snai",
+              3.2
+            ],
+            [
+              "admiralbet",
+              3.15
+            ],
+            [
+              "bwin",
+              3.1
+            ],
+            [
+              "winamax",
+              3.1
+            ],
+            [
+              "betflag",
+              3.05
+            ],
+            [
+              "goldbet",
+              3.05
+            ],
+            [
+              "lottomatica",
+              3.05
+            ],
+            [
+              "netbet",
+              3.05
+            ],
+            [
+              "planetwin365",
+              3.05
+            ],
+            [
+              "stake",
+              3.05
+            ],
+            [
+              "betsson",
+              3
+            ],
+            [
+              "eurobet",
+              3
+            ],
+            [
+              "quigioco",
+              2.99
+            ],
+            [
+              "marathonbet",
+              2.97
+            ],
+            [
+              "leovegas",
+              2.9
+            ],
+            [
+              "starcasino",
+              2.9
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.5251932817915222,
+          "quota": 1.72,
+          "fonteQuota": "bet365 via OddsPapi, più bassa della mediana 1,74 su 100 bookmaker",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 1.72,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: GKS Katowice -1,5 vince se GKS Katowice vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "leovegas",
+              1.76
+            ],
+            [
+              "marathonbet",
+              1.75
+            ],
+            [
+              "888sport",
+              1.727
+            ],
+            [
+              "bet365",
+              1.72
+            ],
+            [
+              "bwin",
+              1.72
+            ],
+            [
+              "netbet",
+              1.72
+            ],
+            [
+              "stake",
+              1.71
+            ],
+            [
+              "winamax",
+              1.7
+            ],
+            [
+              "winbet",
+              1.62
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set -1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.4748067182084777,
+          "quota": 1.95,
+          "fonteQuota": "mediana di 100 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "quotaBet365": 2,
+          "oraQuotaBet365": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Handicap set: Jastrzebie Barkom +1,5 vince se Jastrzebie Barkom vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "winbet",
+              2.15
+            ],
+            [
+              "888sport",
+              2
+            ],
+            [
+              "bet365",
+              2
+            ],
+            [
+              "bwin",
+              2
+            ],
+            [
+              "netbet",
+              2
+            ],
+            [
+              "stake",
+              1.98
+            ],
+            [
+              "winamax",
+              1.98
+            ],
+            [
+              "marathonbet",
+              1.94
+            ],
+            [
+              "leovegas",
+              1.92
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "casa",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.8080297521612654,
+          "quota": 1.14,
+          "fonteQuota": "mediana di 44 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: GKS Katowice +1,5 vince se GKS Katowice vince la partita o perde 2-3.",
+          "bookmaker": [
+            [
+              "marathonbet",
+              1.147
+            ],
+            [
+              "netbet",
+              1.14
+            ],
+            [
+              "winbet",
+              1.13
+            ],
+            [
+              "winamax",
+              1.12
+            ]
+          ]
+        },
+        {
+          "mercato": "Handicap set +1.5",
+          "selezione": "trasferta",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.19197024783873415,
+          "quota": 4.7,
+          "fonteQuota": "mediana di 44 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Handicap set: Jastrzebie Barkom -1,5 vince se Jastrzebie Barkom vince 3-0 o 3-1.",
+          "bookmaker": [
+            [
+              "winbet",
+              5
+            ],
+            [
+              "winamax",
+              4.9
+            ],
+            [
+              "netbet",
+              4.85
+            ],
+            [
+              "marathonbet",
+              4.65
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Over 3.5",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.6137458787725083,
+          "quota": 1.48,
+          "fonteQuota": "mediana di 74 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Over 3.5 vince se si gioca il quarto set (la partita finisce 3-1, 1-3, 3-2 o 2-3).",
+          "bookmaker": [
+            [
+              "winbet",
+              1.5
+            ],
+            [
+              "marathonbet",
+              1.46
+            ],
+            [
+              "888sport",
+              1.444
+            ],
+            [
+              "bwin",
+              1.42
+            ],
+            [
+              "netbet",
+              1.42
+            ],
+            [
+              "stake",
+              1.42
+            ],
+            [
+              "winamax",
+              1.41
+            ],
+            [
+              "betsson",
+              1.4
+            ]
+          ]
+        },
+        {
+          "mercato": "Totale set 3.5",
+          "selezione": "Under 3.5",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.38625412122749175,
+          "quota": 2.45,
+          "fonteQuota": "mediana di 74 bookmaker (OddsPapi)",
+          "oraQuota": "2026-12-27T13:07:02+01:00",
+          "frequenzaCampionato": null,
+          "spiegazione": "Totale set: Under 3.5 vince se la partita finisce 3-0 o 0-3.",
+          "bookmaker": [
+            [
+              "bwin",
+              2.65
+            ],
+            [
+              "888sport",
+              2.625
+            ],
+            [
+              "betsson",
+              2.6
+            ],
+            [
+              "netbet",
+              2.6
+            ],
+            [
+              "stake",
+              2.6
+            ],
+            [
+              "winamax",
+              2.5
+            ],
+            [
+              "marathonbet",
+              2.49
+            ],
+            [
+              "winbet",
+              2.4
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
