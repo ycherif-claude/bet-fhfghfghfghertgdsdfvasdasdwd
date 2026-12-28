@@ -1,0 +1,141 @@
+{
+  "data": "2026-12-28",
+  "generataAlle": "2026-12-28T15:52:44+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 1,
+      "rimaste": 202
+    }
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "Squadre Bundesliga non riconosciute: VCO Berlin",
+    "Quote pallavolo: 2 partite di odss-api nei campionati ammessi non abbinate (squadre o orario)"
+  ],
+  "partite": [
+    {
+      "idOdss": [
+        "6fb4d01cf3756492",
+        "b110ca111b878dec"
+      ],
+      "idPartita": "pallavolo-2026-12-28-svg-luneburg-wwk-volleys-munich",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "Svg Luneburg - Wwk Volleys Munich",
+      "casa": "Svg Luneburg",
+      "trasferta": "Wwk Volleys Munich",
+      "inizio": "2026-12-28T19:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Svg Luneburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.8626082783766731,
+          "quota": 1.07,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-28T15:52:44+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Svg Luneburg vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              1.077
+            ],
+            [
+              "zonagioco",
+              1.077
+            ],
+            [
+              "betwin360",
+              1.05
+            ],
+            [
+              "casinosanremo",
+              1.05
+            ],
+            [
+              "eplay24",
+              1.05
+            ],
+            [
+              "gioca7",
+              1.05
+            ],
+            [
+              "netbet",
+              1.05
+            ],
+            [
+              "sportium",
+              1.05
+            ],
+            [
+              "staryes",
+              1.05
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Wwk Volleys Munich",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.13739172162332777,
+          "quota": 6.66,
+          "fonteQuota": "mediana di 85 bookmaker (odss-api)",
+          "oraQuota": "2026-12-28T15:52:44+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Wwk Volleys Munich vince la partita.",
+          "bookmaker": [
+            [
+              "betwin360",
+              7.75
+            ],
+            [
+              "casinosanremo",
+              7.75
+            ],
+            [
+              "eplay24",
+              7.75
+            ],
+            [
+              "gioca7",
+              7.75
+            ],
+            [
+              "netbet",
+              7.75
+            ],
+            [
+              "sportium",
+              7.75
+            ],
+            [
+              "staryes",
+              7.75
+            ],
+            [
+              "fastbet",
+              6.667
+            ],
+            [
+              "zonagioco",
+              6.667
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
