@@ -904,7 +904,7 @@
       "stato": "confermata",
       "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 2,02 · giocatori chiave non indicati dal giro del mattino; quota 1,71",
       "oraUltimoControllo": "2026-12-27T02:02:49+01:00",
-      "esito": null,
+      "esito": "persa",
       "gambe": [
         {
           "id": "nba-2026-12-26-dallas-mavericks-phoenix-suns-totale-punti-221-5-over-221-5",
@@ -975,7 +975,8 @@
           "stato": "in_attesa",
           "motivoStato": null,
           "oraUltimoControllo": null,
-          "esito": null
+          "esito": "persa",
+          "esitoDalRegistro": true
         },
         {
           "id": "nba-2026-12-26-utah-jazz-indiana-pacers-vincente-indiana-pacers",
@@ -1135,8 +1136,9 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
-      "prova": true
+      "esito": "persa",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-12-26-oud-heverlee-leuven-westerlo-1x2-2",
@@ -1175,8 +1177,9 @@
       "stato": "in_attesa",
       "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
-      "esito": null,
-      "prova": true
+      "esito": "persa",
+      "prova": true,
+      "esitoDalRegistro": true
     },
     {
       "id": "calcio-2026-12-26-kilmarnock-rangers-handicap-asiatico-piu-1-trasferta",
