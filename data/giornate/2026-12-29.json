@@ -2398,9 +2398,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "formazioni ufficiali uscite (giocatori chiave non indicati dal giro del mattino); quota 4,75 ≥ minima 4,13",
+      "oraUltimoControllo": "2026-12-29T19:44:30+01:00",
       "esito": null,
       "prova": true
     },
@@ -2722,7 +2722,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -2762,9 +2762,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "quota 1,90 ≥ minima 1,89",
+      "oraUltimoControllo": "2026-12-29T19:44:30+01:00",
       "esito": null,
       "prova": true
     },
@@ -2803,9 +2803,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,91 sotto la minima 1,92",
+      "oraUltimoControllo": "2026-12-29T19:44:30+01:00",
       "esito": null,
       "prova": true
     },
@@ -3369,9 +3369,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": null,
-      "oraUltimoControllo": null,
+      "stato": "in_revisione",
+      "motivoStato": "in revisione: quota 1,71 sotto la minima 1,73",
+      "oraUltimoControllo": "2026-12-29T19:44:30+01:00",
       "esito": null,
       "prova": true
     },
@@ -4810,7 +4810,13 @@
               "sportium",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.4,
+            "prob": 0.6920732763098659,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "basket",
@@ -4987,7 +4993,13 @@
               1.25
             ]
           ],
-          "probModelloTarato": null
+          "probModelloTarato": null,
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7376884422110552,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -6971,7 +6983,13 @@
               "sportium",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.4,
+            "prob": 0.6920732763098659,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "basket",
@@ -7148,7 +7166,13 @@
               1.25
             ]
           ],
-          "probModelloTarato": null
+          "probModelloTarato": null,
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7376884422110552,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -7269,7 +7293,13 @@
               "planetwin365",
               1.4
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.44,
+            "prob": 0.6527977044476327,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -12141,7 +12171,13 @@
               "sportium",
               1.37
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.4,
+            "prob": 0.6920732763098659,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 0
+          }
         },
         {
           "sport": "basket",
@@ -12318,7 +12354,13 @@
               1.25
             ]
           ],
-          "probModelloTarato": null
+          "probModelloTarato": null,
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7376884422110552,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -12439,7 +12481,13 @@
               "planetwin365",
               1.4
             ]
-          ]
+          ],
+          "chiusura": {
+            "quota": 1.44,
+            "prob": 0.6527977044476327,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -15734,7 +15782,13 @@
               1.25
             ]
           ],
-          "probModelloTarato": null
+          "probModelloTarato": null,
+          "chiusura": {
+            "quota": 1.3,
+            "prob": 0.7376884422110552,
+            "alle": "2026-12-29T19:44:30+01:00",
+            "minutiPrima": 15
+          }
         },
         {
           "sport": "calcio",
@@ -18489,7 +18543,21 @@
                 "leovegas",
                 1.3
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.32,
+              "prob": 0.6901157613535174,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            },
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.32,
+              "prob": 0.6901157613535174,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            }
           }
         ],
         "quota": 1.32,
@@ -18627,7 +18695,21 @@
                 "vincitu",
                 1.64
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.68,
+              "prob": 0.5569894850702339,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            },
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.68,
+              "prob": 0.5569894850702339,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           }
         ],
         "quota": 1.66,
@@ -18753,7 +18835,17 @@
                 "planetwin365",
                 1.3
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "fuori",
+              "motivi": [
+                "modello e mercato non più d'accordo (mercato 74%)"
+              ],
+              "quota": 1.3,
+              "prob": 0.73559048770657,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 45
+            }
           }
         ],
         "quota": 1.34,
@@ -18919,7 +19011,15 @@
                 "leovegas",
                 1.21
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.25,
+              "prob": 0.7352643305651204,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.25,
@@ -19053,7 +19153,15 @@
                 "leovegas",
                 1.23
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.25,
+              "prob": 0.745105872952457,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.25,
@@ -19099,7 +19207,15 @@
                 "leovegas",
                 1.24
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.26,
+              "prob": 0.732157506152584,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.26,
@@ -19185,7 +19301,15 @@
                 "quigioco",
                 1.24
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.27,
+              "prob": 0.7321097133429574,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.28,
@@ -19339,7 +19463,15 @@
                 "leovegas",
                 1.24
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.28,
+              "prob": 0.7053223712678494,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.29,
@@ -19545,7 +19677,15 @@
                 "leovegas",
                 1.25
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.32,
+              "prob": 0.6987951807228915,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.31,
@@ -19691,7 +19831,15 @@
                 "leovegas",
                 1.27
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.3,
+              "prob": 0.7153566074105804,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.3,
@@ -19857,7 +20005,15 @@
                 "leovegas",
                 1.26
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.3,
+              "prob": 0.704683434518647,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.31,
@@ -20003,7 +20159,15 @@
                 "leovegas",
                 1.22
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.26,
+              "prob": 0.7129094412331407,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.26,
@@ -20213,7 +20377,15 @@
                 "leovegas",
                 1.23
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.3,
+              "prob": 0.7136715391229579,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.3,
@@ -20241,7 +20413,15 @@
             "probMercato": 0.6753,
             "probModello": 0.6433901939266129,
             "esito": null,
-            "probModelloTarato": 0.6883
+            "probModelloTarato": 0.6883,
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.39,
+              "prob": 0.6689191501807795,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.41,
@@ -20407,7 +20587,15 @@
                 "888sport_it",
                 1.65
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "confermata",
+              "motivi": [],
+              "quota": 1.69,
+              "prob": 0.5569436456096137,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 60
+            }
           }
         ],
         "quota": 1.68,
@@ -20545,7 +20733,17 @@
                 "leovegas",
                 1.45
               ]
-            ]
+            ],
+            "ricontrollo": {
+              "esito": "fuori",
+              "motivi": [
+                "modello e mercato non più d'accordo (mercato 64%)"
+              ],
+              "quota": 1.49,
+              "prob": 0.6390928452815311,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 75
+            }
           }
         ],
         "quota": 1.49,
@@ -21918,7 +22116,13 @@
                 1.25
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7376884422110552,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -22039,7 +22243,13 @@
                 "planetwin365",
                 1.4
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.44,
+              "prob": 0.6527977044476327,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           }
         ],
         "quota": 1.9,
@@ -22113,7 +22323,13 @@
                 "sportium",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6920732763098659,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -22450,7 +22666,13 @@
                 1.25
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7376884422110552,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -22812,7 +23034,13 @@
                 "sportium",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6920732763098659,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -24001,7 +24229,13 @@
                 "planetwin365",
                 1.4
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.44,
+              "prob": 0.6527977044476327,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -24577,7 +24811,13 @@
                 1.25
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7376884422110552,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -24698,7 +24938,13 @@
                 "planetwin365",
                 1.4
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.44,
+              "prob": 0.6527977044476327,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           }
         ],
         "quota": 1.9,
@@ -24772,7 +25018,13 @@
                 "sportium",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6920732763098659,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -33516,7 +33768,13 @@
                 1.25
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7376884422110552,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -33637,7 +33895,13 @@
                 "planetwin365",
                 1.4
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.44,
+              "prob": 0.6527977044476327,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           }
         ],
         "quota": 1.9,
@@ -33846,7 +34110,13 @@
                 "sportium",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6920732763098659,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -35134,7 +35404,13 @@
                 1.25
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7376884422110552,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -35496,7 +35772,13 @@
                 "sportium",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6920732763098659,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -36478,7 +36760,13 @@
                 "planetwin365",
                 1.4
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.44,
+              "prob": 0.6527977044476327,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -38327,7 +38615,13 @@
                 1.25
               ]
             ],
-            "probModelloTarato": null
+            "probModelloTarato": null,
+            "chiusura": {
+              "quota": 1.3,
+              "prob": 0.7376884422110552,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           },
           {
             "sport": "calcio",
@@ -38697,7 +38991,13 @@
                 "sportium",
                 1.37
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.4,
+              "prob": 0.6920732763098659,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 0
+            }
           },
           {
             "sport": "calcio",
@@ -38969,7 +39269,13 @@
                 "planetwin365",
                 1.4
               ]
-            ]
+            ],
+            "chiusura": {
+              "quota": 1.44,
+              "prob": 0.6527977044476327,
+              "alle": "2026-12-29T19:44:30+01:00",
+              "minutiPrima": 15
+            }
           }
         ],
         "quota": 1.92,
