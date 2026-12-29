@@ -1,0 +1,438 @@
+{
+  "data": "2026-12-29",
+  "generataAlle": "2026-12-29T15:00:45+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 1,
+      "rimaste": 201
+    }
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "Squadre Bundesliga non riconosciute: VCO Berlin",
+    "Quote pallavolo: 1 partite di odss-api nei campionati ammessi non abbinate (squadre o orario)"
+  ],
+  "partite": [
+    {
+      "idOdss": [
+        "87ec5d6c9d98df46"
+      ],
+      "idPartita": "pallavolo-2026-12-29-vfb-friedrichshafen-tv-rottenburg",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "VfB Friedrichshafen - TV Rottenburg",
+      "casa": "VfB Friedrichshafen",
+      "trasferta": "TV Rottenburg",
+      "inizio": "2026-12-29T19:00:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "VfB Friedrichshafen",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.9048966499228269,
+          "quota": 1.03,
+          "fonteQuota": "mediana di 12 bookmaker (odss-api)",
+          "oraQuota": "2026-12-29T15:00:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se VfB Friedrichshafen vince la partita.",
+          "bookmaker": [
+            [
+              "betwin360",
+              1.03
+            ],
+            [
+              "casinosanremo",
+              1.03
+            ],
+            [
+              "eplay24",
+              1.03
+            ],
+            [
+              "gioca7",
+              1.03
+            ],
+            [
+              "netbet",
+              1.03
+            ],
+            [
+              "sportium",
+              1.03
+            ],
+            [
+              "staryes",
+              1.03
+            ],
+            [
+              "quigioco",
+              1.01
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "TV Rottenburg",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.09510335007717304,
+          "quota": 9.25,
+          "fonteQuota": "mediana di 12 bookmaker (odss-api)",
+          "oraQuota": "2026-12-29T15:00:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se TV Rottenburg vince la partita.",
+          "bookmaker": [
+            [
+              "betwin360",
+              9.25
+            ],
+            [
+              "casinosanremo",
+              9.25
+            ],
+            [
+              "eplay24",
+              9.25
+            ],
+            [
+              "gioca7",
+              9.25
+            ],
+            [
+              "netbet",
+              9.25
+            ],
+            [
+              "sportium",
+              9.25
+            ],
+            [
+              "staryes",
+              9.25
+            ],
+            [
+              "quigioco",
+              9.2
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "02444bff1b309f16",
+        "359ed2ebcf21d4a8",
+        "5c5bf2a577c1f9e4",
+        "f1dd27c11fcb6f1b",
+        "fb674e7504d9fc0d"
+      ],
+      "idPartita": "pallavolo-2026-12-29-ft-1844-freiburg-netzhoppers-konigs-wusterhausen",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "FT 1844 Freiburg - Netzhoppers Konigs Wusterhausen",
+      "casa": "FT 1844 Freiburg",
+      "trasferta": "Netzhoppers Konigs Wusterhausen",
+      "inizio": "2026-12-29T20:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "FT 1844 Freiburg": 1503,
+        "Netzhoppers Konigs Wusterhausen": 1483
+      },
+      "pesoModello": 0.25,
+      "ragionamentoBase": [
+        "Elo: FT 1844 Freiburg 1503 – Netzhoppers Konigs Wusterhausen 1483, vantaggio campo compreso: vittoria della casa 61% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "FT 1844 Freiburg",
+          "probModello": null,
+          "probModelloStudio": 0.6122557702146524,
+          "probPinnacle": 0.5155186632954041,
+          "quota": 1.8,
+          "fonteQuota": "mediana di 52 bookmaker (odss-api)",
+          "oraQuota": "2026-12-29T15:00:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se FT 1844 Freiburg vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.83
+            ],
+            [
+              "netwin",
+              1.83
+            ],
+            [
+              "starcasino",
+              1.83
+            ],
+            [
+              "winamax",
+              1.82
+            ],
+            [
+              "bgame",
+              1.81
+            ],
+            [
+              "codere",
+              1.81
+            ],
+            [
+              "marathonbet",
+              1.81
+            ],
+            [
+              "perlaplay",
+              1.81
+            ],
+            [
+              "sportbet",
+              1.81
+            ],
+            [
+              "sunbet",
+              1.81
+            ],
+            [
+              "totosi",
+              1.81
+            ],
+            [
+              "williamhill",
+              1.81
+            ],
+            [
+              "admiralbet",
+              1.8
+            ],
+            [
+              "betflag",
+              1.8
+            ],
+            [
+              "betwin360",
+              1.8
+            ],
+            [
+              "casinosanremo",
+              1.8
+            ],
+            [
+              "eplay24",
+              1.8
+            ],
+            [
+              "fastbet",
+              1.8
+            ],
+            [
+              "gioca7",
+              1.8
+            ],
+            [
+              "goldbet",
+              1.8
+            ],
+            [
+              "lottomatica",
+              1.8
+            ],
+            [
+              "netbet",
+              1.8
+            ],
+            [
+              "planetwin365",
+              1.8
+            ],
+            [
+              "sportium",
+              1.8
+            ],
+            [
+              "starvegas",
+              1.8
+            ],
+            [
+              "staryes",
+              1.8
+            ],
+            [
+              "vincitu",
+              1.8
+            ],
+            [
+              "zonagioco",
+              1.8
+            ],
+            [
+              "daznbet",
+              1.78
+            ],
+            [
+              "domusbet",
+              1.78
+            ],
+            [
+              "eurobet",
+              1.75
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Netzhoppers Konigs Wusterhausen",
+          "probModello": null,
+          "probModelloStudio": 0.3877442297853476,
+          "probPinnacle": 0.48448133670459587,
+          "quota": 1.91,
+          "fonteQuota": "mediana di 52 bookmaker (odss-api)",
+          "oraQuota": "2026-12-29T15:00:45+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Netzhoppers Konigs Wusterhausen vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.95
+            ],
+            [
+              "netwin",
+              1.95
+            ],
+            [
+              "starcasino",
+              1.95
+            ],
+            [
+              "winamax",
+              1.94
+            ],
+            [
+              "bgame",
+              1.93
+            ],
+            [
+              "codere",
+              1.93
+            ],
+            [
+              "marathonbet",
+              1.93
+            ],
+            [
+              "perlaplay",
+              1.93
+            ],
+            [
+              "sportbet",
+              1.93
+            ],
+            [
+              "sunbet",
+              1.93
+            ],
+            [
+              "totosi",
+              1.93
+            ],
+            [
+              "williamhill",
+              1.93
+            ],
+            [
+              "betflag",
+              1.91
+            ],
+            [
+              "betwin360",
+              1.91
+            ],
+            [
+              "casinosanremo",
+              1.91
+            ],
+            [
+              "eplay24",
+              1.91
+            ],
+            [
+              "gioca7",
+              1.91
+            ],
+            [
+              "goldbet",
+              1.91
+            ],
+            [
+              "lottomatica",
+              1.91
+            ],
+            [
+              "netbet",
+              1.91
+            ],
+            [
+              "planetwin365",
+              1.91
+            ],
+            [
+              "sportium",
+              1.91
+            ],
+            [
+              "staryes",
+              1.91
+            ],
+            [
+              "vincitu",
+              1.91
+            ],
+            [
+              "fastbet",
+              1.909
+            ],
+            [
+              "zonagioco",
+              1.909
+            ],
+            [
+              "admiralbet",
+              1.9
+            ],
+            [
+              "starvegas",
+              1.9
+            ],
+            [
+              "daznbet",
+              1.89
+            ],
+            [
+              "domusbet",
+              1.89
+            ],
+            [
+              "eurobet",
+              1.86
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
