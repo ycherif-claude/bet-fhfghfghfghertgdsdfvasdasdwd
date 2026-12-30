@@ -198,7 +198,7 @@
     },
     "nba-2026-12-29-oklahoma-city-thunder-milwaukee-bucks-totale-punti-224-5-over-224-5": {
       "esito": "revisione",
-      "motivo": "in revisione: quota 1,74 sotto la minima 1,82",
+      "motivo": "in revisione: quota 1,74 sotto la minima 1,82 (controllo non eseguito prima dell'inizio)",
       "problemi": [
         {
           "tipo": "quota",
@@ -208,7 +208,9 @@
       "dettagli": [
         "giocatori chiave non indicati dal giro del mattino"
       ],
-      "alle": "2026-12-30T00:56:47+01:00"
+      "alle": "2026-12-30T05:31:41+01:00",
+      "regola": true,
+      "tardi": true
     },
     "nba-2026-12-29-charlotte-hornets-orlando-magic-totale-punti-204-5-over-204-5": {
       "esito": "confermata",
@@ -259,6 +261,26 @@
       ],
       "alle": "2026-12-30T00:56:47+01:00",
       "regola": true
+    },
+    "M-nba-2026-12-29-portland-trail-blazers-brooklyn-nets-vincente-brooklyn-nets+basket-2026-12-29-kk-partizan-nis-zalgiris-vincente-kk-partizan-nis#0": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-30T05:31:41+01:00"
+    },
+    "nba-2026-12-29-portland-trail-blazers-brooklyn-nets-vincente-brooklyn-nets": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-30T05:31:41+01:00"
+    },
+    "nba-2026-12-29-sacramento-kings-philadelphia-76ers-vincente-sacramento-kings": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-30T05:31:41+01:00"
+    },
+    "nba-2026-12-29-los-angeles-lakers-houston-rockets-totale-punti-226-5-over-226-5": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-30T05:31:41+01:00"
     }
   },
   "claude": {
