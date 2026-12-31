@@ -143,6 +143,36 @@
       ],
       "alle": "2026-12-30T20:35:11+01:00",
       "regola": true
+    },
+    "nba-2026-12-30-detroit-pistons-new-orleans-pelicans-handicap-meno-9-5-casa": {
+      "esito": "non-eseguito",
+      "motivo": "controllo prima della partita non eseguito: valutata sui dati del mattino",
+      "alle": "2026-12-31T01:38:01+01:00"
+    },
+    "nba-2026-12-30-toronto-raptors-washington-wizards-vincente-washington-wizards": {
+      "esito": "confermata",
+      "motivo": "giocatori chiave non indicati dal giro del mattino; quota 3,30 ≥ minima 3,30",
+      "problemi": [],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino",
+        "quota 3,30 ≥ minima 3,30"
+      ],
+      "alle": "2026-12-31T01:38:01+01:00"
+    },
+    "nba-2026-12-30-chicago-bulls-boston-celtics-totale-punti-224-5-over-224-5": {
+      "esito": "annullata",
+      "motivo": "regola automatica (troppo tardi per Claude): quota 1,73 sotto la minima 1,87",
+      "problemi": [
+        {
+          "tipo": "quota",
+          "testo": "quota 1,73 sotto la minima 1,87"
+        }
+      ],
+      "dettagli": [
+        "giocatori chiave non indicati dal giro del mattino"
+      ],
+      "alle": "2026-12-31T01:38:01+01:00",
+      "regola": true
     }
   },
   "claude": {

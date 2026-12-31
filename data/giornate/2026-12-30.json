@@ -1603,9 +1603,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "confermata",
+      "motivoStato": "giocatori chiave non indicati dal giro del mattino; quota 3,30 ≥ minima 3,30",
+      "oraUltimoControllo": "2026-12-31T01:38:01+01:00",
       "esito": null,
       "prova": true
     },
@@ -2171,9 +2171,9 @@
           "motivo": "giornata piena"
         }
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 1,73 sotto la minima 1,87",
+      "oraUltimoControllo": "2026-12-31T01:38:01+01:00",
       "esito": null,
       "prova": true
     },
@@ -2213,7 +2213,7 @@
         }
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -3430,7 +3430,13 @@
               1.26
             ]
           ],
-          "probModelloTarato": 0.6198
+          "probModelloTarato": 0.6198,
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.7034747388616499,
+            "alle": "2026-12-31T01:38:01+01:00",
+            "minutiPrima": 2
+          }
         },
         {
           "sport": "nba",
@@ -5744,7 +5750,13 @@
               1.26
             ]
           ],
-          "probModelloTarato": 0.6198
+          "probModelloTarato": 0.6198,
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.7034747388616499,
+            "alle": "2026-12-31T01:38:01+01:00",
+            "minutiPrima": 2
+          }
         },
         {
           "sport": "nba",
@@ -7053,7 +7065,13 @@
               1.26
             ]
           ],
-          "probModelloTarato": 0.6198
+          "probModelloTarato": 0.6198,
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.7034747388616499,
+            "alle": "2026-12-31T01:38:01+01:00",
+            "minutiPrima": 2
+          }
         },
         {
           "sport": "nba",
@@ -7838,7 +7856,13 @@
               1.26
             ]
           ],
-          "probModelloTarato": 0.6198
+          "probModelloTarato": 0.6198,
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.7034747388616499,
+            "alle": "2026-12-31T01:38:01+01:00",
+            "minutiPrima": 2
+          }
         },
         {
           "sport": "nba",
@@ -8800,7 +8824,13 @@
               1.26
             ]
           ],
-          "probModelloTarato": 0.6198
+          "probModelloTarato": 0.6198,
+          "chiusura": {
+            "quota": 1.35,
+            "prob": 0.7034747388616499,
+            "alle": "2026-12-31T01:38:01+01:00",
+            "minutiPrima": 2
+          }
         },
         {
           "sport": "nba",
@@ -10926,7 +10956,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.6198
+            "probModelloTarato": 0.6198,
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.7034747388616499,
+              "alle": "2026-12-31T01:38:01+01:00",
+              "minutiPrima": 2
+            }
           }
         ],
         "quota": 1.97,
@@ -11910,7 +11946,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.6198
+            "probModelloTarato": 0.6198,
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.7034747388616499,
+              "alle": "2026-12-31T01:38:01+01:00",
+              "minutiPrima": 2
+            }
           },
           {
             "sport": "nba",
@@ -14539,7 +14581,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.6198
+            "probModelloTarato": 0.6198,
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.7034747388616499,
+              "alle": "2026-12-31T01:38:01+01:00",
+              "minutiPrima": 2
+            }
           },
           {
             "sport": "nba",
@@ -16755,7 +16803,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.6198
+            "probModelloTarato": 0.6198,
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.7034747388616499,
+              "alle": "2026-12-31T01:38:01+01:00",
+              "minutiPrima": 2
+            }
           }
         ],
         "quota": 1.97,
@@ -17739,7 +17793,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.6198
+            "probModelloTarato": 0.6198,
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.7034747388616499,
+              "alle": "2026-12-31T01:38:01+01:00",
+              "minutiPrima": 2
+            }
           },
           {
             "sport": "nba",
@@ -20368,7 +20428,13 @@
                 1.26
               ]
             ],
-            "probModelloTarato": 0.6198
+            "probModelloTarato": 0.6198,
+            "chiusura": {
+              "quota": 1.35,
+              "prob": 0.7034747388616499,
+              "alle": "2026-12-31T01:38:01+01:00",
+              "minutiPrima": 2
+            }
           },
           {
             "sport": "nba",
