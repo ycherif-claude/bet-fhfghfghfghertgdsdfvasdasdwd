@@ -16,7 +16,7 @@
       "n": 587,
       "limite": 0.8446,
       "quotaMinima": 1.15,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true
     },
     {
@@ -33,7 +33,7 @@
       "n": 1519,
       "limite": 0.8324,
       "quotaMinima": 1.18,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true
     },
     {
@@ -50,7 +50,7 @@
       "n": 952,
       "limite": 0.8324,
       "quotaMinima": 1.17,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true
     },
     {
@@ -67,7 +67,7 @@
       "n": 5679,
       "limite": 0.8105,
       "quotaMinima": 1.22,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true
     },
     {
@@ -84,7 +84,7 @@
       "n": 656,
       "limite": 0.9026,
       "quotaMinima": 1.09,
-      "esito": null,
+      "esito": "vinta",
       "migliore": false,
       "quota": 1.02
     },
@@ -102,7 +102,7 @@
       "n": 1190,
       "limite": 0.8961,
       "quotaMinima": 1.1,
-      "esito": null,
+      "esito": "vinta",
       "migliore": false
     },
     {
@@ -119,7 +119,7 @@
       "n": 2396,
       "limite": 0.8236,
       "quotaMinima": 1.2,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true,
       "quota": 1.05,
       "bookmaker": "sportium"
@@ -138,7 +138,7 @@
       "n": 191,
       "limite": 0.8317,
       "quotaMinima": 1.14,
-      "esito": null,
+      "esito": "persa",
       "migliore": false
     },
     {
@@ -155,7 +155,7 @@
       "n": 2396,
       "limite": 0.8236,
       "quotaMinima": 1.2,
-      "esito": null,
+      "esito": "persa",
       "migliore": true,
       "quota": 1.15,
       "bookmaker": "daznbet"
@@ -174,7 +174,7 @@
       "n": 1519,
       "limite": 0.8324,
       "quotaMinima": 1.18,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true
     },
     {
@@ -191,7 +191,7 @@
       "n": 587,
       "limite": 0.8446,
       "quotaMinima": 1.15,
-      "esito": null,
+      "esito": "vinta",
       "migliore": true
     }
   ],
@@ -214,7 +214,7 @@
           "prob": 0.8739,
           "limite": 0.8446,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "idPartita": "calcio-2026-12-30-manchester-united-sunderland",
@@ -230,7 +230,7 @@
           "prob": 0.8512,
           "limite": 0.8324,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "idPartita": "calcio-2026-12-30-ipswich-town-chelsea",
@@ -246,7 +246,7 @@
           "prob": 0.8739,
           "limite": 0.8446,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         }
       ],
       "quota": 1.56,
@@ -254,8 +254,8 @@
       "quotaDaVerificare": true,
       "prova": true,
       "etichetta": "PROVA – non giocare",
-      "esito": null,
-      "quotaFinale": null
+      "esito": "vinta",
+      "quotaFinale": 1.56
     },
     {
       "id": "sp-2026-12-30-tig16j",
@@ -275,7 +275,7 @@
           "prob": 0.8561,
           "limite": 0.8324,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         },
         {
           "idPartita": "calcio-2026-12-30-st-johnstone-heart-of-midlothian",
@@ -292,7 +292,7 @@
           "prob": 0.8388,
           "limite": 0.8236,
           "giocabile": false,
-          "esito": null
+          "esito": "persa"
         },
         {
           "idPartita": "calcio-2026-12-30-aston-villa-liverpool",
@@ -308,7 +308,7 @@
           "prob": 0.8512,
           "limite": 0.8324,
           "giocabile": false,
-          "esito": null
+          "esito": "vinta"
         }
       ],
       "quota": 1.59,
@@ -316,8 +316,9 @@
       "quotaDaVerificare": true,
       "prova": true,
       "etichetta": "PROVA – non giocare",
-      "esito": null,
-      "quotaFinale": null
+      "esito": "persa",
+      "quotaFinale": 0
     }
-  ]
+  ],
+  "aggiornataAlle": "2026-12-31T14:34:47+01:00"
 }
