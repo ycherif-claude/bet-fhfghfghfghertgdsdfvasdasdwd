@@ -506,7 +506,7 @@
         "percentuale": 1
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "gambe": [
@@ -608,7 +608,7 @@
         "percentuale": 0.73
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "gambe": [
@@ -793,7 +793,7 @@
         "percentuale": 1.53
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -867,7 +867,7 @@
         "percentuale": 1
       },
       "stato": "in_attesa",
-      "motivoStato": null,
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -905,7 +905,7 @@
         "percentuale": 1
       },
       "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
+      "motivoStato": "controllo prima della partita non eseguito: valutata sui dati del mattino",
       "oraUltimoControllo": null,
       "esito": null,
       "prova": true
@@ -943,9 +943,9 @@
         "euro": 1.5,
         "percentuale": 1
       },
-      "stato": "in_attesa",
-      "motivoStato": "controllo serale non eseguito",
-      "oraUltimoControllo": null,
+      "stato": "annullata",
+      "motivoStato": "regola automatica (troppo tardi per Claude): quota 2,00 sotto la minima 2,20",
+      "oraUltimoControllo": "2027-01-01T02:58:39+01:00",
       "esito": null,
       "prova": true
     }
