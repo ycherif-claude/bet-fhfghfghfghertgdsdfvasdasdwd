@@ -1,0 +1,1023 @@
+{
+  "data": "2027-01-01",
+  "generataAlle": "2027-01-01T18:43:18+01:00",
+  "giro": "riserva",
+  "notizieControllate": false,
+  "prova": true,
+  "competizioniNonCoperte": [],
+  "candidati": [
+    {
+      "id": "calcio-2027-01-01-leeds-united-everton-under-over-trasferta-0-5-under-0-5",
+      "sport": "calcio",
+      "competizione": "Premier League",
+      "partita": "Leeds United - Everton",
+      "idPartita": "calcio-2027-01-01-leeds-united-everton",
+      "inizio": "2027-01-01T21:00:00+01:00",
+      "tipo": "singola",
+      "mercato": "Under/Over trasferta 0.5",
+      "selezione": "Under 0.5",
+      "prob": 0.40910567236693984,
+      "quota": null,
+      "fonteQuota": null,
+      "oraQuota": null,
+      "quotaDaVerificare": true,
+      "ragionamento": [
+        "Gol attesi: Leeds United 1,6 – Everton 0,9 (gol e xG, ultime 2 stagioni)",
+        "Solo modello, probabilità usata 41%",
+        "Quota da verificare su bet365",
+        "Notizie non controllate: giro di Claude non eseguito"
+      ],
+      "probModello": 0.40910567236693984,
+      "probPinnacle": null,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "calcio-2027-01-01-leeds-united-everton-handicap-asiatico-meno-0-5-casa",
+      "sport": "calcio",
+      "competizione": "Premier League",
+      "partita": "Leeds United - Everton",
+      "idPartita": "calcio-2027-01-01-leeds-united-everton",
+      "inizio": "2027-01-01T21:00:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap asiatico -0.5",
+      "selezione": "casa",
+      "prob": 0.5175531440128844,
+      "quota": null,
+      "fonteQuota": null,
+      "oraQuota": null,
+      "quotaDaVerificare": true,
+      "ragionamento": [
+        "Gol attesi: Leeds United 1,6 – Everton 0,9 (gol e xG, ultime 2 stagioni)",
+        "Solo modello, probabilità usata 52%",
+        "Quota da verificare su bet365",
+        "Notizie non controllate: giro di Claude non eseguito"
+      ],
+      "probModello": 0.5175531440128844,
+      "probPinnacle": null,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-washington-wizards-san-antonio-spurs-vincente-washington-wizards",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Washington Wizards - San Antonio Spurs",
+      "idPartita": "nba-2027-01-01-washington-wizards-san-antonio-spurs",
+      "inizio": "2027-01-01T23:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Washington Wizards",
+      "prob": 0.17924206904140647,
+      "quota": 6,
+      "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Washington Wizards 103 – San Antonio Spurs 115 (stagione in corso e precedente)",
+        "San Antonio Spurs alla seconda partita in due sere",
+        "Modello 19%, Pinnacle 17%, probabilità usata 18%",
+        "Quota mediana 6,00 su 83 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Washington Wizards vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.18901491743651958,
+      "probPinnacle": 0.16946922064629336,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-toronto-raptors-la-clippers-totale-punti-218-5-over-218-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Toronto Raptors - LA Clippers",
+      "idPartita": "nba-2027-01-01-toronto-raptors-la-clippers",
+      "inizio": "2027-01-02T01:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 218.5",
+      "selezione": "Over 218.5",
+      "prob": 0.5732127773928926,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 66 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Toronto Raptors 117 – LA Clippers 108 (stagione in corso e precedente)",
+        "LA Clippers alla seconda partita in due sere",
+        "Modello 64%, Pinnacle 51%, probabilità usata 57%",
+        "Quota mediana 1,87 su 66 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 218.5: Over vince se le due squadre segnano almeno 219 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (218.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6352741025036274,
+      "probPinnacle": 0.5111514522821577,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-detroit-pistons-orlando-magic-vincente-orlando-magic",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Detroit Pistons - Orlando Magic",
+      "idPartita": "nba-2027-01-01-detroit-pistons-orlando-magic",
+      "inizio": "2027-01-02T01:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Orlando Magic",
+      "prob": 0.34012869812573576,
+      "quota": 3.1,
+      "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Detroit Pistons 108 – Orlando Magic 104 (stagione in corso e precedente)",
+        "Orlando Magic alla seconda partita in due sere",
+        "Modello 39%, Pinnacle 29%, probabilità usata 34%",
+        "Quota mediana 3,10 su 83 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Orlando Magic vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.39348490947898473,
+      "probPinnacle": 0.28677248677248673,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-detroit-pistons-orlando-magic-handicap-meno-7-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Detroit Pistons - Orlando Magic",
+      "idPartita": "nba-2027-01-01-detroit-pistons-orlando-magic",
+      "inizio": "2027-01-02T01:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap -7.5",
+      "selezione": "trasferta",
+      "prob": 0.5494564704165849,
+      "quota": 1.83,
+      "fonteQuota": "mediana di 75 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Detroit Pistons 108 – Orlando Magic 104 (stagione in corso e precedente)",
+        "Orlando Magic alla seconda partita in due sere",
+        "Modello 60%, Pinnacle 50%, probabilità usata 55%",
+        "Quota mediana 1,83 su 75 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Orlando Magic perdono con meno di 8 punti di scarto o vincono, supplementari compresi. Gioca solo su Orlando Magic +7.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6034360734255708,
+      "probPinnacle": 0.49547686740759883,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-milwaukee-bucks-philadelphia-76ers-vincente-milwaukee-bucks",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Milwaukee Bucks - Philadelphia 76ers",
+      "idPartita": "nba-2027-01-01-milwaukee-bucks-philadelphia-76ers",
+      "inizio": "2027-01-02T02:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Milwaukee Bucks",
+      "prob": 0.21958335526173542,
+      "quota": 5.1,
+      "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Milwaukee Bucks 111 – Philadelphia 76ers 120 (stagione in corso e precedente)",
+        "Milwaukee Bucks alla seconda partita in due sere",
+        "Modello 25%, Pinnacle 19%, probabilità usata 22%",
+        "Quota mediana 5,10 su 83 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Milwaukee Bucks vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.25138963642594075,
+      "probPinnacle": 0.18777707409753008,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-milwaukee-bucks-philadelphia-76ers-totale-punti-227-5-over-227-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Milwaukee Bucks - Philadelphia 76ers",
+      "idPartita": "nba-2027-01-01-milwaukee-bucks-philadelphia-76ers",
+      "inizio": "2027-01-02T02:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 227.5",
+      "selezione": "Over 227.5",
+      "prob": 0.5410625020508413,
+      "quota": 1.85,
+      "fonteQuota": "mediana di 65 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Milwaukee Bucks 111 – Philadelphia 76ers 120 (stagione in corso e precedente)",
+        "Milwaukee Bucks alla seconda partita in due sere",
+        "Modello 56%, Pinnacle 52%, probabilità usata 54%",
+        "Quota mediana 1,85 su 65 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 227.5: Over vince se le due squadre segnano almeno 228 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (227.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.5620732576592504,
+      "probPinnacle": 0.520051746442432,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-houston-rockets-dallas-mavericks-vincente-dallas-mavericks",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Houston Rockets - Dallas Mavericks",
+      "idPartita": "nba-2027-01-01-houston-rockets-dallas-mavericks",
+      "inizio": "2027-01-02T02:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Dallas Mavericks",
+      "prob": 0.28856166411147144,
+      "quota": 6.75,
+      "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Houston Rockets 116 – Dallas Mavericks 114 (stagione in corso e precedente)",
+        "Modello 44%, Pinnacle 14%, probabilità usata 29%",
+        "Quota mediana 6,75 su 83 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Dallas Mavericks vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.43724496158523657,
+      "probPinnacle": 0.13987836663770636,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-houston-rockets-dallas-mavericks-handicap-meno-14-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Houston Rockets - Dallas Mavericks",
+      "idPartita": "nba-2027-01-01-houston-rockets-dallas-mavericks",
+      "inizio": "2027-01-02T02:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap -14.5",
+      "selezione": "trasferta",
+      "prob": 0.6527897688609465,
+      "quota": 1.9,
+      "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Houston Rockets 116 – Dallas Mavericks 114 (stagione in corso e precedente)",
+        "Modello 81%, Pinnacle 50%, probabilità usata 65%",
+        "Quota mediana 1,90 su 76 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Dallas Mavericks perdono con meno di 15 punti di scarto o vincono, supplementari compresi. Gioca solo su Dallas Mavericks +14.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.805579537721893,
+      "probPinnacle": 0.5,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-houston-rockets-dallas-mavericks-totale-punti-220-5-over-220-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Houston Rockets - Dallas Mavericks",
+      "idPartita": "nba-2027-01-01-houston-rockets-dallas-mavericks",
+      "inizio": "2027-01-02T02:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 220.5",
+      "selezione": "Over 220.5",
+      "prob": 0.6015536307331906,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 75 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Houston Rockets 116 – Dallas Mavericks 114 (stagione in corso e precedente)",
+        "Modello 69%, Pinnacle 52%, probabilità usata 60%",
+        "Quota mediana 1,87 su 75 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 220.5: Over vince se le due squadre segnano almeno 221 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (220.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6872444809659943,
+      "probPinnacle": 0.5158627805003869,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-utah-jazz-boston-celtics-vincente-boston-celtics",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Utah Jazz - Boston Celtics",
+      "idPartita": "nba-2027-01-01-utah-jazz-boston-celtics",
+      "inizio": "2027-01-02T03:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Vincente",
+      "selezione": "Boston Celtics",
+      "prob": 0.8002134791327156,
+      "quota": 1.27,
+      "fonteQuota": "mediana di 82 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Utah Jazz 107 – Boston Celtics 122 (stagione in corso e precedente)",
+        "Modello 85%, Pinnacle 75%, probabilità usata 80%",
+        "Quota mediana 1,27 su 82 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Boston Celtics vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.8492168905016365,
+      "probPinnacle": 0.7512100677637947,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-utah-jazz-boston-celtics-handicap-piu-8-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Utah Jazz - Boston Celtics",
+      "idPartita": "nba-2027-01-01-utah-jazz-boston-celtics",
+      "inizio": "2027-01-02T03:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap +8.5",
+      "selezione": "trasferta",
+      "prob": 0.5825466872575187,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Utah Jazz 107 – Boston Celtics 122 (stagione in corso e precedente)",
+        "Modello 66%, Pinnacle 50%, probabilità usata 58%",
+        "Quota mediana 1,87 su 76 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Boston Celtics vincono con almeno 9 punti di scarto, supplementari compresi. Gioca solo su Boston Celtics -8.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6604637448854078,
+      "probPinnacle": 0.5046296296296295,
+      "correzioneNotizie": null
+    },
+    {
+      "id": "nba-2027-01-01-utah-jazz-boston-celtics-totale-punti-225-5-over-225-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Utah Jazz - Boston Celtics",
+      "idPartita": "nba-2027-01-01-utah-jazz-boston-celtics",
+      "inizio": "2027-01-02T03:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 225.5",
+      "selezione": "Over 225.5",
+      "prob": 0.5507081758542008,
+      "quota": 1.85,
+      "fonteQuota": "mediana di 66 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Utah Jazz 107 – Boston Celtics 122 (stagione in corso e precedente)",
+        "Modello 58%, Pinnacle 53%, probabilità usata 55%",
+        "Quota mediana 1,85 su 66 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 225.5: Over vince se le due squadre segnano almeno 226 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (225.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.575918034338482,
+      "probPinnacle": 0.5254983173699197,
+      "correzioneNotizie": null
+    }
+  ],
+  "pronostici": [],
+  "giocate": [
+    {
+      "id": "M-nba-2027-01-01-houston-rockets-dallas-mavericks-handicap-meno-14-5-trasferta+nba-2027-01-01-utah-jazz-boston-celtics-handicap-piu-8-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Houston Rockets - Dallas Mavericks + Utah Jazz - Boston Celtics",
+      "idPartita": "nba-2027-01-01-houston-rockets-dallas-mavericks+nba-2027-01-01-utah-jazz-boston-celtics",
+      "inizio": "2027-01-02T02:40:00+01:00",
+      "tipo": "multipla",
+      "mercato": "Multipla",
+      "selezione": "trasferta + trasferta",
+      "prob": 0.38028051732554574,
+      "quota": 3.55,
+      "fonteQuota": null,
+      "oraQuota": null,
+      "quotaDaVerificare": false,
+      "ragionamento": [],
+      "value": 0.3499958365056872,
+      "quotaMinima": 2.77,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "gambe": [
+        {
+          "id": "nba-2027-01-01-houston-rockets-dallas-mavericks-handicap-meno-14-5-trasferta",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "Houston Rockets - Dallas Mavericks",
+          "idPartita": "nba-2027-01-01-houston-rockets-dallas-mavericks",
+          "inizio": "2027-01-02T02:40:00+01:00",
+          "tipo": "singola",
+          "mercato": "Handicap -14.5",
+          "selezione": "trasferta",
+          "prob": 0.6527897688609465,
+          "quota": 1.9,
+          "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+          "oraQuota": "2027-01-01T14:55:25+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: Houston Rockets 116 – Dallas Mavericks 114 (stagione in corso e precedente)",
+            "Modello 81%, Pinnacle 50%, probabilità usata 65%",
+            "Quota mediana 1,90 su 76 bookmaker alle 14:55",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Handicap: vince se i Dallas Mavericks perdono con meno di 15 punti di scarto o vincono, supplementari compresi. Gioca solo su Dallas Mavericks +14.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+          ],
+          "probModello": 0.805579537721893,
+          "probPinnacle": 0.5,
+          "correzioneNotizie": null,
+          "value": 0.24030056083579843,
+          "quotaMinima": 1.61,
+          "puntata": {
+            "euro": 5.5,
+            "percentuale": 3
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        },
+        {
+          "id": "nba-2027-01-01-utah-jazz-boston-celtics-handicap-piu-8-5-trasferta",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "Utah Jazz - Boston Celtics",
+          "idPartita": "nba-2027-01-01-utah-jazz-boston-celtics",
+          "inizio": "2027-01-02T03:40:00+01:00",
+          "tipo": "singola",
+          "mercato": "Handicap +8.5",
+          "selezione": "trasferta",
+          "prob": 0.5825466872575187,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+          "oraQuota": "2027-01-01T14:55:25+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: Utah Jazz 107 – Boston Celtics 122 (stagione in corso e precedente)",
+            "Modello 66%, Pinnacle 50%, probabilità usata 58%",
+            "Quota mediana 1,87 su 76 bookmaker alle 14:55",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Handicap: vince se i Boston Celtics vincono con almeno 9 punti di scarto, supplementari compresi. Gioca solo su Boston Celtics -8.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+          ],
+          "probModello": 0.6604637448854078,
+          "probPinnacle": 0.5046296296296295,
+          "correzioneNotizie": null,
+          "value": 0.08936230517155996,
+          "quotaMinima": 1.81,
+          "puntata": {
+            "euro": 5,
+            "percentuale": 2.57
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        }
+      ],
+      "prova": true
+    },
+    {
+      "id": "nba-2027-01-01-houston-rockets-dallas-mavericks-handicap-meno-14-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Houston Rockets - Dallas Mavericks",
+      "idPartita": "nba-2027-01-01-houston-rockets-dallas-mavericks",
+      "inizio": "2027-01-02T02:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap -14.5",
+      "selezione": "trasferta",
+      "prob": 0.6527897688609465,
+      "quota": 1.9,
+      "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Houston Rockets 116 – Dallas Mavericks 114 (stagione in corso e precedente)",
+        "Modello 81%, Pinnacle 50%, probabilità usata 65%",
+        "Quota mediana 1,90 su 76 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Dallas Mavericks perdono con meno di 15 punti di scarto o vincono, supplementari compresi. Gioca solo su Dallas Mavericks +14.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.805579537721893,
+      "probPinnacle": 0.5,
+      "correzioneNotizie": null,
+      "value": 0.24030056083579843,
+      "quotaMinima": 1.61,
+      "puntata": {
+        "euro": 5.5,
+        "percentuale": 3
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "M-nba-2027-01-01-toronto-raptors-la-clippers-totale-punti-218-5-over-218-5+nba-2027-01-01-detroit-pistons-orlando-magic-vincente-orlando-magic",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Toronto Raptors - LA Clippers + Detroit Pistons - Orlando Magic",
+      "idPartita": "nba-2027-01-01-toronto-raptors-la-clippers+nba-2027-01-01-detroit-pistons-orlando-magic",
+      "inizio": "2027-01-02T01:40:00+01:00",
+      "tipo": "multipla",
+      "mercato": "Multipla",
+      "selezione": "Over 218.5 + Orlando Magic",
+      "prob": 0.19496611572368172,
+      "quota": 5.8,
+      "fonteQuota": null,
+      "oraQuota": null,
+      "quotaDaVerificare": false,
+      "ragionamento": [],
+      "value": 0.13080347119735403,
+      "quotaMinima": 5.39,
+      "puntata": {
+        "euro": 1,
+        "percentuale": 0.68
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "gambe": [
+        {
+          "id": "nba-2027-01-01-toronto-raptors-la-clippers-totale-punti-218-5-over-218-5",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "Toronto Raptors - LA Clippers",
+          "idPartita": "nba-2027-01-01-toronto-raptors-la-clippers",
+          "inizio": "2027-01-02T01:40:00+01:00",
+          "tipo": "singola",
+          "mercato": "Totale punti 218.5",
+          "selezione": "Over 218.5",
+          "prob": 0.5732127773928926,
+          "quota": 1.87,
+          "fonteQuota": "mediana di 66 bookmaker (odss-api)",
+          "oraQuota": "2027-01-01T14:55:25+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: Toronto Raptors 117 – LA Clippers 108 (stagione in corso e precedente)",
+            "LA Clippers alla seconda partita in due sere",
+            "Modello 64%, Pinnacle 51%, probabilità usata 57%",
+            "Quota mediana 1,87 su 66 bookmaker alle 14:55",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Totale punti 218.5: Over vince se le due squadre segnano almeno 219 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (218.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+          ],
+          "probModello": 0.6352741025036274,
+          "probPinnacle": 0.5111514522821577,
+          "correzioneNotizie": null,
+          "value": 0.07190789372470907,
+          "quotaMinima": 1.84,
+          "puntata": {
+            "euro": 4,
+            "percentuale": 2.07
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        },
+        {
+          "id": "nba-2027-01-01-detroit-pistons-orlando-magic-vincente-orlando-magic",
+          "sport": "nba",
+          "competizione": "NBA",
+          "partita": "Detroit Pistons - Orlando Magic",
+          "idPartita": "nba-2027-01-01-detroit-pistons-orlando-magic",
+          "inizio": "2027-01-02T01:40:00+01:00",
+          "tipo": "speciale",
+          "mercato": "Vincente",
+          "selezione": "Orlando Magic",
+          "prob": 0.34012869812573576,
+          "quota": 3.1,
+          "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+          "oraQuota": "2027-01-01T14:55:25+01:00",
+          "quotaDaVerificare": false,
+          "ragionamento": [
+            "Punti attesi: Detroit Pistons 108 – Orlando Magic 104 (stagione in corso e precedente)",
+            "Orlando Magic alla seconda partita in due sere",
+            "Modello 39%, Pinnacle 29%, probabilità usata 34%",
+            "Quota mediana 3,10 su 83 bookmaker alle 14:55",
+            "Notizie non controllate: giro di Claude non eseguito",
+            "Vincente: vince se Orlando Magic vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+          ],
+          "probModello": 0.39348490947898473,
+          "probPinnacle": 0.28677248677248673,
+          "correzioneNotizie": null,
+          "value": 0.05439896418978085,
+          "quotaMinima": 3.24,
+          "puntata": {
+            "euro": 1.5,
+            "percentuale": 1
+          },
+          "stato": "in_attesa",
+          "motivoStato": null,
+          "oraUltimoControllo": null,
+          "esito": null
+        }
+      ],
+      "prova": true
+    },
+    {
+      "id": "nba-2027-01-01-utah-jazz-boston-celtics-handicap-piu-8-5-trasferta",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Utah Jazz - Boston Celtics",
+      "idPartita": "nba-2027-01-01-utah-jazz-boston-celtics",
+      "inizio": "2027-01-02T03:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Handicap +8.5",
+      "selezione": "trasferta",
+      "prob": 0.5825466872575187,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 76 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Utah Jazz 107 – Boston Celtics 122 (stagione in corso e precedente)",
+        "Modello 66%, Pinnacle 50%, probabilità usata 58%",
+        "Quota mediana 1,87 su 76 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Handicap: vince se i Boston Celtics vincono con almeno 9 punti di scarto, supplementari compresi. Gioca solo su Boston Celtics -8.5 (stessa linea) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6604637448854078,
+      "probPinnacle": 0.5046296296296295,
+      "correzioneNotizie": null,
+      "value": 0.08936230517155996,
+      "quotaMinima": 1.81,
+      "puntata": {
+        "euro": 5,
+        "percentuale": 2.57
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "nba-2027-01-01-toronto-raptors-la-clippers-totale-punti-218-5-over-218-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Toronto Raptors - LA Clippers",
+      "idPartita": "nba-2027-01-01-toronto-raptors-la-clippers",
+      "inizio": "2027-01-02T01:40:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 218.5",
+      "selezione": "Over 218.5",
+      "prob": 0.5732127773928926,
+      "quota": 1.87,
+      "fonteQuota": "mediana di 66 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Toronto Raptors 117 – LA Clippers 108 (stagione in corso e precedente)",
+        "LA Clippers alla seconda partita in due sere",
+        "Modello 64%, Pinnacle 51%, probabilità usata 57%",
+        "Quota mediana 1,87 su 66 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 218.5: Over vince se le due squadre segnano almeno 219 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (218.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.6352741025036274,
+      "probPinnacle": 0.5111514522821577,
+      "correzioneNotizie": null,
+      "value": 0.07190789372470907,
+      "quotaMinima": 1.84,
+      "puntata": {
+        "euro": 4,
+        "percentuale": 2.07
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "nba-2027-01-01-detroit-pistons-orlando-magic-vincente-orlando-magic",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Detroit Pistons - Orlando Magic",
+      "idPartita": "nba-2027-01-01-detroit-pistons-orlando-magic",
+      "inizio": "2027-01-02T01:40:00+01:00",
+      "tipo": "speciale",
+      "mercato": "Vincente",
+      "selezione": "Orlando Magic",
+      "prob": 0.34012869812573576,
+      "quota": 3.1,
+      "fonteQuota": "mediana di 83 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Detroit Pistons 108 – Orlando Magic 104 (stagione in corso e precedente)",
+        "Orlando Magic alla seconda partita in due sere",
+        "Modello 39%, Pinnacle 29%, probabilità usata 34%",
+        "Quota mediana 3,10 su 83 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Vincente: vince se Orlando Magic vince la partita, supplementari compresi. Gioca solo con quota almeno la minima."
+      ],
+      "probModello": 0.39348490947898473,
+      "probPinnacle": 0.28677248677248673,
+      "correzioneNotizie": null,
+      "value": 0.05439896418978085,
+      "quotaMinima": 3.24,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "calcio-2027-01-01-leeds-united-everton-under-over-trasferta-0-5-under-0-5",
+      "sport": "calcio",
+      "competizione": "Premier League",
+      "partita": "Leeds United - Everton",
+      "idPartita": "calcio-2027-01-01-leeds-united-everton",
+      "inizio": "2027-01-01T21:00:00+01:00",
+      "tipo": "singola",
+      "mercato": "Under/Over trasferta 0.5",
+      "selezione": "Under 0.5",
+      "prob": 0.40910567236693984,
+      "quota": null,
+      "fonteQuota": null,
+      "oraQuota": null,
+      "quotaDaVerificare": true,
+      "ragionamento": [
+        "Gol attesi: Leeds United 1,6 – Everton 0,9 (gol e xG, ultime 2 stagioni)",
+        "Solo modello, probabilità usata 41%",
+        "Quota da verificare su bet365",
+        "Notizie non controllate: giro di Claude non eseguito"
+      ],
+      "probModello": 0.40910567236693984,
+      "probPinnacle": null,
+      "correzioneNotizie": null,
+      "value": 0.05140157798303524,
+      "quotaMinima": 2.57,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    },
+    {
+      "id": "nba-2027-01-01-milwaukee-bucks-philadelphia-76ers-totale-punti-227-5-over-227-5",
+      "sport": "nba",
+      "competizione": "NBA",
+      "partita": "Milwaukee Bucks - Philadelphia 76ers",
+      "idPartita": "nba-2027-01-01-milwaukee-bucks-philadelphia-76ers",
+      "inizio": "2027-01-02T02:10:00+01:00",
+      "tipo": "singola",
+      "mercato": "Totale punti 227.5",
+      "selezione": "Over 227.5",
+      "prob": 0.5410625020508413,
+      "quota": 1.85,
+      "fonteQuota": "mediana di 65 bookmaker (odss-api)",
+      "oraQuota": "2027-01-01T14:55:25+01:00",
+      "quotaDaVerificare": false,
+      "ragionamento": [
+        "Punti attesi: Milwaukee Bucks 111 – Philadelphia 76ers 120 (stagione in corso e precedente)",
+        "Milwaukee Bucks alla seconda partita in due sere",
+        "Modello 56%, Pinnacle 52%, probabilità usata 54%",
+        "Quota mediana 1,85 su 65 bookmaker alle 14:55",
+        "Notizie non controllate: giro di Claude non eseguito",
+        "Totale punti 227.5: Over vince se le due squadre segnano almeno 228 punti in tutto, supplementari compresi. Gioca solo con la stessa linea (227.5) e quota almeno la minima: con una linea diversa il calcolo non vale."
+      ],
+      "probModello": 0.5620732576592504,
+      "probPinnacle": 0.520051746442432,
+      "correzioneNotizie": null,
+      "value": 0.0009656287940564834,
+      "quotaMinima": 1.95,
+      "puntata": {
+        "euro": 1.5,
+        "percentuale": 1
+      },
+      "stato": "in_attesa",
+      "motivoStato": null,
+      "oraUltimoControllo": null,
+      "esito": null,
+      "prova": true
+    }
+  ],
+  "coppieQuota2": {
+    "lista": [
+      {
+        "id": "L-calcio-2027-01-01-leeds-united-everton",
+        "criterio": "lista",
+        "prova": true,
+        "gambe": [
+          {
+            "sport": "calcio",
+            "competizione": "Premier League",
+            "partita": "Leeds United - Everton",
+            "idPartita": "calcio-2027-01-01-leeds-united-everton",
+            "inizio": "2027-01-01T21:00:00+01:00",
+            "mercato": "Under/Over 1.5",
+            "selezione": "Over 1.5",
+            "quota": 1.33,
+            "quotaBet365": null,
+            "probMercato": 0.7005,
+            "probModello": 0.7106764984711222,
+            "esito": null,
+            "probModelloTarato": 0.724,
+            "bookmaker": [
+              [
+                "sunbet",
+                1.39
+              ],
+              [
+                "sportbet",
+                1.36
+              ],
+              [
+                "williamhill",
+                1.36
+              ],
+              [
+                "admiralbet",
+                1.35
+              ],
+              [
+                "bgame",
+                1.35
+              ],
+              [
+                "codere",
+                1.35
+              ],
+              [
+                "daznbet",
+                1.35
+              ],
+              [
+                "perlaplay",
+                1.35
+              ],
+              [
+                "starvegas",
+                1.35
+              ],
+              [
+                "vincitu",
+                1.35
+              ],
+              [
+                "betsson",
+                1.34
+              ],
+              [
+                "giocodigitale",
+                1.34
+              ],
+              [
+                "marathonbet",
+                1.34
+              ],
+              [
+                "netwin",
+                1.34
+              ],
+              [
+                "starcasino",
+                1.34
+              ],
+              [
+                "bwin",
+                1.33
+              ],
+              [
+                "totosi",
+                1.33
+              ],
+              [
+                "888sport",
+                1.32
+              ],
+              [
+                "888sport_it",
+                1.32
+              ],
+              [
+                "betflag",
+                1.32
+              ],
+              [
+                "goldbet",
+                1.32
+              ],
+              [
+                "lottomatica",
+                1.32
+              ],
+              [
+                "planetwin365",
+                1.32
+              ],
+              [
+                "leovegas",
+                1.29
+              ]
+            ]
+          }
+        ],
+        "quota": 1.33,
+        "prob": 0.7005,
+        "probModello": 0.7106764984711222,
+        "valueAtteso": -0.06833499999999992,
+        "esito": null,
+        "ritorno": null
+      }
+    ],
+    "margine": [],
+    "probabilita": [],
+    "modello": [],
+    "confermate": [],
+    "probabilitaConfermate": [],
+    "doppie": [],
+    "triple": [],
+    "over15": [],
+    "doppieOver15": [],
+    "tutte": [],
+    "probabilitaTutte": [],
+    "modelloTutte": [],
+    "confermateTutte": []
+  },
+  "taraturaModello": {
+    "calcio": {
+      "a": 0.4483,
+      "b": 0.5742,
+      "partite": 1407
+    },
+    "basket": {
+      "a": -0.16,
+      "b": 0.8696,
+      "partite": 50
+    },
+    "nba": {
+      "a": 0.1136,
+      "b": 0.8445,
+      "partite": 111
+    }
+  },
+  "scartate": [
+    {
+      "idCandidato": "nba-2027-01-01-washington-wizards-san-antonio-spurs-vincente-washington-wizards",
+      "motivo": "quota fuori range"
+    },
+    {
+      "idCandidato": "nba-2027-01-01-milwaukee-bucks-philadelphia-76ers-vincente-milwaukee-bucks",
+      "motivo": "quota fuori range"
+    },
+    {
+      "idCandidato": "nba-2027-01-01-houston-rockets-dallas-mavericks-vincente-dallas-mavericks",
+      "motivo": "quota fuori range"
+    },
+    {
+      "idCandidato": "nba-2027-01-01-utah-jazz-boston-celtics-vincente-boston-celtics",
+      "motivo": "quota fuori range"
+    },
+    {
+      "idCandidato": "nba-2027-01-01-houston-rockets-dallas-mavericks-totale-punti-220-5-over-220-5",
+      "motivo": "altra giocata sulla stessa partita"
+    },
+    {
+      "idCandidato": "calcio-2027-01-01-leeds-united-everton-handicap-asiatico-meno-0-5-casa",
+      "motivo": "altra giocata sulla stessa partita"
+    },
+    {
+      "idCandidato": "nba-2027-01-01-utah-jazz-boston-celtics-totale-punti-225-5-over-225-5",
+      "motivo": "altra giocata sulla stessa partita"
+    },
+    {
+      "idCandidato": "nba-2027-01-01-detroit-pistons-orlando-magic-handicap-meno-7-5-trasferta",
+      "motivo": "altra giocata sulla stessa partita"
+    }
+  ],
+  "erroriGiro": [
+    "Quote Championship: 1 partite su 12 non trovate su odss-api, quote da The Odds API",
+    "Esiti alle 14:55: Giocata calcio-2026-10-23-gateshead-tamworth-1x2-1 senza esito da 69 giorni",
+    "Esiti alle 14:55: Giocata calcio-2026-11-01-tenerife-andorra-cf-1x2-2 senza esito da 60 giorni",
+    "Esiti alle 14:55: Giocata calcio-2026-11-06-cd-castellon-sd-eibar-under-over-1-5-under-1-5 senza esito da 55 giorni",
+    "Esiti alle 14:55: Giocata calcio-2026-11-08-andorra-cf-mallorca-1x2-1 senza esito da 54 giorni",
+    "Esiti alle 14:55: Giocata calcio-2026-11-08-estoril-cs-maritimo-under-over-2-5-over-2-5 senza esito da 53 giorni",
+    "Esiti alle 14:55: Giocata calcio-2026-11-14-leicester-city-bradford-city-doppia-chance-x2 senza esito da 47 giorni",
+    "Esiti alle 14:55: Giocata calcio-2026-11-14-carlisle-united-boston-united-angoli-under-over-11-5-over-11-5 senza esito da 47 giorni",
+    "Esiti alle 14:55: Giocata calcio-2026-12-15-barrow-forest-green-rovers-angoli-under-over-11-5-over-11-5 senza esito da 16 giorni",
+    "odss-api alle 14:55: 6 eventi NBA con casa e trasferta invertite rispetto al calendario, ignorati: San Antonio Spurs - Washington Wizards, LA Clippers - Toronto Raptors, Orlando Magic - Detroit Pistons, Philadelphia 76ers - Milwaukee Bucks, Dallas Mavericks - Houston Rockets, Boston Celtics - Utah Jazz",
+    "tennis-data.co.uk WTA 2027 (esiti) alle 15:01: www.tennis-data.co.uk: HTTP 403 (carica il file a mano in data/storico-tennis/wta/2027.xlsx)",
+    "Esiti tennis alle 15:01: Giocata M-tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova+nba-2026-11-13-new-orleans-pelicans-memphis-grizzlies-totale-punti-234-5-over-234-5 senza esito da 48 giorni",
+    "Esiti tennis alle 15:01: Giocata tennis-2026-11-13-karolina-muchova-mirra-andreeva-vincente-incontro-karolina-muchova senza esito da 48 giorni",
+    "Giro di Claude non eseguito: notizie non controllate",
+    "31 partite già iniziate escluse"
+  ],
+  "schedinePronostici": []
+}
