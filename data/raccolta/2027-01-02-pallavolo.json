@@ -1,0 +1,649 @@
+{
+  "data": "2027-01-02",
+  "generataAlle": "2027-01-02T13:42:38+01:00",
+  "crediti": {
+    "oddspapi": {
+      "usate": 1,
+      "rimaste": 248
+    }
+  },
+  "competizioniNonCoperte": [],
+  "erroriGiro": [
+    "Squadre Bundesliga non riconosciute: VC Bitterfeld-Wolfen",
+    "Squadre SuperLega non riconosciute: Power Volley Milano",
+    "Quote pallavolo: 12 partite di odss-api nei campionati ammessi non abbinate (squadre o orario)"
+  ],
+  "partite": [
+    {
+      "idOdss": [
+        "62673a54a7caa668"
+      ],
+      "idPartita": "pallavolo-2027-01-02-lkps-lublin-zaksa-kedzierzyn-kozle",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "LKPS Lublin - ZAKSA Kedzierzyn-Kozle",
+      "casa": "LKPS Lublin",
+      "trasferta": "ZAKSA Kedzierzyn-Kozle",
+      "inizio": "2027-01-02T15:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "LKPS Lublin": 1748,
+        "ZAKSA Kedzierzyn-Kozle": 1559
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: LKPS Lublin 1748 – ZAKSA Kedzierzyn-Kozle 1559, vantaggio campo compreso: vittoria della casa 81% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "LKPS Lublin",
+          "probModello": null,
+          "probModelloStudio": 0.8069967312021468,
+          "probPinnacle": 0.8405797101449275,
+          "quota": 1.1,
+          "fonteQuota": "mediana di 5 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se LKPS Lublin vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              1.1
+            ],
+            [
+              "goldbet",
+              1.1
+            ],
+            [
+              "lottomatica",
+              1.1
+            ],
+            [
+              "planetwin365",
+              1.1
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "ZAKSA Kedzierzyn-Kozle",
+          "probModello": null,
+          "probModelloStudio": 0.19300326879785323,
+          "probPinnacle": 0.15942028985507248,
+          "quota": 5.8,
+          "fonteQuota": "mediana di 5 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se ZAKSA Kedzierzyn-Kozle vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              5.8
+            ],
+            [
+              "goldbet",
+              5.8
+            ],
+            [
+              "lottomatica",
+              5.8
+            ],
+            [
+              "planetwin365",
+              5.8
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "895d782635b0f690"
+      ],
+      "idPartita": "pallavolo-2027-01-02-trefl-gdansk-skra-belchatow",
+      "sport": "pallavolo",
+      "competizione": "PlusLiga",
+      "partita": "Trefl Gdansk - Skra Belchatow",
+      "casa": "Trefl Gdansk",
+      "trasferta": "Skra Belchatow",
+      "inizio": "2027-01-02T18:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "Trefl Gdansk": 1487,
+        "Skra Belchatow": 1493
+      },
+      "pesoModello": 0.5,
+      "ragionamentoBase": [
+        "Elo: Trefl Gdansk 1487 – Skra Belchatow 1493, vantaggio campo compreso: vittoria della casa 58% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "Trefl Gdansk",
+          "probModello": null,
+          "probModelloStudio": 0.5775164483011744,
+          "probPinnacle": 0.5054349449983947,
+          "quota": 1.84,
+          "fonteQuota": "mediana di 22 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Trefl Gdansk vince la partita.",
+          "bookmaker": [
+            [
+              "betflag",
+              1.87
+            ],
+            [
+              "goldbet",
+              1.87
+            ],
+            [
+              "lottomatica",
+              1.87
+            ],
+            [
+              "planetwin365",
+              1.87
+            ],
+            [
+              "betsson",
+              1.84
+            ],
+            [
+              "bgame",
+              1.84
+            ],
+            [
+              "codere",
+              1.84
+            ],
+            [
+              "marathonbet",
+              1.84
+            ],
+            [
+              "netwin",
+              1.84
+            ],
+            [
+              "perlaplay",
+              1.84
+            ],
+            [
+              "sportbet",
+              1.84
+            ],
+            [
+              "starcasino",
+              1.84
+            ],
+            [
+              "sunbet",
+              1.84
+            ],
+            [
+              "totosi",
+              1.84
+            ],
+            [
+              "admiralbet",
+              1.82
+            ],
+            [
+              "stanleybet",
+              1.82
+            ],
+            [
+              "starvegas",
+              1.82
+            ],
+            [
+              "vincitu",
+              1.82
+            ],
+            [
+              "williamhill",
+              1.82
+            ],
+            [
+              "daznbet",
+              1.81
+            ],
+            [
+              "domusbet",
+              1.81
+            ],
+            [
+              "eurobet",
+              1.81
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Skra Belchatow",
+          "probModello": null,
+          "probModelloStudio": 0.42248355169882557,
+          "probPinnacle": 0.49456505500160525,
+          "quota": 1.88,
+          "fonteQuota": "mediana di 22 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Skra Belchatow vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              1.9
+            ],
+            [
+              "bgame",
+              1.9
+            ],
+            [
+              "codere",
+              1.9
+            ],
+            [
+              "marathonbet",
+              1.9
+            ],
+            [
+              "netwin",
+              1.9
+            ],
+            [
+              "perlaplay",
+              1.9
+            ],
+            [
+              "sportbet",
+              1.9
+            ],
+            [
+              "starcasino",
+              1.9
+            ],
+            [
+              "sunbet",
+              1.9
+            ],
+            [
+              "totosi",
+              1.9
+            ],
+            [
+              "admiralbet",
+              1.88
+            ],
+            [
+              "stanleybet",
+              1.88
+            ],
+            [
+              "starvegas",
+              1.88
+            ],
+            [
+              "vincitu",
+              1.88
+            ],
+            [
+              "williamhill",
+              1.88
+            ],
+            [
+              "daznbet",
+              1.86
+            ],
+            [
+              "domusbet",
+              1.86
+            ],
+            [
+              "eurobet",
+              1.86
+            ],
+            [
+              "betflag",
+              1.83
+            ],
+            [
+              "goldbet",
+              1.83
+            ],
+            [
+              "lottomatica",
+              1.83
+            ],
+            [
+              "planetwin365",
+              1.83
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "cd108f98d0426455"
+      ],
+      "idPartita": "pallavolo-2027-01-02-vfb-friedrichshafen-wwk-volleys-munich",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "VfB Friedrichshafen - Wwk Volleys Munich",
+      "casa": "VfB Friedrichshafen",
+      "trasferta": "Wwk Volleys Munich",
+      "inizio": "2027-01-02T18:30:00+01:00",
+      "modello": "solo-pinnacle",
+      "lambda": null,
+      "elo": null,
+      "pesoModello": null,
+      "ragionamentoBase": [
+        "Meno di 20 partite salvate per almeno una squadra: probabilità solo dal mercato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "VfB Friedrichshafen",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.8675459913601536,
+          "quota": 1.06,
+          "fonteQuota": "mediana di 78 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se VfB Friedrichshafen vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              1.067
+            ],
+            [
+              "zonagioco",
+              1.067
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Wwk Volleys Munich",
+          "probModello": null,
+          "probModelloStudio": null,
+          "probPinnacle": 0.13245400863984594,
+          "quota": 7,
+          "fonteQuota": "mediana di 78 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Wwk Volleys Munich vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              7
+            ],
+            [
+              "zonagioco",
+              7
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "idOdss": [
+        "46cdc698a0352cdf",
+        "c431e855d5a93b9e",
+        "d354b7302892997f"
+      ],
+      "idPartita": "pallavolo-2027-01-02-ft-1844-freiburg-berlin-rv",
+      "sport": "pallavolo",
+      "competizione": "Bundesliga",
+      "partita": "FT 1844 Freiburg - Berlin RV",
+      "casa": "FT 1844 Freiburg",
+      "trasferta": "Berlin RV",
+      "inizio": "2027-01-02T20:00:00+01:00",
+      "modello": "elo",
+      "lambda": null,
+      "elo": {
+        "FT 1844 Freiburg": 1526,
+        "Berlin RV": 1823
+      },
+      "pesoModello": 0.25,
+      "ragionamentoBase": [
+        "Elo: FT 1844 Freiburg 1526 – Berlin RV 1823, vantaggio campo compreso: vittoria della casa 20% (ultime 2 stagioni TheSportsDB); solo informativo: il vincente usa il mercato finché il modello non è tarato"
+      ],
+      "mercati": [
+        {
+          "mercato": "Vincente",
+          "selezione": "FT 1844 Freiburg",
+          "probModello": null,
+          "probModelloStudio": 0.20402371512869705,
+          "probPinnacle": 0.13659143245671573,
+          "quota": 6.66,
+          "fonteQuota": "mediana di 106 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se FT 1844 Freiburg vince la partita.",
+          "bookmaker": [
+            [
+              "betsson",
+              7.75
+            ],
+            [
+              "netwin",
+              7.75
+            ],
+            [
+              "starcasino",
+              7.75
+            ],
+            [
+              "bgame",
+              7.4
+            ],
+            [
+              "codere",
+              7.4
+            ],
+            [
+              "marathonbet",
+              7.4
+            ],
+            [
+              "perlaplay",
+              7.4
+            ],
+            [
+              "sportbet",
+              7.4
+            ],
+            [
+              "sunbet",
+              7.4
+            ],
+            [
+              "totosi",
+              7.4
+            ],
+            [
+              "williamhill",
+              7.4
+            ],
+            [
+              "betflag",
+              7.03
+            ],
+            [
+              "goldbet",
+              7.03
+            ],
+            [
+              "lottomatica",
+              7.03
+            ],
+            [
+              "planetwin365",
+              7.03
+            ],
+            [
+              "admiralbet",
+              7
+            ],
+            [
+              "stanleybet",
+              7
+            ],
+            [
+              "starvegas",
+              7
+            ],
+            [
+              "vincitu",
+              7
+            ],
+            [
+              "domusbet",
+              6.8
+            ],
+            [
+              "daznbet",
+              6.7
+            ],
+            [
+              "fastbet",
+              6.667
+            ],
+            [
+              "zonagioco",
+              6.667
+            ],
+            [
+              "eurobet",
+              6.2
+            ]
+          ]
+        },
+        {
+          "mercato": "Vincente",
+          "selezione": "Berlin RV",
+          "probModello": null,
+          "probModelloStudio": 0.795976284871303,
+          "probPinnacle": 0.8634085675432845,
+          "quota": 1.07,
+          "fonteQuota": "mediana di 106 bookmaker (odss-api)",
+          "oraQuota": "2027-01-02T13:42:38+01:00",
+          "frequenzaCampionato": null,
+          "etichettaMercato": "Consenso bookmaker",
+          "spiegazione": "Vincente: vince se Berlin RV vince la partita.",
+          "bookmaker": [
+            [
+              "fastbet",
+              1.077
+            ],
+            [
+              "zonagioco",
+              1.077
+            ],
+            [
+              "admiralbet",
+              1.07
+            ],
+            [
+              "betflag",
+              1.07
+            ],
+            [
+              "betsson",
+              1.07
+            ],
+            [
+              "bgame",
+              1.07
+            ],
+            [
+              "codere",
+              1.07
+            ],
+            [
+              "goldbet",
+              1.07
+            ],
+            [
+              "lottomatica",
+              1.07
+            ],
+            [
+              "marathonbet",
+              1.07
+            ],
+            [
+              "netwin",
+              1.07
+            ],
+            [
+              "perlaplay",
+              1.07
+            ],
+            [
+              "planetwin365",
+              1.07
+            ],
+            [
+              "sportbet",
+              1.07
+            ],
+            [
+              "stanleybet",
+              1.07
+            ],
+            [
+              "starcasino",
+              1.07
+            ],
+            [
+              "starvegas",
+              1.07
+            ],
+            [
+              "sunbet",
+              1.07
+            ],
+            [
+              "totosi",
+              1.07
+            ],
+            [
+              "vincitu",
+              1.07
+            ],
+            [
+              "williamhill",
+              1.07
+            ],
+            [
+              "daznbet",
+              1.06
+            ],
+            [
+              "domusbet",
+              1.06
+            ],
+            [
+              "eurobet",
+              1.06
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}
